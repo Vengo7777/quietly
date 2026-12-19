@@ -1,0 +1,22 @@
+{
+  "actions/checkout": {
+    "tag": "v6",
+    "sha": "d23441a48e516b6c34aea4fa41551a30e30af803"
+  },
+  "actions/setup-python": {
+    "tag": "v6",
+    "sha": "ece7cb06caefa5fff74198d8649806c4678c61a1"
+  },
+  "actions/upload-artifact": {
+    "tag": "v6",
+    "sha": "b7c566a772e6b6bfb58ed0dc250532a479d7789f"
+  },
+  "actions/download-artifact": {
+    "tag": "v7",
+    "sha": "37930b1c2abaa49bbe596cd826c3c89aef350131"
+  },
+  "subosito/flutter-action": {
+    "tag": "v2",
+    "sha": "65e5822761c45b7f5db6a348c78e39e77e3ff2dc"
+  }
+}

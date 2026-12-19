@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://www.culture.ru/institutes/10078",
+    "id": 10078,
+    "name": "Государственная Третьяковская галерея",
+    "address": "г. Москва, Лаврушинский пер.,  д 10",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.620555,
+        55.741338
+      ]
+    },
+    "website": "http://www.tretyakovgallery.ru"
+  },
+  {
+    "id": 22345,
+    "error": "Command '['curl', '-fsSL', '--retry', '2', '--max-time', '20', 'https://www.culture.ru/institutes/22345', '-o', '/tmp/quiet-gallery-22345.html']' returned non-zero exit status 35."
+  },
+  {
+    "url": "https://www.culture.ru/institutes/22123",
+    "id": 22123,
+    "name": "Галерея «Люмьер»",
+    "address": "г. Москва, ул. Большая Полянка, д. 61",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.622262,
+        55.731024
+      ]
+    },
+    "website": "http://www.lumiere.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/22128",
+    "id": 22128,
+    "name": "Московский музей современного искусства на Гоголевском",
+    "address": "г. Москва, Гоголевский б-р., д. 10",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.600513,
+        55.746831
+      ]
+    },
+    "website": "http://www.mmoma.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/92400",
+    "id": 92400,
+    "name": "Дом культуры «ГЭС-2»",
+    "address": "г. Москва, Болотная наб., д. 15",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.61273,
+        55.742651
+      ]
+    },
+    "website": "https://v-a-c.org/ges2"
+  }
+]

@@ -1,0 +1,575 @@
+[
+  {
+    "url": "https://www.culture.ru/institutes/52524",
+    "id": 52524,
+    "name": "Площадь летнего кинотеатра-лектория ВДНХ",
+    "address": "г. Москва, пр-кт. Мира, д. 119",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.62815478440855,
+        55.835582737105995
+      ]
+    },
+    "website": "https://vdnh.ru",
+    "reason": "Площадь внутри ВДНХ, не отдельный парк"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/52527",
+    "id": 52527,
+    "name": "Центральная аллея (ВДНХ)",
+    "address": "г. Москва, пр-кт. Мира,  д 119",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.62916329499815,
+        55.83144058905881
+      ]
+    },
+    "website": "https://vdnh.ru",
+    "reason": "Аллея внутри ВДНХ, не отдельный парк"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/64805",
+    "id": 64805,
+    "name": "Городская Ферма на ВДНХ",
+    "address": "г. Москва, пр-кт. Мира, д. 119",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.62626303995902,
+        55.83894076563251
+      ]
+    },
+    "website": "https://gorodskayaferma.ru",
+    "reason": "Контактная ферма, не тихий парк"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/72966",
+    "id": 72966,
+    "name": "Парк развлечений «Сказка»",
+    "address": "г. Москва, ул. Крылатская,  д 18",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.434775829315186,
+        55.77155230069221
+      ]
+    },
+    "website": "https://parkskazka.com",
+    "reason": "Парк аттракционов: не подходит тихой коллекции"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80299",
+    "id": 80299,
+    "name": "Природно-исторический парк «Кузьминки-Люблино»",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.77463268492302,
+        55.693341088012886
+      ]
+    },
+    "website": "https://park-kuzminki.ru/",
+    "reason": "В источнике нет адреса, пригодного для карточки; не подставляем вымышленный номер дома."
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80304",
+    "id": 80304,
+    "name": "Парк культуры и отдыха «Парк по Борисовским прудам»",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.70509128554554,
+        55.62819882819969
+      ]
+    },
+    "website": "https://park-kuzminki.ru/",
+    "reason": "В источнике нет адреса, пригодного для карточки; не подставляем вымышленный номер дома."
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80333",
+    "id": 80333,
+    "name": "Озелененная территория между Шипиловским проездом и Каширским шоссе",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.69800464692313,
+        55.63174837514986
+      ]
+    },
+    "website": "https://park-kuzminki.ru/",
+    "reason": "В источнике нет адреса, пригодного для карточки; не подставляем вымышленный номер дома."
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80411",
+    "id": 80411,
+    "name": "Зона отдыха «Борисовские пруды»",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.70809740793454,
+        55.63220984904463
+      ]
+    },
+    "website": "https://park-kuzminki.ru/",
+    "reason": "В источнике нет адреса, пригодного для карточки; не подставляем вымышленный номер дома."
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80414",
+    "id": 80414,
+    "name": "Парк «Кузьминки»",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.75884800040985,
+        55.687889144761996
+      ]
+    },
+    "website": "https://park-kuzminki.ru/",
+    "reason": "Дублирует парк Кузьминки"
+  },
+  {
+    "name": "Surf Coffee × Afimall",
+    "address": "Москва, ТЦ \"Афимолл\", 2 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Alaia",
+    "address": "Москва, ул. Вавилова, 4",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Amen",
+    "address": "Москва, ТЦ Kvartal West, 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Amur",
+    "address": "Москва, ул. Амурская, 1Ак5",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Astra",
+    "address": "Москва, ул. Авиаторов 3Б",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Atrium",
+    "address": "Москва, ТЦ \"Атриум\", 4 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Aviapark",
+    "address": "Москва, ТЦ \"Авиапарк\", 3 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Baikonur",
+    "address": "Москва, ТЦ \"Байконур\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Bonnie",
+    "address": "Москва, ул. Большая Почтовая, 28к3",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Bike",
+    "address": "Москва, 2-я черногрязская 6к1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Boom",
+    "address": "Москва, ул. Рождественка, 5/7c2",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Cutback",
+    "address": "Москва, ул. Бумажный проезд, 19с2",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Core",
+    "address": "Москва, ул. 2-я Брестская 37с1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Change",
+    "address": "Москва, ул. Стремянный переулок, 38",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Dream",
+    "address": "Москва, ул. Новослободская, 16А",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Drive",
+    "address": "Москва, Кронштадский бульвар, 6к1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × East West",
+    "address": "Москва, ул. Усачёва, 3",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Evergreen",
+    "address": "Москва, mon-fri 8:00 - 22:00",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Fjord",
+    "address": "Москва, Скандинавский бульвар, 12",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Glow",
+    "address": "Москва, ул. Михайлова, 30Ак1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Hills",
+    "address": "Москва, Электролитный проезд, 7",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Happiness",
+    "address": "Москва, ул. Дубининская, 59А",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Ice",
+    "address": "Москва, ул. Парковая, 5/23",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Industrial",
+    "address": "Москва, Багратионовский проезд, 5Ак1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Icity",
+    "address": "Москва, ул. Ермакова Роща, 1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Jazz",
+    "address": "Москва, ул. Сущевский Вал, 49",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Jolly",
+    "address": "Москва, ул. Митинская, 29",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Le Fort",
+    "address": "Москва, ул. Красноказарменная, 14Ак5",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × La Vida",
+    "address": "Москва, 1-ый Котляковский переулок, 2Ак2",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Lore",
+    "address": "Москва, ул. Краснопрудная, 22-24",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Lunar",
+    "address": "Москва, Ленинский пр-т 38",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Moon",
+    "address": "Москва, ТЦ \"Орбита\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Metropolis",
+    "address": "Москва, тц \"Метрополис\", 2 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × North West",
+    "address": "Москва, ул. Народное Ополчение, 15с5",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Oma",
+    "address": "Москва, ул. Очаковское шоссе, 3а",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Park Gorkogo",
+    "address": "Москва, ЦПКиО им М. Горького, Пушкинская набережная",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Pipe",
+    "address": "Москва, ул. Трубная, 26к1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Picture Disc",
+    "address": "Москва, ул. Авиаконструктора Миля, ЗА",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × PitStop",
+    "address": "Москва, Коровинское шоссе 2",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Red Village",
+    "address": "Москва, ул. Нижняя Красносельская, 35",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Republic",
+    "address": "Москва, ул. 1-я Тверская-Ямская, 10",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Salaris",
+    "address": "Москва, ТЦ \"Саларис\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Swallow",
+    "address": "Москва, ТЦ \"Колумбус\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Saturn",
+    "address": "Москва, 2-й Грайвороновский проезд, 44K3",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Space",
+    "address": "Москва, ул. Липовой Рощи, 5к5",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Smile",
+    "address": "Москва, ТРЦ «Смоленский Пассаж», -1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Sever",
+    "address": "Москва, Дмитровское шоссе, 10/Ак1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Sunrise",
+    "address": "Москва, ул. Киевская, 2",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Seliger city",
+    "address": "Москва, Ильменсикй проезд, 14к3",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Supernova",
+    "address": "Москва, Новинский бульвар, 7",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Sunday",
+    "address": "Москва, ул. Авиаторов, 1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Science",
+    "address": "Москва, Мичуринский проспект, 5",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Sydney",
+    "address": "Москва, ул. Шелепихинская наб., 40к1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Safari",
+    "address": "Москва, ТЦ \"Авеню\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × TGL",
+    "address": "Москва, ул. Тагильская, 4А",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Tag",
+    "address": "Москва, ул. Верхняя Радищевская, 13с1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Torii",
+    "address": "Москва, ул. 2-я Хуторская, 34",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Takeoff",
+    "address": "Москва, проезд Аэропорта, 8c9",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Tale",
+    "address": "Москва, Анны Ахматовой 9",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × VDNX",
+    "address": "Москва, ул. 2-я Останкинская, 3",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Wings",
+    "address": "Москва, Осенний бульвар, 10к",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Xleb",
+    "address": "Москва, ул. Новодмитроская, 1с12",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Yellow",
+    "address": "Москва, ул. Заводская, с16, пом.3",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Surf Coffee × Wonder",
+    "address": "Москва, пр-т Андропова 1",
+    "source": "https://www.surfcoffee.ru/opening_hours",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Skuratov Coffee · проспект Мира",
+    "address": "Москва, проспект Мира, 26 ст1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Skuratov Coffee · Рочдельская",
+    "address": "Москва, Рочдельская, 15 стр1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Skuratov Coffee · Мясницкая",
+    "address": "Москва, Мясницкая, 13 стр2",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Skuratov Coffee · Комсомольский проспект",
+    "address": "Москва, Комсомольский проспект, 24/1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Skuratov Coffee · Новодмитровская",
+    "address": "Москва, Новодмитровская, 1с27",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "Skuratov Coffee · 1-я Ямского Поля",
+    "address": "Москва, 1-я Ямского Поля, 1к1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "name": "David B Café",
+    "address": "Москва, Большой Палашёвский переулок, 8",
+    "source": "https://www.afisha.ru/msk/restaurant/david-b-481278/",
+    "category": "cafe",
+    "summary": "Небольшая кофейня в Большом Палашёвском переулке. Подходит для паузы между прогулками; тишина не подтверждена.",
+    "reason": "Нет точного совпадения дома и улицы в геокодере либо точка вне МКАД."
+  },
+  {
+    "id": 22345,
+    "error": "Command '['curl', '-fsSL', '--retry', '2', '--max-time', '20', 'https://www.culture.ru/institutes/22345', '-o', '/tmp/quiet-gallery-22345.html']' returned non-zero exit status 35."
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "id": "river-luzhnetskaya",
+    "name": "Лужнецкая набережная",
+    "category": "embankment",
+    "address": "Москва, Лужнецкая набережная · пешеходная дорожка у Лужников",
+    "lat": 55.7133694,
+    "lon": 37.5727849,
+    "coordinate_status": "osm_walkway",
+    "route_waypoints": [
+      [
+        55.7126202,
+        37.5694167
+      ],
+      [
+        55.7133694,
+        37.5727849
+      ],
+      [
+        55.7147079,
+        37.5756552
+      ]
+    ],
+    "summary": "Широкий речной вид рядом с Лужниками. Во время спортивных событий здесь бывает многолюдно.",
+    "waterfront": true,
+    "osm_way_id": 287721363,
+    "osm_tags": {
+      "highway": "footway",
+      "lit": "yes",
+      "surface": "asphalt"
+    },
+    "source": "https://www.openstreetmap.org/way/287721363"
+  },
+  {
+    "id": "river-krymskaya",
+    "name": "Крымская набережная",
+    "category": "embankment",
+    "address": "Москва, Крымская набережная · вдоль Музеона",
+    "lat": 55.737465,
+    "lon": 37.6072173,
+    "coordinate_status": "osm_walkway",
+    "route_waypoints": [
+      [
+        55.7337427,
+        37.6004541
+      ],
+      [
+        55.737465,
+        37.6072173
+      ],
+      [
+        55.738956,
+        37.610604
+      ]
+    ],
+    "summary": "Пешеходный участок у Москвы-реки рядом с Музеоном и Новой Третьяковкой.",
+    "waterfront": true,
+    "osm_way_id": 160191346,
+    "osm_tags": {
+      "highway": "pedestrian",
+      "lit": "yes",
+      "name": "Крымская набережная",
+      "name:en": "Krymskaya Embankment",
+      "name:ru": "Крымская набережная",
+      "postal_code": "119049",
+      "smoothness": "excellent",
+      "surface": "paving_stones",
+      "wikidata": "Q4242913",
+      "wikipedia": "ru:Крымская набережная"
+    },
+    "source": "https://www.openstreetmap.org/way/160191346"
+  },
+  {
+    "id": "river-yakimanskaya",
+    "name": "Якиманская набережная",
+    "category": "embankment",
+    "address": "Москва, Якиманская набережная · пешеходная часть",
+    "lat": 55.7399616,
+    "lon": 37.6118548,
+    "coordinate_status": "osm_walkway",
+    "route_waypoints": [
+      [
+        55.7390944,
+        37.6108485
+      ],
+      [
+        55.7399616,
+        37.6118548
+      ],
+      [
+        55.7413509,
+        37.6134048
+      ]
+    ],
+    "summary": "Короткая прогулка вдоль Водоотводного канала. Рядом ГЭС-2 и пешеходный Патриарший мост.",
+    "waterfront": true,
+    "osm_way_id": 160194454,
+    "osm_tags": {
+      "bicycle": "designated",
+      "highway": "pedestrian",
+      "lit": "yes",
+      "name": "Якиманская набережная",
+      "name:en": "Yakimanskaya Embankment",
+      "name:ru": "Якиманская набережная",
+      "postal_code": "119180",
+      "smoothness": "excellent",
+      "source": "https://www.mos.ru/news/item/25103073/",
+      "surface": "paving_stones",
+      "was:lanes": "2",
+      "was:oneway": "yes",
+      "was:surface": "asphalt",
+      "wikidata": "Q4536632",
+      "wikipedia": "ru:Якиманская набережная"
+    },
+    "source": "https://www.openstreetmap.org/way/160194454"
+  },
+  {
+    "id": "river-pushkinskaya",
+    "name": "Пушкинская набережная",
+    "category": "embankment",
+    "address": "Москва, Пушкинская набережная · участок у Крымского моста",
+    "lat": 55.7319651,
+    "lon": 37.5988546,
+    "coordinate_status": "osm_walkway",
+    "route_waypoints": [
+      [
+        55.7309465,
+        37.5979981
+      ],
+      [
+        55.7319651,
+        37.5988546
+      ],
+      [
+        55.7328307,
+        37.5996037
+      ]
+    ],
+    "summary": "Речной участок Парка Горького у Крымского моста. В выходные возможны толпы; другие части набережной могут быть закрыты на работы.",
+    "waterfront": true,
+    "osm_way_id": 1465725362,
+    "osm_tags": {
+      "foot": "yes",
+      "highway": "service",
+      "motorcar": "private",
+      "name": "Пушкинская набережная",
+      "name:en": "Pushkinskaya Embankment",
+      "name:ru": "Пушкинская набережная",
+      "omkum:old_name": "Нескучная набережная (1924 г.) Александринская набережная (до 1917 г.)",
+      "postal_code": "119334",
+      "smoothness": "excellent",
+      "surface": "asphalt"
+    },
+    "source": "https://www.openstreetmap.org/way/1465725362"
+  },
+  {
+    "id": "river-andreevskaya",
+    "name": "Андреевская набережная",
+    "category": "embankment",
+    "address": "Москва, Андреевская набережная · от Лужнецкого метромоста в сторону монастыря",
+    "lat": 55.7098892,
+    "lon": 37.5654607,
+    "coordinate_status": "osm_walkway",
+    "route_waypoints": [
+      [
+        55.7095116,
+        37.5585993
+      ],
+      [
+        55.7098892,
+        37.5654607
+      ],
+      [
+        55.7115513,
+        37.5726797
+      ]
+    ],
+    "summary": "Прогулка вдоль реки у подножия Воробьёвых гор. Следите за велосипедистами на общих участках.",
+    "waterfront": true,
+    "osm_way_id": 154376931,
+    "osm_tags": {
+      "foot": "yes",
+      "highway": "service",
+      "lit": "yes",
+      "name": "Андреевская набережная",
+      "name:en": "Andreyevskaya Embankment",
+      "name:ru": "Андреевская набережная",
+      "postal_code": "119334",
+      "smoothness": "excellent",
+      "source": "survey",
+      "surface": "asphalt",
+      "wikipedia": "ru:Андреевская набережная"
+    },
+    "source": "https://www.openstreetmap.org/way/154376931"
+  },
+  {
+    "id": "river-vorobyevskaya",
+    "name": "Воробьёвская набережная",
+    "category": "embankment",
+    "address": "Москва, Воробьёвская набережная · дорожка у реки",
+    "lat": 55.7120423,
+    "lon": 37.546009,
+    "coordinate_status": "osm_walkway",
+    "route_waypoints": [
+      [
+        55.7160437,
+        37.5406352
+      ],
+      [
+        55.7120423,
+        37.546009
+      ],
+      [
+        55.7102557,
+        37.5509799
+      ]
+    ],
+    "summary": "Прогулочная дорожка у воды под склоном Воробьёвых гор, напротив Лужников.",
+    "waterfront": true,
+    "osm_way_id": 686330510,
+    "osm_tags": {
+      "highway": "footway",
+      "lit": "yes",
+      "smoothness": "good",
+      "surface": "concrete"
+    },
+    "source": "https://www.openstreetmap.org/way/686330510"
+  },
+  {
+    "id": "river-shevchenko",
+    "name": "Набережная Тараса Шевченко",
+    "category": "embankment",
+    "address": "Москва, набережная Тараса Шевченко · нижняя прогулочная дорожка",
+    "lat": 55.7531372,
+    "lon": 37.5569256,
+    "coordinate_status": "osm_walkway",
+    "route_waypoints": [
+      [
+        55.7526361,
+        37.5731547
+      ],
+      [
+        55.7531372,
+        37.5569256
+      ],
+      [
+        55.7476413,
+        37.5442148
+      ]
+    ],
+    "summary": "Виды на Москву-реку и центр города. Рядом автомобильная дорога: тишина не подтверждена.",
+    "waterfront": true,
+    "osm_way_id": 489594920,
+    "osm_tags": {
+      "highway": "footway",
+      "surface": "paving_stones"
+    },
+    "source": "https://www.openstreetmap.org/way/489594920"
+  },
+  {
+    "id": "river-nagatin",
+    "name": "Набережная Нагатинского Затона",
+    "category": "embankment",
+    "address": "Москва, Корабельная улица · пешеходный берег Нагатинского Затона",
+    "lat": 55.6859407,
+    "lon": 37.7009003,
+    "coordinate_status": "osm_walkway",
+    "route_waypoints": [
+      [
+        55.6839596,
+        37.6994227
+      ],
+      [
+        55.6859407,
+        37.7009003
+      ],
+      [
+        55.687074,
+        37.7014948
+      ]
+    ],
+    "summary": "Открытые виды на затон и современные пешеходные дорожки у воды.",
+    "waterfront": true,
+    "osm_way_id": 1019682402,
+    "osm_tags": {
+      "highway": "footway",
+      "surface": "paving_stones"
+    },
+    "source": "https://www.openstreetmap.org/way/1019682402"
+  }
+]

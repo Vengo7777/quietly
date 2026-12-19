@@ -1,0 +1,35 @@
+{
+  "title": "Московский тихий маршрут",
+  "updated_at": "2026-12-18",
+  "neighborhood_expansion": {
+    "greens_added": 823,
+    "greens_merged": 55,
+    "cafes_added": 37
+  },
+  "total_places": 1085,
+  "categories": {
+    "garden": 54,
+    "park": 846,
+    "water": 4,
+    "library": 7,
+    "cafe": 155,
+    "gallery": 11,
+    "embankment": 8
+  },
+  "metro_station_points": 240,
+  "review_evidence_places": 11,
+  "positive_quiet_review_places": 10,
+  "surf_coffee_locations": 95,
+  "culture_parks_processed": 49,
+  "culture_parks_added_or_updated": 40,
+  "coordinate_notice": "Новые координаты — из открытых справочников, точного геокодирования зданий и пешеходных дорожек OSM. У части первоначальных записей координаты примерные. Центры парков и станций не равны входам.",
+  "methodology": "Сохранены адреса, координаты, ссылки и дата чтения источников. Нет геокодирования по середине улицы вместо здания. Отзывы — ограниченные поисковые фрагменты; противоречия отмечены отдельно. Неуверенные записи остаются в очереди проверки.",
+  "automatic_updates": false,
+  "licenses": [
+    "© OpenStreetMap contributors, ODbL 1.0; Nominatim / Photon",
+    "Граница МКАД: karen07/moscow-geo, GPL-3.0 repository",
+    "Адреса кофеен: официальные сайты сетей / справочники",
+    "Парки и музеи: Культура.РФ; фактические поля адреса и координат",
+    "Районные зелёные территории: Москваер, зеркало реестра data.mos.ru №1465; фактические названия, адреса и координаты"
+  ]
+}

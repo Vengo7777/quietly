@@ -1,0 +1,1677 @@
+{
+  "Москва, Верхняя Радищевская, 19/3 ст2": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 52564726,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "19/3 с1",
+          "street": "Верхняя Радищевская улица",
+          "district": "Таганский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "109240",
+          "countrycode": "RU",
+          "extent": [
+            37.6529493,
+            55.7432111,
+            37.6534135,
+            55.743002
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6531822,
+            55.7431007
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 842443983,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "19/3 с2",
+          "street": "Верхняя Радищевская улица",
+          "district": "Таганский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "109240",
+          "countrycode": "RU",
+          "extent": [
+            37.653281,
+            55.7434858,
+            37.6536234,
+            55.7432539
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6534518,
+            55.7433804
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 13470344801,
+          "osm_key": "amenity",
+          "osm_value": "cafe",
+          "type": "house",
+          "housenumber": "19/3 с2",
+          "name": "Skuratov Coffee",
+          "street": "Верхняя Радищевская улица",
+          "district": "Таганский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "109240",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6534683,
+            55.7434662
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Кутузовский проспект, 36 ст39": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 8513516,
+          "osm_key": "building",
+          "osm_value": "office",
+          "type": "house",
+          "housenumber": "36",
+          "street": "Кутузовский проспект",
+          "district": "Дорогомилово",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "121170",
+          "countrycode": "RU",
+          "extent": [
+            37.5241156,
+            55.741217,
+            37.5247754,
+            55.7406124
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5244293,
+            55.7409247
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 8304323,
+          "osm_key": "building",
+          "osm_value": "service",
+          "type": "house",
+          "housenumber": "36 с36",
+          "street": "Кутузовский проспект",
+          "district": "Дорогомилово",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "121170",
+          "countrycode": "RU",
+          "extent": [
+            37.5284919,
+            55.7402302,
+            37.5287557,
+            55.7400959
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5286238,
+            55.7401631
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 52923603,
+          "osm_key": "building",
+          "osm_value": "kiosk",
+          "type": "house",
+          "housenumber": "36 с39",
+          "street": "Кутузовский проспект",
+          "district": "Дорогомилово",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "121170",
+          "countrycode": "RU",
+          "extent": [
+            37.5273076,
+            55.7396929,
+            37.5277612,
+            55.7394757
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5275063,
+            55.7395892
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Калашный переулок, 5": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 3876413469,
+          "osm_key": "amenity",
+          "osm_value": "cafe",
+          "type": "house",
+          "housenumber": "5",
+          "name": "Skuratov Coffee",
+          "street": "Калашный переулок",
+          "district": "Пресненский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125009",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6014699,
+            55.7551066
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 52813039,
+          "osm_key": "building",
+          "osm_value": "office",
+          "type": "house",
+          "housenumber": "12 с5",
+          "street": "Калашный переулок",
+          "district": "Пресненский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "119049",
+          "countrycode": "RU",
+          "extent": [
+            37.60168,
+            55.7560698,
+            37.6019556,
+            55.7558328
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6018306,
+            55.7559348
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, проспект Мира, 26 ст1": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 402442,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "119 с26",
+          "name": "Павильон № 26. Музей транспорта Москвы",
+          "street": "проспект Мира",
+          "locality": "Выставка достижений народного хозяйства",
+          "district": "Останкинский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "129223",
+          "countrycode": "RU",
+          "extent": [
+            37.6205565,
+            55.8345814,
+            37.6217967,
+            55.834116
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6213784,
+            55.834351
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 152802730,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "26 с5",
+          "street": "проспект Мира",
+          "district": "Мещанский район",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "129090",
+          "countrycode": "RU",
+          "extent": [
+            37.6341976,
+            55.7773681,
+            37.6345823,
+            55.7772273
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6343899,
+            55.7772977
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 152801898,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "26 с10",
+          "street": "проспект Мира",
+          "district": "Мещанский район",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "129090",
+          "countrycode": "RU",
+          "extent": [
+            37.6356595,
+            55.7777398,
+            37.6366302,
+            55.7773043
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6360775,
+            55.7775485
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, улица Александра Невского, 1": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 8895366256,
+          "osm_key": "amenity",
+          "osm_value": "cafe",
+          "type": "house",
+          "housenumber": "1",
+          "name": "Skuratov Coffee",
+          "street": "улица Александра Невского",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125047",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5926012,
+            55.7750364
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 1403812,
+          "osm_key": "building",
+          "osm_value": "apartments",
+          "type": "house",
+          "housenumber": "1",
+          "street": "улица Александра Невского",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125047",
+          "countrycode": "RU",
+          "extent": [
+            37.5915185,
+            55.7758749,
+            37.5929247,
+            55.7746526
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5923015,
+            55.7752517
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 97056936,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "1 с2",
+          "street": "улица Александра Невского",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125047",
+          "countrycode": "RU",
+          "extent": [
+            37.5915212,
+            55.7752745,
+            37.5918868,
+            55.7750258
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5917024,
+            55.7751717
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Благовещенский переулок, 1Б": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 48417414,
+          "osm_key": "building",
+          "osm_value": "commercial",
+          "type": "house",
+          "housenumber": "1Б",
+          "street": "Благовещенский переулок",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "123001",
+          "countrycode": "RU",
+          "extent": [
+            37.5975604,
+            55.7674226,
+            37.5977981,
+            55.7672054
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5976793,
+            55.767314
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Нижняя Красносельская, 35 стр 49": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 60903189,
+          "osm_key": "building",
+          "osm_value": "apartments",
+          "type": "house",
+          "housenumber": "35 с49",
+          "street": "Нижняя Красносельская улица",
+          "district": "Басманный",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "105066",
+          "countrycode": "RU",
+          "extent": [
+            37.6714283,
+            55.7761054,
+            37.6726485,
+            55.7752547
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6720195,
+            55.7756686
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Рочдельская, 15 стр1": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 48200990,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "15 с44",
+          "street": "Рочдельская улица",
+          "district": "Пресненский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "123376",
+          "countrycode": "RU",
+          "extent": [
+            37.5665093,
+            55.7562744,
+            37.5669538,
+            55.7559211
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5667316,
+            55.7560978
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 48200989,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "15 с43",
+          "street": "Рочдельская улица",
+          "district": "Пресненский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "123376",
+          "countrycode": "RU",
+          "extent": [
+            37.5656563,
+            55.7564306,
+            37.566378,
+            55.7557176
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5660172,
+            55.7560796
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 38938880,
+          "osm_key": "building",
+          "osm_value": "office",
+          "type": "house",
+          "housenumber": "15 с35",
+          "street": "Рочдельская улица",
+          "district": "Пресненский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "123376",
+          "countrycode": "RU",
+          "extent": [
+            37.5614393,
+            55.7569883,
+            37.5638571,
+            55.7565031
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.562623,
+            55.7567002
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Мясницкая, 13 стр2": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 52829398,
+          "osm_key": "building",
+          "osm_value": "commercial",
+          "type": "house",
+          "housenumber": "13 с13",
+          "street": "Мясницкая улица",
+          "district": "Красносельский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "101000",
+          "countrycode": "RU",
+          "extent": [
+            37.6328099,
+            55.7627867,
+            37.633543,
+            55.7624179
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6333101,
+            55.7626449
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 8911011,
+          "osm_key": "building",
+          "osm_value": "commercial",
+          "type": "house",
+          "housenumber": "13 с18",
+          "street": "Мясницкая улица",
+          "district": "Красносельский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "101000",
+          "countrycode": "RU",
+          "extent": [
+            37.6324999,
+            55.7638428,
+            37.6336395,
+            55.7626367
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6330559,
+            55.7632325
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 10842713,
+          "osm_key": "building",
+          "osm_value": "office",
+          "type": "house",
+          "housenumber": "13 с1",
+          "street": "Мясницкая улица",
+          "district": "Красносельский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "101000",
+          "countrycode": "RU",
+          "extent": [
+            37.6325996,
+            55.7623683,
+            37.633589,
+            55.7618292
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.632945,
+            55.7620987
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Комсомольский проспект, 24/1": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 45466613,
+          "osm_key": "building",
+          "osm_value": "warehouse",
+          "type": "house",
+          "housenumber": "24 с1",
+          "street": "Комсомольский проспект",
+          "district": "Хамовники",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "119146",
+          "countrycode": "RU",
+          "extent": [
+            37.5806375,
+            55.7286553,
+            37.5811894,
+            55.7282962
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5809135,
+            55.7284758
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 45466611,
+          "osm_key": "building",
+          "osm_value": "warehouse",
+          "type": "house",
+          "housenumber": "24 с1",
+          "name": "Торговый центр \"К-24\"",
+          "street": "Комсомольский проспект",
+          "locality": "квартал 538",
+          "district": "Хамовники",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "119146",
+          "countrycode": "RU",
+          "extent": [
+            37.5796378,
+            55.7289759,
+            37.5814986,
+            55.7278013
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5799916,
+            55.7285199
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 45466612,
+          "osm_key": "building",
+          "osm_value": "warehouse",
+          "type": "house",
+          "housenumber": "24 с2",
+          "street": "Комсомольский проспект",
+          "locality": "квартал 538",
+          "district": "Хамовники",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "119146",
+          "countrycode": "RU",
+          "extent": [
+            37.5802636,
+            55.7286569,
+            37.5809978,
+            55.7281148
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5806307,
+            55.7283859
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Новодмитровская, 1с27": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1212889137,
+          "osm_key": "highway",
+          "osm_value": "unclassified",
+          "type": "street",
+          "name": "Большая Новодмитровская улица",
+          "district": "Бутырский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "127015",
+          "countrycode": "RU",
+          "extent": [
+            37.5858246,
+            55.7977049,
+            37.5858773,
+            55.7973905
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5858509,
+            55.7975477
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1431807186,
+          "osm_key": "highway",
+          "osm_value": "unclassified",
+          "type": "street",
+          "name": "Новодмитровская улица",
+          "district": "Бутырский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "127015",
+          "countrycode": "RU",
+          "extent": [
+            37.5888501,
+            55.806595,
+            37.5888932,
+            55.8064851
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5888716,
+            55.8065401
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 569713056,
+          "osm_key": "highway",
+          "osm_value": "residential",
+          "type": "street",
+          "name": "Новодмитровская улица",
+          "district": "Бутырский",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "127015",
+          "countrycode": "RU",
+          "extent": [
+            37.584092,
+            55.8058912,
+            37.5841849,
+            55.8058795
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5841385,
+            55.8058854
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, 1-я Ямского Поля, 1к1": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 83604722,
+          "osm_key": "highway",
+          "osm_value": "unclassified",
+          "type": "street",
+          "name": "1-я улица Ямского Поля",
+          "district": "Беговой",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125040",
+          "countrycode": "RU",
+          "extent": [
+            37.5812915,
+            55.7854522,
+            37.5855204,
+            55.7787855
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5840668,
+            55.7816602
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 1876308715,
+          "osm_key": "highway",
+          "osm_value": "bus_stop",
+          "type": "house",
+          "name": "1-я улица Ямского Поля",
+          "street": "1-я улица Ямского Поля",
+          "district": "Беговой",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125040",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5852198,
+            55.7847275
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 19589526,
+          "osm_key": "building",
+          "osm_value": "construction",
+          "type": "house",
+          "housenumber": "1",
+          "street": "1-я улица Ямского Поля",
+          "district": "Беговой",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125040",
+          "countrycode": "RU",
+          "extent": [
+            37.5807169,
+            55.7813567,
+            37.5832341,
+            55.7797827
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5816027,
+            55.780614
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Усиевича, 12": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 961576186,
+          "osm_key": "building",
+          "osm_value": "retail",
+          "type": "house",
+          "housenumber": "12",
+          "name": "Место встречи \"Баку\"",
+          "street": "улица Усиевича",
+          "district": "Аэропорт",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125319",
+          "countrycode": "RU",
+          "extent": [
+            37.5276259,
+            55.8065211,
+            37.5286718,
+            55.8057899
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5281109,
+            55.8061293
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 12649967342,
+          "osm_key": "amenity",
+          "osm_value": "cafe",
+          "type": "house",
+          "housenumber": "12",
+          "name": "Skuratov Coffee",
+          "street": "улица Усиевича",
+          "district": "Аэропорт",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125319",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5277063,
+            55.8059828
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 12649967339,
+          "osm_key": "shop",
+          "osm_value": "supermarket",
+          "type": "house",
+          "housenumber": "12",
+          "name": "Магнит",
+          "street": "улица Усиевича",
+          "district": "Аэропорт",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125319",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.5283943,
+            55.8063657
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Большой Овчинниковский переулок, 16": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 1394751167,
+          "osm_key": "shop",
+          "osm_value": "clothes",
+          "type": "house",
+          "housenumber": "16",
+          "name": "Butik.ru",
+          "street": "Большой Овчинниковский переулок",
+          "district": "Замоскворечье",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "115035",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.630221,
+            55.7444518
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 3339601856,
+          "osm_key": "amenity",
+          "osm_value": "cafe",
+          "type": "house",
+          "housenumber": "16",
+          "name": "Шыкыдым",
+          "street": "Большой Овчинниковский переулок",
+          "district": "Замоскворечье",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "115035",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6299123,
+            55.7445332
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 3339600034,
+          "osm_key": "shop",
+          "osm_value": "supermarket",
+          "type": "house",
+          "housenumber": "16",
+          "name": "Атак",
+          "street": "Большой Овчинниковский переулок",
+          "district": "Замоскворечье",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "115035",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6300974,
+            55.7445831
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Столешников переулок, 11": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 13274848501,
+          "osm_key": "amenity",
+          "osm_value": "cafe",
+          "type": "house",
+          "housenumber": "11",
+          "name": "Skuratov Coffee",
+          "street": "Столешников переулок",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "435678",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6154561,
+            55.7636525
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 19784769,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "11",
+          "street": "Столешников переулок",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "435678",
+          "countrycode": "RU",
+          "extent": [
+            37.6152031,
+            55.7640182,
+            37.616207,
+            55.7632135
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6153977,
+            55.7636606
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 13274854501,
+          "osm_key": "amenity",
+          "osm_value": "restaurant",
+          "type": "house",
+          "housenumber": "11",
+          "name": "Found",
+          "street": "Столешников переулок",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "435678",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6154477,
+            55.7637912
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Лялин переулок, 5с1": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 669048481,
+          "osm_key": "highway",
+          "osm_value": "unclassified",
+          "type": "street",
+          "name": "Лялин переулок",
+          "district": "Басманный",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "105062",
+          "countrycode": "RU",
+          "extent": [
+            37.6533066,
+            55.7563432,
+            37.6536562,
+            55.7562323
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.653497,
+            55.7562691
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 669042717,
+          "osm_key": "highway",
+          "osm_value": "residential",
+          "type": "street",
+          "name": "Лялин переулок",
+          "district": "Басманный",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "105062",
+          "countrycode": "RU",
+          "extent": [
+            37.6510438,
+            55.7607914,
+            37.6511542,
+            55.7606912
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.651099,
+            55.7607413
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Столешников переулок, 9с3": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 808485653,
+          "osm_key": "highway",
+          "osm_value": "service",
+          "type": "street",
+          "name": "Столешников переулок",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "125375",
+          "countrycode": "RU",
+          "extent": [
+            37.6097962,
+            55.7614927,
+            37.6100312,
+            55.7614092
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.609913,
+            55.7614528
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 23378604,
+          "osm_key": "highway",
+          "osm_value": "pedestrian",
+          "type": "street",
+          "name": "Столешников переулок",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "435678",
+          "countrycode": "RU",
+          "extent": [
+            37.6134389,
+            55.7635971,
+            37.6173448,
+            55.7625724
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6153887,
+            55.763097
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 4656724431,
+          "osm_key": "highway",
+          "osm_value": "bus_stop",
+          "type": "house",
+          "name": "Столешников переулок",
+          "street": "улица Петровка",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "107031",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6177053,
+            55.7625277
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Садовническая улица, 82с2": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1348336642,
+          "osm_key": "highway",
+          "osm_value": "tertiary",
+          "type": "street",
+          "name": "Садовническая улица",
+          "district": "Замоскворечье",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "115035",
+          "countrycode": "RU",
+          "extent": [
+            37.630533,
+            55.7470735,
+            37.6317069,
+            55.7468006
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6311199,
+            55.7469368
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1348438431,
+          "osm_key": "highway",
+          "osm_value": "residential",
+          "type": "street",
+          "name": "Садовническая улица",
+          "district": "Замоскворечье",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "115035",
+          "countrycode": "RU",
+          "extent": [
+            37.6376321,
+            55.7444794,
+            37.6388524,
+            55.7433449
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.638255,
+            55.7439261
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Переведеновский переулок, 18с15": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 77503711,
+          "osm_key": "highway",
+          "osm_value": "residential",
+          "type": "street",
+          "name": "Переведеновский переулок",
+          "district": "Басманный",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "105082",
+          "countrycode": "RU",
+          "extent": [
+            37.6887263,
+            55.780119,
+            37.6904018,
+            55.7793845
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.689564,
+            55.7797518
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1428182443,
+          "osm_key": "highway",
+          "osm_value": "tertiary",
+          "type": "street",
+          "name": "Переведеновский переулок",
+          "district": "Басманный",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "105082",
+          "countrycode": "RU",
+          "extent": [
+            37.6821491,
+            55.7768638,
+            37.683374,
+            55.7763923
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6827744,
+            55.7765796
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Большой Палашёвский переулок, 8": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 4728996943,
+          "osm_key": "shop",
+          "osm_value": "clothes",
+          "type": "house",
+          "housenumber": "14/7",
+          "name": "First D8",
+          "street": "Большой Палашёвский переулок",
+          "district": "Тверской",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "123104",
+          "countrycode": "RU"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.601003,
+            55.7645855
+          ]
+        }
+      }
+    ]
+  },
+  "Москва, Крымский Вал, 10": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 549066,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "10",
+          "street": "улица Крымский Вал",
+          "district": "Якиманка",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "119049",
+          "countrycode": "RU",
+          "extent": [
+            37.6038101,
+            55.7361356,
+            37.6077967,
+            55.7339401
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6066186,
+            55.7350619
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 374948806,
+          "osm_key": "building",
+          "osm_value": "retail",
+          "type": "house",
+          "housenumber": "10 с2",
+          "street": "улица Крымский Вал",
+          "district": "Якиманка",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "119049",
+          "countrycode": "RU",
+          "extent": [
+            37.6049317,
+            55.7360932,
+            37.6054526,
+            55.7358481
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6052394,
+            55.7360003
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 239078025,
+          "osm_key": "building",
+          "osm_value": "retail",
+          "type": "house",
+          "housenumber": "10 c2",
+          "street": "улица Крымский Вал",
+          "district": "Якиманка",
+          "city": "Москва",
+          "state": "Москва",
+          "country": "Россия",
+          "postcode": "119049",
+          "countrycode": "RU",
+          "extent": [
+            37.6057228,
+            55.732542,
+            37.6059547,
+            55.732418
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.6058387,
+            55.73248
+          ]
+        }
+      }
+    ]
+  }
+}

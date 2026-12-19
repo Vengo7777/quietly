@@ -1,0 +1,14 @@
+{
+  "route": "Спортивная → Лужнецкая набережная → Воробьёвы горы",
+  "distance_m": 3586.4,
+  "duration_s": 2868.7,
+  "waypoint_snap_distances_m": [
+    2.607416609,
+    0,
+    0,
+    0,
+    3.668409381
+  ],
+  "provider": "FOSSGIS walking OSRM",
+  "checked_at": "2026-12-18"
+}

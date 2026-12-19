@@ -1,0 +1,108 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: quietly
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: quietly-runtime
+  namespace: quietly
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: quietly
+  namespace: quietly
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: quietly
+  template:
+    metadata:
+      labels:
+        app: quietly
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: quietly
+          image: quietly:local
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8877
+          env:
+            - name: QUIET_BIND
+              value: 0.0.0.0
+            - name: QUIET_ALLOWED_HOSTS
+              value: '127.0.0.1:8877,localhost:8877,127.0.0.1:18877,localhost:18877'
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: [ALL]
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: '2'
+              memory: 1Gi
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: 8877
+              httpHeaders:
+                - name: Host
+                  value: '127.0.0.1:8877'
+            initialDelaySeconds: 5
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8877
+              httpHeaders:
+                - name: Host
+                  value: '127.0.0.1:8877'
+            initialDelaySeconds: 15
+            periodSeconds: 15
+          volumeMounts:
+            - name: runtime
+              mountPath: /app/.runtime
+            - name: temporary
+              mountPath: /tmp
+      volumes:
+        - name: runtime
+          persistentVolumeClaim:
+            claimName: quietly-runtime
+        - name: temporary
+          emptyDir:
+            medium: Memory
+            sizeLimit: 64Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: quietly
+  namespace: quietly
+spec:
+  type: ClusterIP
+  selector:
+    app: quietly
+  ports:
+    - port: 8877
+      targetPort: 8877

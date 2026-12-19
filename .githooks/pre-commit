@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+voice_python=python3
+if [ -f server/.voice_python ]; then
+  voice_python=$(cat server/.voice_python)
+fi
+exec "$voice_python" tools/check.py --voice --build

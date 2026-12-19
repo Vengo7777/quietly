@@ -1,0 +1,370 @@
+[
+  {
+    "name": "ABC Coffee Roasters · OPERA",
+    "address": "Москва, Большая Никитская улица, 19/16с1",
+    "lat": 55.757009,
+    "lon": 37.600846,
+    "source": "https://abc-roasters.com/locations",
+    "coordinate_status": "official_venue_point",
+    "brand": "ABC Coffee Roasters"
+  },
+  {
+    "name": "ABC Coffee Roasters · GALLERY",
+    "address": "Москва, Ордынский тупик, 4А",
+    "lat": 55.741206,
+    "lon": 37.623277,
+    "source": "https://abc-roasters.com/locations",
+    "coordinate_status": "official_venue_point",
+    "brand": "ABC Coffee Roasters"
+  },
+  {
+    "name": "ABC Coffee Roasters · UNIVERSITY",
+    "address": "Москва, Милютинский переулок, 3",
+    "lat": 55.761507,
+    "lon": 37.631424,
+    "source": "https://abc-roasters.com/locations",
+    "coordinate_status": "official_venue_point",
+    "brand": "ABC Coffee Roasters"
+  },
+  {
+    "name": "ABC Coffee Roasters · IMPERIA",
+    "address": "Москва, Пресненская набережная, 6с2",
+    "lat": 55.748179,
+    "lon": 37.540245,
+    "source": "https://abc-roasters.com/locations",
+    "coordinate_status": "official_venue_point",
+    "brand": "ABC Coffee Roasters"
+  },
+  {
+    "name": "ABC Coffee Roasters · FALCON",
+    "address": "Москва, Ленинградский проспект, 72к1",
+    "lat": 55.805791,
+    "lon": 37.520348,
+    "source": "https://abc-roasters.com/locations",
+    "coordinate_status": "official_venue_point",
+    "brand": "ABC Coffee Roasters"
+  },
+  {
+    "name": "ABC Coffee Roasters · GARDENS",
+    "address": "Москва, улица Усачёва, 11И",
+    "lat": 55.727445,
+    "lon": 37.570626,
+    "source": "https://abc-roasters.com/locations",
+    "coordinate_status": "official_venue_point",
+    "brand": "ABC Coffee Roasters"
+  },
+  {
+    "name": "ABC Coffee Roasters · CHINATOWN",
+    "address": "Москва, улица Покровка, 7/9-11к1",
+    "lat": 55.759066,
+    "lon": 37.642231,
+    "source": "https://abc-roasters.com/locations",
+    "coordinate_status": "official_venue_point",
+    "brand": "ABC Coffee Roasters"
+  },
+  {
+    "name": "ABC Coffee Roasters · Lucky",
+    "address": "Москва, 2-я Звенигородская улица, 12с1",
+    "lat": 55.762237,
+    "lon": 37.557816,
+    "source": "https://abc-roasters.com/locations",
+    "coordinate_status": "official_venue_point",
+    "brand": "ABC Coffee Roasters"
+  },
+  {
+    "name": "Cosmic latte на Заморёнова",
+    "address": "Москва, улица Заморёнова, 12с1",
+    "lat": 55.759669,
+    "lon": 37.573474,
+    "source": "https://cosmiclatte.coffee/coffeeshops",
+    "coordinate_status": "official_venue_point",
+    "brand": "Cosmic Latte"
+  },
+  {
+    "name": "Cosmic latte на Новом Арбате",
+    "address": "Москва, улица Новый Арбат, 21с1",
+    "lat": 55.752126,
+    "lon": 37.58461,
+    "source": "https://cosmiclatte.coffee/coffeeshops",
+    "coordinate_status": "official_venue_point",
+    "brand": "Cosmic Latte"
+  },
+  {
+    "name": "Cosmic latte на Пресне",
+    "address": "Москва, Ходынская улица, 2",
+    "lat": 55.770247,
+    "lon": 37.565059,
+    "source": "https://cosmiclatte.coffee/coffeeshops",
+    "coordinate_status": "official_venue_point",
+    "brand": "Cosmic Latte"
+  },
+  {
+    "name": "Cosmic latte на Якиманке",
+    "address": "Москва, Якиманский переулок, 6с1",
+    "lat": 55.7332876,
+    "lon": 37.6101048,
+    "source": "https://cosmiclatte.coffee/coffeeshops",
+    "coordinate_status": "official_venue_point",
+    "brand": "Cosmic Latte"
+  },
+  {
+    "name": "Аэроплан кофе",
+    "address": "Москва, Ул. Пятницкая, 65/10",
+    "lat": 55.732666015625,
+    "lon": 37.62746810913086,
+    "source": "https://coffeemap.ru/coffee/moscow/aeroplan-kofe-194",
+    "coordinate_status": "directory_point",
+    "brand": "Аэроплан кофе",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Без Рецепта",
+    "address": "Москва, Ул. Кутузовский проспект, 1/7,  Friends Social Club",
+    "lat": 55.74999618530273,
+    "lon": 37.5714225769043,
+    "source": "https://coffeemap.ru/coffee/moscow/bez-retsepta-197",
+    "coordinate_status": "directory_point",
+    "brand": "Без Рецепта",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Блэк Милк",
+    "address": "Москва, Чистопрудный б-р, 12к4",
+    "lat": 55.76215362548828,
+    "lon": 37.64245986938477,
+    "source": "https://coffeemap.ru/coffee/moscow/blek-milk-198",
+    "coordinate_status": "directory_point",
+    "brand": "Блэк Милк",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Бодрый Макс",
+    "address": "Москва, Ул. Бульвар Генерала Карбышева, 13А",
+    "lat": 55.7811279296875,
+    "lon": 37.46895599365234,
+    "source": "https://coffeemap.ru/coffee/moscow/bodryy-maks-199",
+    "coordinate_status": "directory_point",
+    "brand": "Бодрый Макс",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Борис Сонный",
+    "address": "Москва, Ул. Селезневская, 32",
+    "lat": 55.78089141845703,
+    "lon": 37.61184692382812,
+    "source": "https://coffeemap.ru/coffee/moscow/boris-sonnyy-200",
+    "coordinate_status": "directory_point",
+    "brand": "Борис Сонный",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Bro.We",
+    "address": "Москва, Ул. Татарская, 5, стр. 1",
+    "lat": 55.73473739624023,
+    "lon": 37.63793563842773,
+    "source": "https://coffeemap.ru/coffee/moscow/bro-we-31",
+    "coordinate_status": "directory_point",
+    "brand": "Bro.We",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Cappuccino Kids",
+    "address": "Москва, Ул. Кедрова, 14к3, кинотеатр \"Салют\"",
+    "lat": 55.68282699584961,
+    "lon": 37.57122802734375,
+    "source": "https://coffeemap.ru/coffee/moscow/cappuccino-kids-38",
+    "coordinate_status": "directory_point",
+    "brand": "Cappuccino Kids",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Даблби",
+    "address": "Москва, Новодевичий проезд, 4",
+    "lat": 55.72901153564453,
+    "lon": 37.55850219726562,
+    "source": "https://coffeemap.ru/coffee/moscow/dablbi-210",
+    "coordinate_status": "directory_point",
+    "brand": "Даблби",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "David B. Cafe",
+    "address": "Москва, Большой Палашевский пер., 8",
+    "lat": 55.7640266418457,
+    "lon": 37.59851455688477,
+    "source": "https://coffeemap.ru/coffee/moscow/david-b-cafe-62",
+    "coordinate_status": "directory_point",
+    "brand": "David B. Cafe",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Дегтярный",
+    "address": "Москва, Дегтярный переулок, 5с1",
+    "lat": 55.7680549621582,
+    "lon": 37.60163879394531,
+    "source": "https://coffeemap.ru/coffee/moscow/degtyarnyy-212",
+    "coordinate_status": "directory_point",
+    "brand": "Дегтярный",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Делюсь Душой",
+    "address": "Москва, Ул. Пятницкая, 53/18с1",
+    "lat": 55.73530578613281,
+    "lon": 37.62791061401367,
+    "source": "https://coffeemap.ru/coffee/moscow/delyus-dushoy-213",
+    "coordinate_status": "directory_point",
+    "brand": "Делюсь Душой",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Engineer Coffee",
+    "address": "Москва, Первомайская ул., 3А, Долгопрудный",
+    "lat": 55.926228,
+    "lon": 37.52219,
+    "source": "https://coffeemap.ru/coffee/moscow/engineer-coffee-593",
+    "coordinate_status": "directory_point",
+    "brand": "Engineer Coffee",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "FINE | кофе бар",
+    "address": "Москва, Ул. Волхонка, 9с2",
+    "lat": 55.74714660644531,
+    "lon": 37.60802459716797,
+    "source": "https://coffeemap.ru/coffee/moscow/fine-kofe-bar-77",
+    "coordinate_status": "directory_point",
+    "brand": "FINE | кофе бар",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "ГедОнли",
+    "address": "Москва, Сельскохозяйственная, 38к1",
+    "lat": 55.84759902954102,
+    "lon": 37.62951278686523,
+    "source": "https://coffeemap.ru/coffee/moscow/gedonli-205",
+    "coordinate_status": "directory_point",
+    "brand": "ГедОнли",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Jungle Brothers",
+    "address": "Москва, Ул. Профсоюзная, 76, БЦ \"Галерея 76\"",
+    "lat": 55.66094207763672,
+    "lon": 37.54380798339844,
+    "source": "https://coffeemap.ru/coffee/moscow/jungle-brothers-96",
+    "coordinate_status": "directory_point",
+    "brand": "Jungle Brothers",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Кофе Бюро",
+    "address": "Москва, Славянская пл., 2/5/4с3",
+    "lat": 55.7531852722168,
+    "lon": 37.63470840454102,
+    "source": "https://coffeemap.ru/coffee/moscow/kofe-byuro-230",
+    "coordinate_status": "directory_point",
+    "brand": "Кофе Бюро",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Limbo",
+    "address": "Москва, ул. Новослободская, 73с1",
+    "lat": 55.79043960571289,
+    "lon": 37.58971786499023,
+    "source": "https://coffeemap.ru/coffee/moscow/limbo-105",
+    "coordinate_status": "directory_point",
+    "brand": "Limbo",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Лицей",
+    "address": "Москва, Лялин пер, 8/2",
+    "lat": 55.76025009155273,
+    "lon": 37.65146636962891,
+    "source": "https://coffeemap.ru/coffee/moscow/litsey-245",
+    "coordinate_status": "directory_point",
+    "brand": "Лицей",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Озеро",
+    "address": "Москва, Подколокольный пер., 11/11/1с2",
+    "lat": 55.75283,
+    "lon": 37.642447,
+    "source": "https://coffeemap.ru/coffee/moscow/ozero-650",
+    "coordinate_status": "directory_point",
+    "brand": "Озеро",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Салют",
+    "address": "Москва, Страстной бульвар, 12с5",
+    "lat": 55.76692581176758,
+    "lon": 37.61238861083984,
+    "source": "https://coffeemap.ru/coffee/moscow/salyut-276",
+    "coordinate_status": "directory_point",
+    "brand": "Салют",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Сандра БУЛОК",
+    "address": "Москва, ул. Садовническая, 80",
+    "lat": 55.7371940612793,
+    "lon": 37.64039611816406,
+    "source": "https://coffeemap.ru/coffee/moscow/sandra-bulok-277",
+    "coordinate_status": "directory_point",
+    "brand": "Сандра БУЛОК",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Соавторы",
+    "address": "Москва, Складочная ул., 2",
+    "lat": 55.800252,
+    "lon": 37.597037,
+    "source": "https://coffeemap.ru/coffee/moscow/soavtory-652",
+    "coordinate_status": "directory_point",
+    "brand": "Соавторы",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "СОЮЗ кофейное товарищество",
+    "address": "Москва, ул. Анны Северьяновой, 3с4",
+    "lat": 55.7573356628418,
+    "lon": 37.55300521850586,
+    "source": "https://coffeemap.ru/coffee/moscow/soyuz-kofeynoe-tovarischestvo-285",
+    "coordinate_status": "directory_point",
+    "brand": "СОЮЗ кофейное товарищество",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Ветер",
+    "address": "Москва, Болотная наб., 3, стр. 2",
+    "lat": 55.73996,
+    "lon": 37.609386,
+    "source": "https://coffeemap.ru/coffee/moscow/veter-617",
+    "coordinate_status": "directory_point",
+    "brand": "Ветер",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "Вместе Лучше",
+    "address": "Москва, Хорошевское шоссе, 25ак2",
+    "lat": 55.77547073364258,
+    "lon": 37.52812957763672,
+    "source": "https://coffeemap.ru/coffee/moscow/vmeste-luchshe-562",
+    "coordinate_status": "directory_point",
+    "brand": "Вместе Лучше",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  },
+  {
+    "name": "White Night",
+    "address": "Москва, Винницкая ул., 8, корп. 4",
+    "lat": 55.70217,
+    "lon": 37.492805,
+    "source": "https://coffeemap.ru/coffee/moscow/white-night-492",
+    "coordinate_status": "directory_point",
+    "brand": "White Night",
+    "summary": "Кофейная остановка из каталога «Кофейная карта». Доступ, актуальные часы и уровень шума перед визитом нужно уточнить."
+  }
+]

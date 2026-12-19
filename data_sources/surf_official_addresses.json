@@ -1,0 +1,797 @@
+[
+  {
+    "name": "Surf Coffee × Afimall",
+    "address": "Москва, ТЦ \"Афимолл\", 2 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Akademik",
+    "address": "Москва, проспект Вернадского, 41",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Action",
+    "address": "Москва, ул. Вильгельма Пика, 1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Alaia",
+    "address": "Москва, ул. Вавилова, 4",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Amen",
+    "address": "Москва, ТЦ Kvartal West, 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Amur",
+    "address": "Москва, ул. Амурская, 1Ак5",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Anthill",
+    "address": "Москва, Пресненская набережная, 12",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Astra",
+    "address": "Москва, ул. Авиаторов 3Б",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Arbat",
+    "address": "Москва, ул. Новый Арбат, 7А",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Arma",
+    "address": "Москва, Нижний Сусальный переулок, 5с2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Arts",
+    "address": "Москва, ул. Архитектора Щусева, 2к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Atrium",
+    "address": "Москва, ТЦ \"Атриум\", 4 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Aviapark",
+    "address": "Москва, ТЦ \"Авиапарк\", 3 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Baikonur",
+    "address": "Москва, ТЦ \"Байконур\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Baze",
+    "address": "Москва, Ленинградский проспект, 75к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Belka",
+    "address": "Москва, ул. Бутырский Вал, 4",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Boat",
+    "address": "Москва, ул. Корабельная, 3А",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Bonnie",
+    "address": "Москва, ул. Большая Почтовая, 28к3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Botanica",
+    "address": "Москва, 1-я ул. Леонова, 18",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Blue Sky",
+    "address": "Москва, Волоколамское шоссе, 71к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Bless",
+    "address": "Москва, ул. Олонецкая, 6",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Bike",
+    "address": "Москва, 2-я черногрязская 6к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Boom",
+    "address": "Москва, ул. Рождественка, 5/7c2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Bove",
+    "address": "Москва, проспект Академика Сахарова, 7",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Brave",
+    "address": "Москва, бульвар Генерала Карбышева, 11",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Cave",
+    "address": "Москва, Новокузнецкая, 6",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Chiller",
+    "address": "Москва, 2-я Звенигородская, 16",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Cherry",
+    "address": "Москва, ул. Новочеремушкинская, 17",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Cutback",
+    "address": "Москва, ул. Бумажный проезд, 19с2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Campus",
+    "address": "Москва, ул. Берзарина, 32",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Classic",
+    "address": "Москва, ул. Верхняя Масловка, 20с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Core",
+    "address": "Москва, ул. 2-я Брестская 37с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Change",
+    "address": "Москва, ул. Стремянный переулок, 38",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Discovery",
+    "address": "Москва, ул. Дыбенко, 7/1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Dream",
+    "address": "Москва, ул. Новослободская, 16А",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Drive",
+    "address": "Москва, Кронштадский бульвар, 6к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Depo",
+    "address": "Москва, Новорязанская, 23с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × East West",
+    "address": "Москва, ул. Усачёва, 3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Erudit",
+    "address": "Москва, Ломоносовский проспект, 25к5",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Element",
+    "address": "Москва, Весковский переулок, 3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Evergreen",
+    "address": "Москва, mon-fri 8:00 - 22:00",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Flacon",
+    "address": "Москва, ул. Б. Новодмитровская, 36с8",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Flat",
+    "address": "Москва, ул. Маршала Бирюзова, 18",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Fly",
+    "address": "Москва, ул. Люблинская, 78к3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Fjord",
+    "address": "Москва, Скандинавский бульвар, 12",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Flow",
+    "address": "Москва, Страстной бульвар, 8А",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Film",
+    "address": "Москва, ул. Новый Арбат, 24",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Grain",
+    "address": "Москва, Шелепихинская набережная, 34к2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Glow",
+    "address": "Москва, ул. Михайлова, 30Ак1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Grammy",
+    "address": "Москва, Варшавское шоссе, 150Б",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × G-Spot",
+    "address": "Москва, ул. Мясницкая, 16",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Hills",
+    "address": "Москва, Электролитный проезд, 7",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Highway",
+    "address": "Москва, Ленинградский проспект, 66",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Homie",
+    "address": "Москва, Проспект мира, 99",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Happiness",
+    "address": "Москва, ул. Дубининская, 59А",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × IQ",
+    "address": "Москва, Пресненская набережная, 10с2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Ice",
+    "address": "Москва, ул. Парковая, 5/23",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Industrial",
+    "address": "Москва, Багратионовский проезд, 5Ак1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Icity",
+    "address": "Москва, ул. Ермакова Роща, 1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Jazz",
+    "address": "Москва, ул. Сущевский Вал, 49",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Jolly",
+    "address": "Москва, ул. Митинская, 29",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Jewel",
+    "address": "Москва, Базовская 15Б к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × King",
+    "address": "Москва, Ленинградский проспект, 29к2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lucky",
+    "address": "Москва, ул. Бауманская, 33/2с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Le Fort",
+    "address": "Москва, ул. Красноказарменная, 14Ак5",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × La Vida",
+    "address": "Москва, 1-ый Котляковский переулок, 2Ак2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lilo",
+    "address": "Москва, ул. Ленинская Слобода, 26",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lineup",
+    "address": "Москва, ул. Покровка, 4с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lovely",
+    "address": "Москва, проспект Мира, 40",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lore",
+    "address": "Москва, ул. Краснопрудная, 22-24",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lips",
+    "address": "Москва, ул. Дмитрия Ульянова, 4к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lake",
+    "address": "Москва, ул. Озёрная, 44",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lazy",
+    "address": "Москва, Малая Филёвская 18",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Lunar",
+    "address": "Москва, Ленинский пр-т 38",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Mayak",
+    "address": "Москва, ул. Тверская, 25/12",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Master",
+    "address": "Москва, Каширское шоссе, 65к2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Marx",
+    "address": "Москва, ул. Таганская, 1/2с2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Moon",
+    "address": "Москва, ТЦ \"Орбита\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Metropolis",
+    "address": "Москва, тц \"Метрополис\", 2 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Neo",
+    "address": "Москва, Стремянный переулок, 2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Nikola",
+    "address": "Москва, Большой Черкасский переулок, 2/10",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × North West",
+    "address": "Москва, ул. Народное Ополчение, 15с5",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Noёl",
+    "address": "Москва, Волоколамское ш. 95/2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Neglinka",
+    "address": "Москва, ул. Неглинная, 14с1А",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Noble",
+    "address": "Москва, ул. Академика Павлова, 28",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Nazare",
+    "address": "Москва, ул. Тверская, 18к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Overhead",
+    "address": "Москва, Волгоградский проспект, 32/5к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Otto",
+    "address": "Москва, ул. Куусинена, 7к2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Oasis",
+    "address": "Москва, Орликов переулок, 8",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Ogni",
+    "address": "Москва, ул. Мосфильмовская, 98к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Oma",
+    "address": "Москва, ул. Очаковское шоссе, 3а",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Ostankino",
+    "address": "Москва, Огородный проезд, 16/1с3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Park Gorkogo",
+    "address": "Москва, ЦПКиО им М. Горького, Пушкинская набережная",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Pipe",
+    "address": "Москва, ул. Трубная, 26к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Pier",
+    "address": "Москва, Причальный проезд, 10к2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Pkrvk",
+    "address": "Москва, ул. Покровка, 31с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Pi",
+    "address": "Москва, ул. Остоженка, 3/14",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Pure",
+    "address": "Москва, Измайловский проезд, 5А",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Phoenix.",
+    "address": "Москва, просп. Мира, 119 с37",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Picture Disc",
+    "address": "Москва, ул. Авиаконструктора Миля, ЗА",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Presnya",
+    "address": "Москва, Пресненская набережная, 10",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × PitStop",
+    "address": "Москва, Коровинское шоссе 2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Ramenki",
+    "address": "Москва, ул. Винницкая, 8к4",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Race",
+    "address": "Москва, ул. Маргелова, 3к3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Riva",
+    "address": "Москва, ул. Виктора Маслова, 2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Red Village",
+    "address": "Москва, ул. Нижняя Красносельская, 35",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Republic",
+    "address": "Москва, ул. 1-я Тверская-Ямская, 10",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Revolution",
+    "address": "Москва, ул. Красная пресня, 30с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Roma",
+    "address": "Москва, шоссе Энтузиастов, 1к2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Rock",
+    "address": "Москва, ул. Шаболовка, 56",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Rail",
+    "address": "Москва, ул. Кожевническая, 1с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Sport",
+    "address": "Москва, ул. Усачёва, 62",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Slava",
+    "address": "Москва, 1-я ул. Ямского Поля, 1к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Salaris",
+    "address": "Москва, ТЦ \"Саларис\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Sababa",
+    "address": "Москва, Пятницкий переулок, 3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Swallow",
+    "address": "Москва, ТЦ \"Колумбус\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Secret Spot",
+    "address": "Москва, Конный переулок, 12",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Senlin",
+    "address": "Москва, Лобненская, 13к2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Strana",
+    "address": "Москва, Зубовский бульвар, 25к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Saturn",
+    "address": "Москва, 2-й Грайвороновский проезд, 44K3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Space",
+    "address": "Москва, ул. Липовой Рощи, 5к5",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Station",
+    "address": "Москва, ул. Земляной вал, 25",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Smile",
+    "address": "Москва, ТРЦ «Смоленский Пассаж», -1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Sever",
+    "address": "Москва, Дмитровское шоссе, 10/Ак1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Stitch",
+    "address": "Москва, ул. Рочдельская, 15с35",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Studio",
+    "address": "Москва, ул. Садовническая, 42с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Seasons",
+    "address": "Москва, ул. Охотный Ряд, 2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Solyanka",
+    "address": "Москва, ул. Солянка, 1/2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Sunrise",
+    "address": "Москва, ул. Киевская, 2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Seliger city",
+    "address": "Москва, Ильменсикй проезд, 14к3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Supernova",
+    "address": "Москва, Новинский бульвар, 7",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Superocean",
+    "address": "Москва, ул. Складочная, 1с38",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Sunday",
+    "address": "Москва, ул. Авиаторов, 1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Science",
+    "address": "Москва, Мичуринский проспект, 5",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Sretenka",
+    "address": "Москва, ул. Сретенка, 27с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Sydney",
+    "address": "Москва, ул. Шелепихинская наб., 40к1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Safari",
+    "address": "Москва, ТЦ \"Авеню\", 1 этаж",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Trinity",
+    "address": "Москва, ул. Мнёвники, 9",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × TGL",
+    "address": "Москва, ул. Тагильская, 4А",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Tag",
+    "address": "Москва, ул. Верхняя Радищевская, 13с1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Torii",
+    "address": "Москва, ул. 2-я Хуторская, 34",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Tech",
+    "address": "Москва, проспект Андропова, 10",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Twin Fin",
+    "address": "Москва, ул. Миклухо-Маклая, 43",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Takeoff",
+    "address": "Москва, проезд Аэропорта, 8c9",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Tale",
+    "address": "Москва, Анны Ахматовой 9",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Temple",
+    "address": "Москва, Ленинградский проспект, 36с38",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Umka",
+    "address": "Москва, Холодильный переулок, 3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Urban Jungle",
+    "address": "Москва, ул. Долгоруковская, 5",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Union",
+    "address": "Москва, ул. Русаковская, 22",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Val d'isere",
+    "address": "Москва, ул. Тверская, 4",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × VDNX",
+    "address": "Москва, ул. 2-я Останкинская, 3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Wings",
+    "address": "Москва, Осенний бульвар, 10к",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Xleb",
+    "address": "Москва, ул. Новодмитроская, 1с12",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Yakimanka",
+    "address": "Москва, ул. Большая Якиманка, 50",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Yellow",
+    "address": "Москва, ул. Заводская, с16, пом.3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Youth",
+    "address": "Москва, ул. Маршала Сергеева, 3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Yacht",
+    "address": "Москва, Ленинградское шоссе, 69к2",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Yard",
+    "address": "Москва, 1-я ул. Бухвостова, 2к3",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  },
+  {
+    "name": "Surf Coffee × Wonder",
+    "address": "Москва, пр-т Андропова 1",
+    "source": "https://www.surfcoffee.ru/opening_hours"
+  }
+]

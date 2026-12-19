@@ -1,0 +1,86 @@
+[
+  {
+    "url": "https://www.culture.ru/institutes/27050",
+    "id": 27050,
+    "name": "Музей русского импрессионизма",
+    "address": "г. Москва, Ленинградский пр-кт., д. 15",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.570302999999996,
+        55.78036
+      ]
+    },
+    "website": "http://www.rusimp.su"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/12309",
+    "id": 12309,
+    "name": "Музей AZ",
+    "address": "г. Москва, ул. Тверская-Ямская 2-Я, д. 20-22",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.59412600000002,
+        55.772087
+      ]
+    },
+    "website": "http://museum-az.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/25487",
+    "id": 25487,
+    "name": "Музей современного искусства «Гараж»",
+    "address": "г. Москва, ул. Крымский Вал, д. 9",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.60167360305787,
+        55.72786376375766
+      ]
+    },
+    "website": ""
+  },
+  {
+    "url": "https://www.culture.ru/institutes/22158",
+    "id": 22158,
+    "name": "Галерея «Беляево»",
+    "address": "г. Москва, ул. Профсоюзная, д. 100",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.525154,
+        55.645116
+      ]
+    },
+    "website": "https://belyaevo.vzmoscow.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/24752",
+    "id": 24752,
+    "name": "Галерея «На Шаболовке»",
+    "address": "г. Москва, ул. Серпуховский Вал,  д 24 корп 2",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.61017,
+        55.712847
+      ]
+    },
+    "website": "https://shabolovka.vzmoscow.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/87191",
+    "id": 87191,
+    "name": "Выставочный зал Варги",
+    "address": "г. Москва, ул. Академика Варги, д. 3",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.477947,
+        55.630121
+      ]
+    },
+    "website": "https://belyaevo.vzmoscow.ru/vargi"
+  }
+]

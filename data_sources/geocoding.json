@@ -1,0 +1,4593 @@
+{
+  "Москва, ТЦ \"Афимолл\", 2 этаж": [],
+  "Москва, проспект Вернадского, 41": [
+    {
+      "place_id": 194252772,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 23769778,
+      "lat": "55.6734672",
+      "lon": "37.5038342",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "41, проспект Вернадского, район Проспект Вернадского, Москва, Центральный федеральный округ, 119415, Россия",
+      "address": {
+        "house_number": "41",
+        "road": "проспект Вернадского",
+        "suburb": "район Проспект Вернадского",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119415",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6726945",
+        "55.6743058",
+        "37.5024399",
+        "37.5053430"
+      ]
+    }
+  ],
+  "Москва, ул. Вильгельма Пика, 1": [
+    {
+      "place_id": 193257604,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12778128814,
+      "lat": "55.8345721",
+      "lon": "37.6379451",
+      "category": "amenity",
+      "type": "pharmacy",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "amenity",
+      "name": "36,6",
+      "display_name": "36,6, 1, улица Вильгельма Пика, район Ростокино, Москва, Центральный федеральный округ, 127490, Россия",
+      "address": {
+        "amenity": "36,6",
+        "house_number": "1",
+        "road": "улица Вильгельма Пика",
+        "suburb": "район Ростокино",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127490",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8345221",
+        "55.8346221",
+        "37.6378951",
+        "37.6379951"
+      ]
+    }
+  ],
+  "Москва, ул. Вавилова, 4": [
+    {
+      "place_id": 195584805,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 46671683,
+      "lat": "55.6789727",
+      "lon": "37.5410316",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "84 к4, улица Вавилова, Ломоносовский район, Москва, Центральный федеральный округ, 119261, Россия",
+      "address": {
+        "house_number": "84 к4",
+        "road": "улица Вавилова",
+        "suburb": "Ломоносовский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119261",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6787808",
+        "55.6790423",
+        "37.5409046",
+        "37.5411587"
+      ]
+    }
+  ],
+  "Москва, ТЦ Kvartal West, 1 этаж": [],
+  "Москва, ул. Амурская, 1Ак5": [
+    {
+      "place_id": 195996908,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 235057461,
+      "lat": "55.8106658",
+      "lon": "37.7711628",
+      "category": "highway",
+      "type": "tertiary",
+      "place_rank": 26,
+      "importance": 0.05342241626611731,
+      "addresstype": "tertiary",
+      "name": "Амурская улица",
+      "display_name": "Амурская улица, район Гольяново, Москва, Центральный федеральный округ, 105425, Россия",
+      "address": {
+        "road": "Амурская улица",
+        "suburb": "район Гольяново",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105425",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8098799",
+        "55.8114517",
+        "37.7682034",
+        "37.7741223"
+      ]
+    }
+  ],
+  "Москва, Пресненская набережная, 12": [
+    {
+      "place_id": 433949547,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14060559,
+      "lat": "55.7496833",
+      "lon": "37.5375279",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Башня Федерация",
+      "display_name": "Башня Федерация, 12, Пресненская набережная, Пресненский район, Москва, Центральный федеральный округ, 123112, Россия",
+      "address": {
+        "building": "Башня Федерация",
+        "house_number": "12",
+        "road": "Пресненская набережная",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123112",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7491985",
+        "55.7502092",
+        "37.5361700",
+        "37.5386708"
+      ]
+    }
+  ],
+  "Москва, ул. Авиаторов 3Б": [
+    {
+      "place_id": 195993453,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1253018113,
+      "lat": "55.6432524",
+      "lon": "37.4004077",
+      "category": "building",
+      "type": "public",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "3Б, улица Авиаторов, район Солнцево, Москва, Центральный федеральный округ, 119297, Россия",
+      "address": {
+        "house_number": "3Б",
+        "road": "улица Авиаторов",
+        "suburb": "район Солнцево",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119297",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6429720",
+        "55.6435329",
+        "37.3999656",
+        "37.4008497"
+      ]
+    }
+  ],
+  "Москва, ул. Новый Арбат, 7А": [
+    {
+      "place_id": 194867825,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 9686055,
+      "lat": "55.7524689",
+      "lon": "37.5973421",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "7А, улица Новый Арбат, 36, район Арбат, Москва, Центральный федеральный округ, 127025, Россия",
+      "address": {
+        "house_number": "7А",
+        "road": "улица Новый Арбат",
+        "quarter": "36",
+        "suburb": "район Арбат",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127025",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7522901",
+        "55.7526705",
+        "37.5972466",
+        "37.5976101"
+      ]
+    }
+  ],
+  "Москва, Нижний Сусальный переулок, 5с2": [
+    {
+      "place_id": 194226272,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6864318,
+      "lat": "55.7604176",
+      "lon": "37.6622976",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "5 с2, Нижний Сусальный переулок, Бауманка, Басманный район, Москва, Центральный федеральный округ, 105064, Россия",
+      "address": {
+        "house_number": "5 с2",
+        "road": "Нижний Сусальный переулок",
+        "suburb": "Бауманка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105064",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7600102",
+        "55.7608314",
+        "37.6618857",
+        "37.6627333"
+      ]
+    }
+  ],
+  "Москва, ул. Архитектора Щусева, 2к1": [
+    {
+      "place_id": 195397096,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 12798908,
+      "lat": "55.7000782",
+      "lon": "37.6354492",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "2 к1, улица Архитектора Щусева, Жилой комплекс «ЗИЛАРТ», Даниловский район, Москва, Центральный федеральный округ, 115432, Россия",
+      "address": {
+        "house_number": "2 к1",
+        "road": "улица Архитектора Щусева",
+        "neighbourhood": "Жилой комплекс «ЗИЛАРТ»",
+        "suburb": "Даниловский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115432",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6996483",
+        "55.7005299",
+        "37.6343684",
+        "37.6357509"
+      ]
+    }
+  ],
+  "Москва, ТЦ \"Атриум\", 4 этаж": [],
+  "Москва, ТЦ \"Авиапарк\", 3 этаж": [],
+  "Москва, ТЦ \"Байконур\", 1 этаж": [],
+  "Москва, Ленинградский проспект, 75к1": [
+    {
+      "place_id": 195521517,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 28943918,
+      "lat": "55.8049630",
+      "lon": "37.5123321",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Генеральский дом",
+      "display_name": "Генеральский дом, 75 к1, Ленинградский проспект, район Сокол, Москва, Центральный федеральный округ, 125057, Россия",
+      "address": {
+        "building": "Генеральский дом",
+        "house_number": "75 к1",
+        "road": "Ленинградский проспект",
+        "suburb": "район Сокол",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125057",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8044671",
+        "55.8054059",
+        "37.5107541",
+        "37.5138915"
+      ]
+    }
+  ],
+  "Москва, ул. Бутырский Вал, 4": [
+    {
+      "place_id": 194727212,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1394962,
+      "lat": "55.7772819",
+      "lon": "37.5853032",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "4, улица Бутырский Вал, Тверской район, Москва, Центральный федеральный округ, 125047, Россия",
+      "address": {
+        "house_number": "4",
+        "road": "улица Бутырский Вал",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125047",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7771403",
+        "55.7774869",
+        "37.5851924",
+        "37.5854397"
+      ]
+    }
+  ],
+  "Москва, ул. Корабельная, 3А": [
+    {
+      "place_id": 195373361,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14231895,
+      "lat": "55.6867011",
+      "lon": "37.7005808",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "3А, Корабельная улица, Жилой комплекс «Ривер Парк», Коломенка, район Нагатинский Затон, Москва, Центральный федеральный округ, 115142, Россия",
+      "address": {
+        "house_number": "3А",
+        "road": "Корабельная улица",
+        "neighbourhood": "Жилой комплекс «Ривер Парк»",
+        "suburb": "Коломенка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115142",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6861175",
+        "55.6871439",
+        "37.6997511",
+        "37.7013062"
+      ]
+    }
+  ],
+  "Москва, ул. Большая Почтовая, 28к3": [],
+  "Москва, 1-я ул. Леонова, 18": [
+    {
+      "place_id": 202384307,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13147041,
+      "lat": "55.8449489",
+      "lon": "37.6393276",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Апарт-отель YE’S Ботанический сад",
+      "display_name": "Апарт-отель YE’S Ботанический сад, 18, 1-я улица Леонова, район Ростокино, Москва, Центральный федеральный округ, 127490, Россия",
+      "address": {
+        "building": "Апарт-отель YE’S Ботанический сад",
+        "house_number": "18",
+        "road": "1-я улица Леонова",
+        "suburb": "район Ростокино",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127490",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8447198",
+        "55.8451725",
+        "37.6385624",
+        "37.6400738"
+      ]
+    }
+  ],
+  "Москва, Волоколамское шоссе, 71к1": [
+    {
+      "place_id": 195821459,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 10977512,
+      "lat": "55.8215396",
+      "lon": "37.4313581",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "71 к1, Волоколамское шоссе (дублёр), район Покровское-Стрешнево, Москва, Центральный федеральный округ, 125424, Россия",
+      "address": {
+        "house_number": "71 к1",
+        "road": "Волоколамское шоссе (дублёр)",
+        "suburb": "район Покровское-Стрешнево",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125424",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8212676",
+        "55.8226788",
+        "37.4305696",
+        "37.4328393"
+      ]
+    }
+  ],
+  "Москва, ул. Олонецкая, 6": [
+    {
+      "place_id": 194150742,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13367776,
+      "lat": "55.8544795",
+      "lon": "37.6212848",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "6, Олонецкая улица, Останкинский район, Москва, Центральный федеральный округ, 127273, Россия",
+      "address": {
+        "house_number": "6",
+        "road": "Олонецкая улица",
+        "suburb": "Останкинский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127273",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8540788",
+        "55.8560451",
+        "37.6210916",
+        "37.6228458"
+      ]
+    }
+  ],
+  "Москва, 2-я черногрязская 6к1": [],
+  "Москва, ул. Рождественка, 5/7c2": [],
+  "Москва, проспект Академика Сахарова, 7": [
+    {
+      "place_id": 195300182,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1210554267,
+      "lat": "55.7711701",
+      "lon": "37.6436932",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "7, проспект Академика Сахарова, Красносельский район, Москва, Центральный федеральный округ, 107078, Россия",
+      "address": {
+        "house_number": "7",
+        "road": "проспект Академика Сахарова",
+        "suburb": "Красносельский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "107078",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7707249",
+        "55.7716115",
+        "37.6430034",
+        "37.6443782"
+      ]
+    }
+  ],
+  "Москва, бульвар Генерала Карбышева, 11": [
+    {
+      "place_id": 195910646,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14328740,
+      "lat": "55.7804434",
+      "lon": "37.4688467",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "11, бульвар Генерала Карбышева, район Хорошёво-Мнёвники, Москва, Центральный федеральный округ, 123154, Россия",
+      "address": {
+        "house_number": "11",
+        "road": "бульвар Генерала Карбышева",
+        "suburb": "район Хорошёво-Мнёвники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123154",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7801594",
+        "55.7807231",
+        "37.4685555",
+        "37.4690759"
+      ]
+    }
+  ],
+  "Москва, Новокузнецкая, 6": [
+    {
+      "place_id": 196297173,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7453716,
+      "lat": "55.7384690",
+      "lon": "37.6298704",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "6, Новокузнецкая улица, район Замоскворечье, Москва, Центральный федеральный округ, 115035, Россия",
+      "address": {
+        "house_number": "6",
+        "road": "Новокузнецкая улица",
+        "suburb": "район Замоскворечье",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115035",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7381905",
+        "55.7386868",
+        "37.6295659",
+        "37.6302278"
+      ]
+    }
+  ],
+  "Москва, 2-я Звенигородская, 16": [
+    {
+      "place_id": 202433489,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 897376409,
+      "lat": "55.7632785",
+      "lon": "37.5553154",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "16, 2-я Звенигородская улица, Пресненский район, Москва, Центральный федеральный округ, 123100, Россия",
+      "address": {
+        "house_number": "16",
+        "road": "2-я Звенигородская улица",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123100",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7631558",
+        "55.7634011",
+        "37.5551614",
+        "37.5554693"
+      ]
+    }
+  ],
+  "Москва, ул. Новочеремушкинская, 17": [
+    {
+      "place_id": 195563230,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14926157,
+      "lat": "55.6828418",
+      "lon": "37.5831554",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "17, Новочерёмушкинская улица, Академический район, Москва, Центральный федеральный округ, 117218, Россия",
+      "address": {
+        "house_number": "17",
+        "road": "Новочерёмушкинская улица",
+        "suburb": "Академический район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "117218",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6825820",
+        "55.6841409",
+        "37.5816504",
+        "37.5842398"
+      ]
+    }
+  ],
+  "Москва, ул. Бумажный проезд, 19с2": [],
+  "Москва, ул. Берзарина, 32": [
+    {
+      "place_id": 196590067,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 18971596,
+      "lat": "55.7910189",
+      "lon": "37.4711374",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "32, улица Берзарина, район Щукино, Москва, Центральный федеральный округ, 123154, Россия",
+      "address": {
+        "house_number": "32",
+        "road": "улица Берзарина",
+        "suburb": "район Щукино",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123154",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7905773",
+        "55.7911509",
+        "37.4698608",
+        "37.4725094"
+      ]
+    }
+  ],
+  "Москва, ул. Верхняя Масловка, 20с1": [
+    {
+      "place_id": 193429770,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 901188669,
+      "lat": "55.7957333",
+      "lon": "37.5618006",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "20 с1, улица Верхняя Масловка, Савёловский район, Москва, Центральный федеральный округ, 127083, Россия",
+      "address": {
+        "house_number": "20 с1",
+        "road": "улица Верхняя Масловка",
+        "suburb": "Савёловский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127083",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7952087",
+        "55.7962467",
+        "37.5614880",
+        "37.5628638"
+      ]
+    }
+  ],
+  "Москва, ул. 2-я Брестская 37с1": [],
+  "Москва, ул. Стремянный переулок, 38": [],
+  "Москва, ул. Дыбенко, 7/1": [
+    {
+      "place_id": 196313470,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 12632033,
+      "lat": "55.8785956",
+      "lon": "37.4790106",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "7/1, улица Дыбенко, район Ховрино, Москва, Центральный федеральный округ, 125475, Россия",
+      "address": {
+        "house_number": "7/1",
+        "road": "улица Дыбенко",
+        "suburb": "район Ховрино",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125475",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8777682",
+        "55.8796799",
+        "37.4783058",
+        "37.4799062"
+      ]
+    }
+  ],
+  "Москва, ул. Новослободская, 16А": [],
+  "Москва, Кронштадский бульвар, 6к1": [],
+  "Москва, Новорязанская, 23с1": [
+    {
+      "place_id": 194883433,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 11344330,
+      "lat": "55.7726118",
+      "lon": "37.6633037",
+      "category": "building",
+      "type": "industrial",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "23 с1, Новорязанская улица, Красносельский район, Москва, Центральный федеральный округ, 178855, Россия",
+      "address": {
+        "house_number": "23 с1",
+        "road": "Новорязанская улица",
+        "suburb": "Красносельский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "178855",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7722941",
+        "55.7732008",
+        "37.6625665",
+        "37.6641855"
+      ]
+    }
+  ],
+  "Москва, ул. Усачёва, 3": [
+    {
+      "place_id": 195890421,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 29001422,
+      "lat": "55.7255680",
+      "lon": "37.5687300",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "19А к3, Усачёва улица, квартал 533, район Хамовники, Москва, Центральный федеральный округ, 119048, Россия",
+      "address": {
+        "house_number": "19А к3",
+        "road": "Усачёва улица",
+        "quarter": "квартал 533",
+        "suburb": "район Хамовники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119048",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7253099",
+        "55.7258261",
+        "37.5681954",
+        "37.5692647"
+      ]
+    }
+  ],
+  "Москва, Ломоносовский проспект, 25к5": [
+    {
+      "place_id": 193644570,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 237393526,
+      "lat": "55.6924812",
+      "lon": "37.5318610",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "25 к5, Ломоносовский проспект (дублёр), район Раменки, Москва, Центральный федеральный округ, 119234, Россия",
+      "address": {
+        "house_number": "25 к5",
+        "road": "Ломоносовский проспект (дублёр)",
+        "suburb": "район Раменки",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119234",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6918889",
+        "55.6930808",
+        "37.5302351",
+        "37.5323546"
+      ]
+    }
+  ],
+  "Москва, Весковский переулок, 3": [
+    {
+      "place_id": 194122678,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 16247385,
+      "lat": "55.7791358",
+      "lon": "37.5985964",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Жилой комплекс \"Евродом\"",
+      "display_name": "Жилой комплекс \"Евродом\", 3, Весковский переулок, Тверской район, Москва, Центральный федеральный округ, 127006, Россия",
+      "address": {
+        "building": "Жилой комплекс \"Евродом\"",
+        "house_number": "3",
+        "road": "Весковский переулок",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127006",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7786074",
+        "55.7796585",
+        "37.5982699",
+        "37.5999923"
+      ]
+    }
+  ],
+  "Москва, mon-fri 8:00 - 22:00": [
+    {
+      "place_id": 196017222,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 102269,
+      "lat": "55.6255780",
+      "lon": "37.6063916",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 8,
+      "importance": 0.871311709597481,
+      "addresstype": "state",
+      "name": "Москва",
+      "display_name": "Москва, Центральный федеральный округ, Россия",
+      "address": {
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.1421745",
+        "56.0212238",
+        "36.8031012",
+        "37.9674277"
+      ]
+    }
+  ],
+  "Москва, ул. Б. Новодмитровская, 36с8": [
+    {
+      "place_id": 435231171,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 164425527,
+      "lat": "55.8057929",
+      "lon": "37.5846319",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "36 с8, Большая Новодмитровская улица, Бутырский район, Москва, Центральный федеральный округ, 127015, Россия",
+      "address": {
+        "house_number": "36 с8",
+        "road": "Большая Новодмитровская улица",
+        "suburb": "Бутырский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127015",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8057086",
+        "55.8058695",
+        "37.5844271",
+        "37.5848367"
+      ]
+    }
+  ],
+  "Москва, ул. Маршала Бирюзова, 18": [
+    {
+      "place_id": 196453691,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 43653907,
+      "lat": "55.7951324",
+      "lon": "37.4910639",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "18, улица Маршала Бирюзова, район Щукино, Москва, Центральный федеральный округ, 123060, Россия",
+      "address": {
+        "house_number": "18",
+        "road": "улица Маршала Бирюзова",
+        "suburb": "район Щукино",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123060",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7949481",
+        "55.7953340",
+        "37.4906970",
+        "37.4916411"
+      ]
+    }
+  ],
+  "Москва, ул. Люблинская, 78к3": [
+    {
+      "place_id": 195499384,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14604946,
+      "lat": "55.6618913",
+      "lon": "37.7307301",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "78 к3, Люблинская улица, район Марьино, Москва, Центральный федеральный округ, 109382, Россия",
+      "address": {
+        "house_number": "78 к3",
+        "road": "Люблинская улица",
+        "suburb": "район Марьино",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "109382",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6611992",
+        "55.6624168",
+        "37.7293879",
+        "37.7309581"
+      ]
+    }
+  ],
+  "Москва, Скандинавский бульвар, 12": [
+    {
+      "place_id": 195548292,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13802641,
+      "lat": "55.5624401",
+      "lon": "37.5016852",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 6.232471198591618e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "12, Скандинавский бульвар, Скандинавия, район Коммунарка, Москва, Центральный федеральный округ, 108801, Россия",
+      "address": {
+        "house_number": "12",
+        "road": "Скандинавский бульвар",
+        "neighbourhood": "Скандинавия",
+        "suburb": "район Коммунарка",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "108801",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.5620742",
+        "55.5632087",
+        "37.4993113",
+        "37.5019513"
+      ]
+    }
+  ],
+  "Москва, Страстной бульвар, 8А": [
+    {
+      "place_id": 195455050,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 52609046,
+      "lat": "55.7662994",
+      "lon": "37.6107345",
+      "category": "building",
+      "type": "commercial",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "8А, Страстной бульвар, 50, Тверской район, Москва, Центральный федеральный округ, 435678, Россия",
+      "address": {
+        "house_number": "8А",
+        "road": "Страстной бульвар",
+        "quarter": "50",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "435678",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7660497",
+        "55.7665277",
+        "37.6103061",
+        "37.6112728"
+      ]
+    }
+  ],
+  "Москва, ул. Новый Арбат, 24": [
+    {
+      "place_id": 194860827,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6087595,
+      "lat": "55.7531115",
+      "lon": "37.5876501",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "24, улица Новый Арбат, 35, район Арбат, Москва, Центральный федеральный округ, 127025, Россия",
+      "address": {
+        "house_number": "24",
+        "road": "улица Новый Арбат",
+        "quarter": "35",
+        "suburb": "район Арбат",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127025",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7528338",
+        "55.7533449",
+        "37.5868102",
+        "37.5885060"
+      ]
+    }
+  ],
+  "Москва, Шелепихинская набережная, 34к2": [
+    {
+      "place_id": 195360588,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14452296,
+      "lat": "55.7629018",
+      "lon": "37.5092769",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "34 к2, Шелепихинская набережная, район Хорошёво-Мнёвники, Москва, Центральный федеральный округ, 123290, Россия",
+      "address": {
+        "house_number": "34 к2",
+        "road": "Шелепихинская набережная",
+        "suburb": "район Хорошёво-Мнёвники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123290",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7617500",
+        "55.7640645",
+        "37.5078004",
+        "37.5126280"
+      ]
+    }
+  ],
+  "Москва, ул. Михайлова, 30Ак1": [
+    {
+      "place_id": 194959386,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 27618898,
+      "lat": "55.7242969",
+      "lon": "37.7768905",
+      "category": "highway",
+      "type": "tertiary",
+      "place_rank": 26,
+      "importance": 0.05342241626611731,
+      "addresstype": "tertiary",
+      "name": "улица Михайлова",
+      "display_name": "улица Михайлова, Рязанский район, Москва, Центральный федеральный округ, 109428, Россия",
+      "address": {
+        "road": "улица Михайлова",
+        "suburb": "Рязанский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "109428",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7228771",
+        "55.7257168",
+        "37.7725506",
+        "37.7812303"
+      ]
+    }
+  ],
+  "Москва, Варшавское шоссе, 150Б": [
+    {
+      "place_id": 196017391,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1372703956,
+      "lat": "55.5974883",
+      "lon": "37.6012675",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "150Б, Варшавское шоссе (дублёр), район Чертаново Южное, Москва, Центральный федеральный округ, 117534, Россия",
+      "address": {
+        "house_number": "150Б",
+        "road": "Варшавское шоссе (дублёр)",
+        "suburb": "район Чертаново Южное",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "117534",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.5971007",
+        "55.5978982",
+        "37.6010018",
+        "37.6015993"
+      ]
+    }
+  ],
+  "Москва, ул. Мясницкая, 16": [
+    {
+      "place_id": 195530195,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 39496334,
+      "lat": "55.7608869",
+      "lon": "37.6325025",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "16, Мясницкая улица, Басманный район, Москва, Центральный федеральный округ, 101000, Россия",
+      "address": {
+        "house_number": "16",
+        "road": "Мясницкая улица",
+        "suburb": "Басманный район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "101000",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7607851",
+        "55.7610485",
+        "37.6322015",
+        "37.6327316"
+      ]
+    }
+  ],
+  "Москва, Электролитный проезд, 7": [
+    {
+      "place_id": 195080634,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 94222593,
+      "lat": "55.6752096",
+      "lon": "37.6107056",
+      "category": "building",
+      "type": "industrial",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "7 к2, Электролитный проезд, Нагорный район, Москва, Центральный федеральный округ, 115230, Россия",
+      "address": {
+        "house_number": "7 к2",
+        "road": "Электролитный проезд",
+        "suburb": "Нагорный район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115230",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6749198",
+        "55.6755646",
+        "37.6103225",
+        "37.6113541"
+      ]
+    }
+  ],
+  "Москва, Ленинградский проспект, 66": [
+    {
+      "place_id": 195578478,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 28564677,
+      "lat": "55.8030029",
+      "lon": "37.5250893",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "66, Ленинградский проспект, район Аэропорт, Москва, Центральный федеральный округ, 125057, Россия",
+      "address": {
+        "house_number": "66",
+        "road": "Ленинградский проспект",
+        "suburb": "район Аэропорт",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125057",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8025267",
+        "55.8034672",
+        "37.5248278",
+        "37.5270616"
+      ]
+    }
+  ],
+  "Москва, Проспект мира, 99": [
+    {
+      "place_id": 195203067,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6536736855,
+      "lat": "55.8106880",
+      "lon": "37.6367600",
+      "category": "amenity",
+      "type": "cafe",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "amenity",
+      "name": "Coffee Like",
+      "display_name": "Coffee Like, 99, проспект Мира, Останкинский район, Москва, Центральный федеральный округ, 129085, Россия",
+      "address": {
+        "amenity": "Coffee Like",
+        "house_number": "99",
+        "road": "проспект Мира",
+        "suburb": "Останкинский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "129085",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8106380",
+        "55.8107380",
+        "37.6367100",
+        "37.6368100"
+      ]
+    }
+  ],
+  "Москва, ул. Дубининская, 59А": [],
+  "Москва, Пресненская набережная, 10с2": [
+    {
+      "place_id": 433384800,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 550161227,
+      "lat": "55.7475355",
+      "lon": "37.5348989",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 0.31776205367205024,
+      "addresstype": "building",
+      "name": "IQ-квартал",
+      "display_name": "IQ-квартал, 10 с2, Пресненская набережная, Пресненский район, Москва, Центральный федеральный округ, 123112, Россия",
+      "address": {
+        "building": "IQ-квартал",
+        "house_number": "10 с2",
+        "road": "Пресненская набережная",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123112",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7469137",
+        "55.7481787",
+        "37.5340651",
+        "37.5358935"
+      ]
+    }
+  ],
+  "Москва, ул. Парковая, 5/23": [
+    {
+      "place_id": 422971946,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1538925691,
+      "lat": "55.8118644",
+      "lon": "37.8293701",
+      "category": "highway",
+      "type": "secondary",
+      "place_rank": 26,
+      "importance": 0.05342241626611731,
+      "addresstype": "secondary",
+      "name": "16-я Парковая улица",
+      "display_name": "16-я Парковая улица, район Северное Измайлово, Москва, Центральный федеральный округ, 105523, Россия",
+      "address": {
+        "road": "16-я Парковая улица",
+        "suburb": "район Северное Измайлово",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105523",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8117979",
+        "55.8119308",
+        "37.8293690",
+        "37.8293713"
+      ]
+    }
+  ],
+  "Москва, Багратионовский проезд, 5Ак1": [
+    {
+      "place_id": 195631278,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1117667185,
+      "lat": "55.7461206",
+      "lon": "37.5129633",
+      "category": "highway",
+      "type": "tertiary",
+      "place_rank": 26,
+      "importance": 0.05342241626611731,
+      "addresstype": "tertiary",
+      "name": "Багратионовский проезд",
+      "display_name": "Багратионовский проезд, Фили, район Филёвский Парк, Москва, Центральный федеральный округ, 121087, Россия",
+      "address": {
+        "road": "Багратионовский проезд",
+        "neighbourhood": "Фили",
+        "suburb": "район Филёвский Парк",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "121087",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7458201",
+        "55.7464212",
+        "37.5120345",
+        "37.5138921"
+      ]
+    }
+  ],
+  "Москва, ул. Ермакова Роща, 1": [
+    {
+      "place_id": 195333810,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1373386506,
+      "lat": "55.7545697",
+      "lon": "37.5304295",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "1 с1, улица Ермакова Роща, Камушки, Пресненский район, Москва, Центральный федеральный округ, 123290, Россия",
+      "address": {
+        "house_number": "1 с1",
+        "road": "улица Ермакова Роща",
+        "neighbourhood": "Камушки",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123290",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7543291",
+        "55.7548124",
+        "37.5299849",
+        "37.5308740"
+      ]
+    }
+  ],
+  "Москва, ул. Сущевский Вал, 49": [
+    {
+      "place_id": 194822220,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 8038123,
+      "lat": "55.7934303",
+      "lon": "37.6117842",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "49 с2, улица Сущёвский Вал (дублёр), район Марьина Роща, Москва, Центральный федеральный округ, 127018, Россия",
+      "address": {
+        "house_number": "49 с2",
+        "road": "улица Сущёвский Вал (дублёр)",
+        "suburb": "район Марьина Роща",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127018",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7933041",
+        "55.7935869",
+        "37.6107634",
+        "37.6127658"
+      ]
+    }
+  ],
+  "Москва, ул. Митинская, 29": [
+    {
+      "place_id": 194678387,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 793978299,
+      "lat": "55.8468977",
+      "lon": "37.3574078",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Торговый центр \"Плаза\"",
+      "display_name": "Торговый центр \"Плаза\", 29, Митинская улица (дублер), район Митино, Рождествено, Москва, Центральный федеральный округ, 125368, Россия",
+      "address": {
+        "building": "Торговый центр \"Плаза\"",
+        "house_number": "29",
+        "road": "Митинская улица (дублер)",
+        "suburb": "район Митино",
+        "village": "Рождествено",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125368",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8467628",
+        "55.8470730",
+        "37.3569609",
+        "37.3579855"
+      ]
+    }
+  ],
+  "Москва, Базовская 15Б к1": [
+    {
+      "place_id": 194735007,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 17801569,
+      "lat": "55.8799425",
+      "lon": "37.5066819",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "15Б к1, Базовская улица, Бусиново, район Западное Дегунино, Москва, Центральный федеральный округ, 127635, Россия",
+      "address": {
+        "house_number": "15Б к1",
+        "road": "Базовская улица",
+        "suburb": "Бусиново",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127635",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8797275",
+        "55.8801577",
+        "37.5063296",
+        "37.5071407"
+      ]
+    }
+  ],
+  "Москва, Ленинградский проспект, 29к2": [
+    {
+      "place_id": 196580723,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13079392,
+      "lat": "55.7859493",
+      "lon": "37.5618600",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Романовский корпус",
+      "display_name": "Романовский корпус, 29 к2, Ленинградский проспект (дублёр), район Беговой, Москва, Центральный федеральный округ, 125284, Россия",
+      "address": {
+        "building": "Романовский корпус",
+        "house_number": "29 к2",
+        "road": "Ленинградский проспект (дублёр)",
+        "suburb": "район Беговой",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125284",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7855292",
+        "55.7864331",
+        "37.5609488",
+        "37.5623930"
+      ]
+    }
+  ],
+  "Москва, ул. Бауманская, 33/2с1": [
+    {
+      "place_id": 195937108,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 48274755,
+      "lat": "55.7727586",
+      "lon": "37.6787878",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "33/2 с1, Бауманская улица, Бауманка, Басманный район, Москва, Центральный федеральный округ, 105005, Россия",
+      "address": {
+        "house_number": "33/2 с1",
+        "road": "Бауманская улица",
+        "suburb": "Бауманка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105005",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7724967",
+        "55.7731776",
+        "37.6785816",
+        "37.6791049"
+      ]
+    }
+  ],
+  "Москва, ул. Красноказарменная, 14Ак5": [
+    {
+      "place_id": 194907502,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 30685696,
+      "lat": "55.7533271",
+      "lon": "37.7126998",
+      "category": "highway",
+      "type": "secondary",
+      "place_rank": 26,
+      "importance": 0.308429648456196,
+      "addresstype": "secondary",
+      "name": "Красноказарменная улица",
+      "display_name": "Красноказарменная улица, район Лефортово, Москва, Центральный федеральный округ, 111024, Россия",
+      "address": {
+        "road": "Красноказарменная улица",
+        "suburb": "район Лефортово",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "111024",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7532131",
+        "55.7534576",
+        "37.7119985",
+        "37.7133985"
+      ]
+    }
+  ],
+  "Москва, 1-ый Котляковский переулок, 2Ак2": [],
+  "Москва, ул. Ленинская Слобода, 26": [
+    {
+      "place_id": 195819113,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 33127310,
+      "lat": "55.7102100",
+      "lon": "37.6559168",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Бизнес-центр \"Омега-2\" корп. C",
+      "display_name": "Бизнес-центр \"Омега-2\" корп. C, 26, улица Ленинская Слобода, Даниловский район, Москва, Центральный федеральный округ, 115280, Россия",
+      "address": {
+        "building": "Бизнес-центр \"Омега-2\" корп. C",
+        "house_number": "26",
+        "road": "улица Ленинская Слобода",
+        "suburb": "Даниловский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115280",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7094682",
+        "55.7106952",
+        "37.6539390",
+        "37.6571563"
+      ]
+    }
+  ],
+  "Москва, ул. Покровка, 4с1": [
+    {
+      "place_id": 195633232,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13324066,
+      "lat": "55.7585183",
+      "lon": "37.6410909",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "4 с1, улица Покровка, Ивановская горка, Басманный район, Москва, Центральный федеральный округ, 101990, Россия",
+      "address": {
+        "house_number": "4 с1",
+        "road": "улица Покровка",
+        "neighbourhood": "Ивановская горка",
+        "suburb": "Басманный район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "101990",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7583075",
+        "55.7587308",
+        "37.6401727",
+        "37.6418970"
+      ]
+    }
+  ],
+  "Москва, проспект Мира, 40": [
+    {
+      "place_id": 195693951,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 19599322,
+      "lat": "55.7801139",
+      "lon": "37.6336606",
+      "category": "building",
+      "type": "commercial",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Многофункциональный комплекс \"Gardenmir\"",
+      "display_name": "Многофункциональный комплекс \"Gardenmir\", 40, проспект Мира, Мещанский, Мещанский район, Москва, Центральный федеральный округ, 129090, Россия",
+      "address": {
+        "building": "Многофункциональный комплекс \"Gardenmir\"",
+        "house_number": "40",
+        "road": "проспект Мира",
+        "suburb": "Мещанский",
+        "city_district": "Мещанский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "129090",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7799098",
+        "55.7803236",
+        "37.6334653",
+        "37.6344686"
+      ]
+    }
+  ],
+  "Москва, ул. Краснопрудная, 22-24": [
+    {
+      "place_id": 195762626,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 10433070,
+      "lat": "55.7787069",
+      "lon": "37.6652281",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "22-24, Краснопрудная улица, Красносельский район, Москва, Центральный федеральный округ, 107140, Россия",
+      "address": {
+        "house_number": "22-24",
+        "road": "Краснопрудная улица",
+        "suburb": "Красносельский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "107140",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7781755",
+        "55.7792482",
+        "37.6640928",
+        "37.6665741"
+      ]
+    }
+  ],
+  "Москва, ул. Дмитрия Ульянова, 4к1": [
+    {
+      "place_id": 195862868,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8608007957,
+      "lat": "55.6936059",
+      "lon": "37.5569661",
+      "category": "amenity",
+      "type": "veterinary",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "amenity",
+      "name": "Зоомедик",
+      "display_name": "Зоомедик, 4 к1, улица Дмитрия Ульянова, Гагаринский район, Москва, Центральный федеральный округ, 119333, Россия",
+      "address": {
+        "amenity": "Зоомедик",
+        "house_number": "4 к1",
+        "road": "улица Дмитрия Ульянова",
+        "suburb": "Гагаринский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119333",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6935559",
+        "55.6936559",
+        "37.5569161",
+        "37.5570161"
+      ]
+    }
+  ],
+  "Москва, ул. Озёрная, 44": [
+    {
+      "place_id": 195833912,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 17615621,
+      "lat": "55.6681932",
+      "lon": "37.4409591",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "44, Озёрная улица, район Очаково-Матвеевское, Москва, Центральный федеральный округ, 119361, Россия",
+      "address": {
+        "house_number": "44",
+        "road": "Озёрная улица",
+        "suburb": "район Очаково-Матвеевское",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119361",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6671708",
+        "55.6683605",
+        "37.4399365",
+        "37.4419817"
+      ]
+    }
+  ],
+  "Москва, Малая Филёвская 18": [
+    {
+      "place_id": 195072528,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 445160015,
+      "lat": "55.7371214",
+      "lon": "37.4683842",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "18, Малая Филёвская улица, район Фили-Давыдково, Москва, Центральный федеральный округ, 121433, Россия",
+      "address": {
+        "house_number": "18",
+        "road": "Малая Филёвская улица",
+        "suburb": "район Фили-Давыдково",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "121433",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7368594",
+        "55.7373831",
+        "37.4671643",
+        "37.4688498"
+      ]
+    }
+  ],
+  "Москва, Ленинский пр-т 38": [
+    {
+      "place_id": 195875354,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 106943984,
+      "lat": "55.9364891",
+      "lon": "37.8794107",
+      "category": "highway",
+      "type": "residential",
+      "place_rank": 26,
+      "importance": 0.05339616769665061,
+      "addresstype": "residential",
+      "name": "Ленинский проезд",
+      "display_name": "Ленинский проезд, Старые Горки, Первомайский, Королёв, городской округ Королёв, Московская область, Центральный федеральный округ, 141060, Россия",
+      "address": {
+        "road": "Ленинский проезд",
+        "suburb": "Старые Горки",
+        "city": "Королёв",
+        "county": "городской округ Королёв",
+        "state": "Московская область",
+        "ISO3166-2-lvl4": "RU-MOS",
+        "region": "Центральный федеральный округ",
+        "postcode": "141060",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.9349763",
+        "55.9380046",
+        "37.8792055",
+        "37.8796343"
+      ]
+    }
+  ],
+  "Москва, ул. Тверская, 25/12": [
+    {
+      "place_id": 194872520,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 15777015,
+      "lat": "55.7676572",
+      "lon": "37.5994348",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "25/12, Тверская улица, 49, Тверской район, Москва, Центральный федеральный округ, 123104, Россия",
+      "address": {
+        "house_number": "25/12",
+        "road": "Тверская улица",
+        "quarter": "49",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123104",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7674215",
+        "55.7679076",
+        "37.5986321",
+        "37.5998489"
+      ]
+    }
+  ],
+  "Москва, Каширское шоссе, 65к2": [
+    {
+      "place_id": 194769947,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14962236,
+      "lat": "55.5999067",
+      "lon": "37.7245661",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "65 к2, Каширское шоссе (дублёр), район Орехово-Борисово Южное, Москва, Центральный федеральный округ, 115583, Россия",
+      "address": {
+        "house_number": "65 к2",
+        "road": "Каширское шоссе (дублёр)",
+        "suburb": "район Орехово-Борисово Южное",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115583",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.5994279",
+        "55.6003838",
+        "37.7243561",
+        "37.7264166"
+      ]
+    }
+  ],
+  "Москва, ул. Таганская, 1/2с2": [
+    {
+      "place_id": 195830148,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 52587712,
+      "lat": "55.7413693",
+      "lon": "37.6574657",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "1/2 с2, Таганская улица, Таганский район, Москва, Центральный федеральный округ, 109147, Россия",
+      "address": {
+        "house_number": "1/2 с2",
+        "road": "Таганская улица",
+        "suburb": "Таганский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "109147",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7412801",
+        "55.7416123",
+        "37.6568233",
+        "37.6577566"
+      ]
+    }
+  ],
+  "Москва, ТЦ \"Орбита\", 1 этаж": [],
+  "Москва, тц \"Метрополис\", 2 этаж": [],
+  "Москва, Стремянный переулок, 2": [
+    {
+      "place_id": 196372431,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1096680756,
+      "lat": "55.7289434",
+      "lon": "37.6363618",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Амарант",
+      "display_name": "Амарант, 2, Стремянный переулок, район Замоскворечье, Москва, Центральный федеральный округ, 115054, Россия",
+      "address": {
+        "building": "Амарант",
+        "house_number": "2",
+        "road": "Стремянный переулок",
+        "suburb": "район Замоскворечье",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115054",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7283874",
+        "55.7292423",
+        "37.6357233",
+        "37.6365837"
+      ]
+    }
+  ],
+  "Москва, Большой Черкасский переулок, 2/10": [
+    {
+      "place_id": 195363523,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6260710742,
+      "lat": "55.7582703",
+      "lon": "37.6252666",
+      "category": "shop",
+      "type": "alcohol",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "shop",
+      "name": "SimpleWine",
+      "display_name": "SimpleWine, 2/10, Большой Черкасский переулок, Китай-город, 6, Тверской район, Москва, Центральный федеральный округ, 109012, Россия",
+      "address": {
+        "shop": "SimpleWine",
+        "house_number": "2/10",
+        "road": "Большой Черкасский переулок",
+        "neighbourhood": "Китай-город",
+        "quarter": "6",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "109012",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7582203",
+        "55.7583203",
+        "37.6252166",
+        "37.6253166"
+      ]
+    }
+  ],
+  "Москва, ул. Народное Ополчение, 15с5": [],
+  "Москва, Волоколамское ш. 95/2": [
+    {
+      "place_id": 195831135,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 17772294,
+      "lat": "55.8298755",
+      "lon": "37.4028366",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Indian",
+      "display_name": "Indian, 95/2, Волоколамское шоссе (дублёр), район Покровское-Стрешнево, Москва, Центральный федеральный округ, 125476, Россия",
+      "address": {
+        "building": "Indian",
+        "house_number": "95/2",
+        "road": "Волоколамское шоссе (дублёр)",
+        "suburb": "район Покровское-Стрешнево",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125476",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8297251",
+        "55.8311511",
+        "37.3997193",
+        "37.4037639"
+      ]
+    }
+  ],
+  "Москва, ул. Неглинная, 14с1А": [
+    {
+      "place_id": 196313888,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 8911004,
+      "lat": "55.7642749",
+      "lon": "37.6203160",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "14 с1А, Неглинная улица, Мещанский, Мещанский район, Москва, Центральный федеральный округ, 107016, Россия",
+      "address": {
+        "house_number": "14 с1А",
+        "road": "Неглинная улица",
+        "suburb": "Мещанский",
+        "city_district": "Мещанский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "107016",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7638119",
+        "55.7646963",
+        "37.6201606",
+        "37.6209291"
+      ]
+    }
+  ],
+  "Москва, ул. Академика Павлова, 28": [
+    {
+      "place_id": 195680643,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14410080,
+      "lat": "55.7469515",
+      "lon": "37.4068676",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "28, улица Академика Павлова, район Кунцево, Москва, Центральный федеральный округ, 121552, Россия",
+      "address": {
+        "house_number": "28",
+        "road": "улица Академика Павлова",
+        "suburb": "район Кунцево",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "121552",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7452759",
+        "55.7472430",
+        "37.4062041",
+        "37.4082553"
+      ]
+    }
+  ],
+  "Москва, ул. Тверская, 18к1": [
+    {
+      "place_id": 433352415,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1428850,
+      "lat": "55.7662027",
+      "lon": "37.6048758",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "18 к1, Тверская улица, 49, Тверской район, Москва, Центральный федеральный округ, 127006, Россия",
+      "address": {
+        "house_number": "18 к1",
+        "road": "Тверская улица",
+        "quarter": "49",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127006",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7657829",
+        "55.7666115",
+        "37.6035249",
+        "37.6052795"
+      ]
+    }
+  ],
+  "Москва, Волгоградский проспект, 32/5к1": [
+    {
+      "place_id": 195603186,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14231453,
+      "lat": "55.7202285",
+      "lon": "37.6904617",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "32/5 к1, Волгоградский проспект, Кожухово, Южнопортовый район, Москва, Центральный федеральный округ, 109316, Россия",
+      "address": {
+        "house_number": "32/5 к1",
+        "road": "Волгоградский проспект",
+        "suburb": "Кожухово",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "109316",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7195791",
+        "55.7208777",
+        "37.6889726",
+        "37.6924109"
+      ]
+    }
+  ],
+  "Москва, ул. Куусинена, 7к2": [
+    {
+      "place_id": 195201425,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 157600508,
+      "lat": "55.7801439",
+      "lon": "37.5153696",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "7 к2, улица Куусинена, Хорошёвский район, Москва, Центральный федеральный округ, 123007, Россия",
+      "address": {
+        "house_number": "7 к2",
+        "road": "улица Куусинена",
+        "suburb": "Хорошёвский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123007",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7799222",
+        "55.7804528",
+        "37.5150904",
+        "37.5156028"
+      ]
+    }
+  ],
+  "Москва, Орликов переулок, 8": [
+    {
+      "place_id": 194645857,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 37757054,
+      "lat": "55.7714343",
+      "lon": "37.6492136",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "8, Орликов переулок, Красносельский район, Москва, Центральный федеральный округ, 107078, Россия",
+      "address": {
+        "house_number": "8",
+        "road": "Орликов переулок",
+        "suburb": "Красносельский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "107078",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7711515",
+        "55.7717285",
+        "37.6486500",
+        "37.6500751"
+      ]
+    }
+  ],
+  "Москва, ул. Мосфильмовская, 98к1": [
+    {
+      "place_id": 196324173,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 897372672,
+      "lat": "55.6985445",
+      "lon": "37.4745360",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "98 к1, Мосфильмовская улица, Кинематографический квартал, Жилой комплекс \"Событие\", район Раменки, Москва, Центральный федеральный округ, 119361, Россия",
+      "address": {
+        "house_number": "98 к1",
+        "road": "Мосфильмовская улица",
+        "neighbourhood": "Кинематографический квартал",
+        "quarter": "Жилой комплекс \"Событие\"",
+        "suburb": "район Раменки",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119361",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6984284",
+        "55.6988651",
+        "37.4743681",
+        "37.4747227"
+      ]
+    }
+  ],
+  "Москва, ул. Очаковское шоссе, 3а": [],
+  "Москва, Огородный проезд, 16/1с3": [
+    {
+      "place_id": 195177538,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1194664871,
+      "lat": "55.8160421",
+      "lon": "37.6035186",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "16/1 с3, Огородный проезд, Бутырский район, Москва, Центральный федеральный округ, 127254, Россия",
+      "address": {
+        "house_number": "16/1 с3",
+        "road": "Огородный проезд",
+        "suburb": "Бутырский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127254",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8157467",
+        "55.8163374",
+        "37.6030109",
+        "37.6040262"
+      ]
+    }
+  ],
+  "Москва, ЦПКиО им М. Горького, Пушкинская набережная": [],
+  "Москва, ул. Трубная, 26к1": [],
+  "Москва, Причальный проезд, 10к2": [
+    {
+      "place_id": 416055253,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 20516123,
+      "lat": "55.7602269",
+      "lon": "37.5160392",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "10 к2, Причальный проезд, район Хорошёво-Мнёвники, Москва, Центральный федеральный округ, 123290, Россия",
+      "address": {
+        "house_number": "10 к2",
+        "road": "Причальный проезд",
+        "suburb": "район Хорошёво-Мнёвники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123290",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7594877",
+        "55.7610207",
+        "37.5157661",
+        "37.5176269"
+      ]
+    }
+  ],
+  "Москва, ул. Покровка, 31с1": [
+    {
+      "place_id": 197614672,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 42503391,
+      "lat": "55.7607415",
+      "lon": "37.6496678",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "31 с1, улица Покровка, Ивановская горка, Бауманка, Басманный район, Москва, Центральный федеральный округ, 105062, Россия",
+      "address": {
+        "house_number": "31 с1",
+        "road": "улица Покровка",
+        "neighbourhood": "Ивановская горка",
+        "suburb": "Бауманка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105062",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7603628",
+        "55.7610903",
+        "37.6491153",
+        "37.6499845"
+      ]
+    }
+  ],
+  "Москва, ул. Остоженка, 3/14": [
+    {
+      "place_id": 196134825,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2851130,
+      "lat": "55.7436164",
+      "lon": "37.6018618",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "3/14, улица Остоженка, 32, район Хамовники, Москва, Центральный федеральный округ, 119034, Россия",
+      "address": {
+        "house_number": "3/14",
+        "road": "улица Остоженка",
+        "quarter": "32",
+        "suburb": "район Хамовники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119034",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7432515",
+        "55.7439839",
+        "37.6016026",
+        "37.6026903"
+      ]
+    }
+  ],
+  "Москва, Измайловский проезд, 5А": [
+    {
+      "place_id": 195590955,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 15748614,
+      "lat": "55.7970972",
+      "lon": "37.7659159",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "5А, Измайловский проезд, район Измайлово, Москва, Центральный федеральный округ, 105037, Россия",
+      "address": {
+        "house_number": "5А",
+        "road": "Измайловский проезд",
+        "suburb": "район Измайлово",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105037",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7956837",
+        "55.7980281",
+        "37.7652173",
+        "37.7666122"
+      ]
+    }
+  ],
+  "Москва, просп. Мира, 119 с37": [
+    {
+      "place_id": 195524097,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14581816,
+      "lat": "55.8398485",
+      "lon": "37.6191584",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Павильон № 37. \"Птицеводство\"",
+      "display_name": "Павильон № 37. \"Птицеводство\", 119 с37, проспект Мира (дублёр), Останкинский район, Москва, Центральный федеральный округ, 129366, Россия",
+      "address": {
+        "building": "Павильон № 37. \"Птицеводство\"",
+        "house_number": "119 с37",
+        "road": "проспект Мира (дублёр)",
+        "suburb": "Останкинский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "129366",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8394204",
+        "55.8402668",
+        "37.6176508",
+        "37.6201636"
+      ]
+    }
+  ],
+  "Москва, ул. Авиаконструктора Миля, ЗА": [],
+  "Москва, Пресненская набережная, 10": [
+    {
+      "place_id": 196091952,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6774586403,
+      "lat": "55.7464307",
+      "lon": "37.5363176",
+      "category": "craft",
+      "type": "gardener",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "craft",
+      "name": "Il nature",
+      "display_name": "Il nature, 10, Пресненская набережная, Пресненский район, Москва, Центральный федеральный округ, 123112, Россия",
+      "address": {
+        "craft": "Il nature",
+        "house_number": "10",
+        "road": "Пресненская набережная",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123112",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7463807",
+        "55.7464807",
+        "37.5362676",
+        "37.5363676"
+      ]
+    }
+  ],
+  "Москва, Коровинское шоссе 2": [
+    {
+      "place_id": 195793078,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 28546703,
+      "lat": "55.8826957",
+      "lon": "37.5211225",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "24 к2, Коровинское шоссе, Дмитровский, Дмитровский район, Москва, Центральный федеральный округ, 125412, Россия",
+      "address": {
+        "house_number": "24 к2",
+        "road": "Коровинское шоссе",
+        "suburb": "Дмитровский",
+        "city_district": "Дмитровский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125412",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8824097",
+        "55.8829817",
+        "37.5203406",
+        "37.5219044"
+      ]
+    }
+  ],
+  "Москва, ул. Винницкая, 8к4": [
+    {
+      "place_id": 195866577,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 17889313,
+      "lat": "55.7020377",
+      "lon": "37.4924194",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "8 к4, Винницкая улица, посёлок Матвеевское, район Раменки, Москва, Центральный федеральный округ, 119192, Россия",
+      "address": {
+        "house_number": "8 к4",
+        "road": "Винницкая улица",
+        "neighbourhood": "посёлок Матвеевское",
+        "suburb": "район Раменки",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119192",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7014771",
+        "55.7025863",
+        "37.4913445",
+        "37.4943096"
+      ]
+    }
+  ],
+  "Москва, ул. Маргелова, 3к3": [
+    {
+      "place_id": 202430636,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1055650505,
+      "lat": "55.7775244",
+      "lon": "37.5410282",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "3 к3, улица Маргелова, Хорошёвский район, Москва, Центральный федеральный округ, 125284, Россия",
+      "address": {
+        "house_number": "3 к3",
+        "road": "улица Маргелова",
+        "suburb": "Хорошёвский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125284",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7773554",
+        "55.7776946",
+        "37.5407327",
+        "37.5413172"
+      ]
+    }
+  ],
+  "Москва, ул. Виктора Маслова, 2": [
+    {
+      "place_id": 195106732,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 17855584,
+      "lat": "55.7189433",
+      "lon": "37.6573005",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "2, улица Виктора Маслова, Жилой комплекс RiverSky, Даниловский район, Москва, Центральный федеральный округ, 115068, Россия",
+      "address": {
+        "house_number": "2",
+        "road": "улица Виктора Маслова",
+        "neighbourhood": "Жилой комплекс RiverSky",
+        "suburb": "Даниловский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115068",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7176116",
+        "55.7196593",
+        "37.6539962",
+        "37.6576876"
+      ]
+    }
+  ],
+  "Москва, ул. Нижняя Красносельская, 35": [
+    {
+      "place_id": 194882210,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 60903178,
+      "lat": "55.7747789",
+      "lon": "37.6741134",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "35 с50, Нижняя Красносельская улица, Бауманка, Басманный район, Москва, Центральный федеральный округ, 105066, Россия",
+      "address": {
+        "house_number": "35 с50",
+        "road": "Нижняя Красносельская улица",
+        "suburb": "Бауманка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105066",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7743794",
+        "55.7751696",
+        "37.6731674",
+        "37.6748090"
+      ]
+    }
+  ],
+  "Москва, ул. 1-я Тверская-Ямская, 10": [],
+  "Москва, ул. Красная пресня, 30с1": [
+    {
+      "place_id": 194220219,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 11993878,
+      "lat": "55.7623411",
+      "lon": "37.5681086",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "30 с1, улица Красная Пресня, Пресненский район, Москва, Центральный федеральный округ, 123002, Россия",
+      "address": {
+        "house_number": "30 с1",
+        "road": "улица Красная Пресня",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123002",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7622277",
+        "55.7624619",
+        "37.5678961",
+        "37.5683811"
+      ]
+    }
+  ],
+  "Москва, шоссе Энтузиастов, 1к2": [
+    {
+      "place_id": 196060903,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 8315395,
+      "lat": "55.7481404",
+      "lon": "37.6886328",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "1 к2, шоссе Энтузиастов, район Лефортово, Москва, Центральный федеральный округ, 111024, Россия",
+      "address": {
+        "house_number": "1 к2",
+        "road": "шоссе Энтузиастов",
+        "suburb": "район Лефортово",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "111024",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7476424",
+        "55.7485450",
+        "37.6876056",
+        "37.6888666"
+      ]
+    }
+  ],
+  "Москва, ул. Шаболовка, 56": [
+    {
+      "place_id": 425855831,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 48918836,
+      "lat": "55.7123138",
+      "lon": "37.6058772",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "shop",
+      "name": "Алмаз - место встречи",
+      "display_name": "Алмаз - место встречи, 56, улица Шаболовка, Канатчиково, Донской район, Москва, Центральный федеральный округ, 115419, Россия",
+      "address": {
+        "shop": "Алмаз - место встречи",
+        "house_number": "56",
+        "road": "улица Шаболовка",
+        "suburb": "Канатчиково",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115419",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7121028",
+        "55.7125248",
+        "37.6055628",
+        "37.6061915"
+      ]
+    }
+  ],
+  "Москва, ул. Кожевническая, 1с1": [
+    {
+      "place_id": 195572167,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 160412225,
+      "lat": "55.7309423",
+      "lon": "37.6415072",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "1 с1, Кожевническая улица, район Замоскворечье, Москва, Центральный федеральный округ, 117998, Россия",
+      "address": {
+        "house_number": "1 с1",
+        "road": "Кожевническая улица",
+        "suburb": "район Замоскворечье",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "117998",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7306947",
+        "55.7311864",
+        "37.6411989",
+        "37.6420570"
+      ]
+    }
+  ],
+  "Москва, ул. Усачёва, 62": [
+    {
+      "place_id": 195150456,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 4227845,
+      "lat": "55.7249899",
+      "lon": "37.5631147",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "62, Усачёва улица, квартал 532, район Хамовники, Москва, Центральный федеральный округ, 119048, Россия",
+      "address": {
+        "house_number": "62",
+        "road": "Усачёва улица",
+        "quarter": "квартал 532",
+        "suburb": "район Хамовники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119048",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7245632",
+        "55.7254198",
+        "37.5616772",
+        "37.5632683"
+      ]
+    }
+  ],
+  "Москва, 1-я ул. Ямского Поля, 1к1": [
+    {
+      "place_id": 194854451,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 16131686,
+      "lat": "55.7801740",
+      "lon": "37.5801900",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "1 к1, 1-я улица Ямского Поля, район Беговой, Москва, Центральный федеральный округ, 125040, Россия",
+      "address": {
+        "house_number": "1 к1",
+        "road": "1-я улица Ямского Поля",
+        "suburb": "район Беговой",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125040",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7790039",
+        "55.7803854",
+        "37.5797997",
+        "37.5821003"
+      ]
+    }
+  ],
+  "Москва, ТЦ \"Саларис\", 1 этаж": [],
+  "Москва, Пятницкий переулок, 3": [
+    {
+      "place_id": 195435509,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 52450884,
+      "lat": "55.7431323",
+      "lon": "37.6302465",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "3, Пятницкий переулок, район Замоскворечье, Москва, Центральный федеральный округ, 115184, Россия",
+      "address": {
+        "house_number": "3",
+        "road": "Пятницкий переулок",
+        "suburb": "район Замоскворечье",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115184",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7430659",
+        "55.7431985",
+        "37.6300546",
+        "37.6304384"
+      ]
+    }
+  ],
+  "Москва, ТЦ \"Колумбус\", 1 этаж": [],
+  "Москва, Конный переулок, 12": [
+    {
+      "place_id": 195435885,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 104190611,
+      "lat": "55.7215131",
+      "lon": "37.6116661",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "12, Конный переулок, район Якиманка, Москва, Центральный федеральный округ, 115162, Россия",
+      "address": {
+        "house_number": "12",
+        "road": "Конный переулок",
+        "suburb": "район Якиманка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115162",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7213309",
+        "55.7217011",
+        "37.6115907",
+        "37.6121043"
+      ]
+    }
+  ],
+  "Москва, Лобненская, 13к2": [
+    {
+      "place_id": 195506246,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14389533,
+      "lat": "55.8877287",
+      "lon": "37.5292255",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "13 к2, Лобненская улица, Дмитровский, Дмитровский район, Москва, Центральный федеральный округ, 127644, Россия",
+      "address": {
+        "house_number": "13 к2",
+        "road": "Лобненская улица",
+        "suburb": "Дмитровский",
+        "city_district": "Дмитровский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127644",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8875354",
+        "55.8892531",
+        "37.5271605",
+        "37.5304532"
+      ]
+    }
+  ],
+  "Москва, Зубовский бульвар, 25к1": [
+    {
+      "place_id": 196132573,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 45463589,
+      "lat": "55.7366026",
+      "lon": "37.5896804",
+      "category": "building",
+      "type": "commercial",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "25 к1, Зубовский бульвар (дублёр), Плющиха, 540, район Хамовники, Москва, Центральный федеральный округ, 119021, Россия",
+      "address": {
+        "house_number": "25 к1",
+        "road": "Зубовский бульвар (дублёр)",
+        "neighbourhood": "Плющиха",
+        "quarter": "540",
+        "suburb": "район Хамовники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119021",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7364754",
+        "55.7367296",
+        "37.5894261",
+        "37.5899347"
+      ]
+    }
+  ],
+  "Москва, 2-й Грайвороновский проезд, 44K3": [
+    {
+      "place_id": 195379335,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13232084,
+      "lat": "55.7258986",
+      "lon": "37.7502137",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "44 к3, 2-й Грайвороновский проезд, Рязанский район, Москва, Центральный федеральный округ, 109518, Россия",
+      "address": {
+        "house_number": "44 к3",
+        "road": "2-й Грайвороновский проезд",
+        "suburb": "Рязанский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "109518",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7256907",
+        "55.7271385",
+        "37.7492172",
+        "37.7514112"
+      ]
+    }
+  ],
+  "Москва, ул. Липовой Рощи, 5к5": [
+    {
+      "place_id": 195161727,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1377476286,
+      "lat": "55.7994345",
+      "lon": "37.3754246",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 6.258869306472904e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "5 к5, улица Липовой Рощи, Квартал «Спутник», Павшино, Красногорск, городской округ Красногорск, Московская область, Центральный федеральный округ, 143082, Россия",
+      "address": {
+        "house_number": "5 к5",
+        "road": "улица Липовой Рощи",
+        "quarter": "Квартал «Спутник»",
+        "suburb": "Павшино",
+        "city": "Красногорск",
+        "county": "городской округ Красногорск",
+        "state": "Московская область",
+        "ISO3166-2-lvl4": "RU-MOS",
+        "region": "Центральный федеральный округ",
+        "postcode": "143082",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7992421",
+        "55.7996258",
+        "37.3748954",
+        "37.3759267"
+      ]
+    }
+  ],
+  "Москва, ул. Земляной вал, 25": [
+    {
+      "place_id": 195409620,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 38544287,
+      "lat": "55.7598197",
+      "lon": "37.6582178",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "25, улица Земляной Вал, Бауманка, Басманный район, Москва, Центральный федеральный округ, 105064, Россия",
+      "address": {
+        "house_number": "25",
+        "road": "улица Земляной Вал",
+        "suburb": "Бауманка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105064",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7594118",
+        "55.7600889",
+        "37.6581149",
+        "37.6583561"
+      ]
+    }
+  ],
+  "Москва, ТРЦ «Смоленский Пассаж», -1 этаж": [],
+  "Москва, Дмитровское шоссе, 10/Ак1": [
+    {
+      "place_id": 195418552,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 407370218,
+      "lat": "55.9222530",
+      "lon": "37.5450873",
+      "category": "highway",
+      "type": "trunk",
+      "place_rank": 26,
+      "importance": 0.4002432604740663,
+      "addresstype": "trunk",
+      "name": "Дмитровское шоссе",
+      "display_name": "Дмитровское шоссе, Новодачный посёлок, район Северный, Москва, Центральный федеральный округ, 127495, Россия",
+      "address": {
+        "road": "Дмитровское шоссе",
+        "hamlet": "Новодачный посёлок",
+        "suburb": "район Северный",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127495",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.9206173",
+        "55.9239191",
+        "37.5443606",
+        "37.5457355"
+      ]
+    }
+  ],
+  "Москва, ул. Рочдельская, 15с35": [
+    {
+      "place_id": 195610947,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 38938880,
+      "lat": "55.7567002",
+      "lon": "37.5626230",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "15 с35, Рочдельская улица, Пресненский район, Москва, Центральный федеральный округ, 123376, Россия",
+      "address": {
+        "house_number": "15 с35",
+        "road": "Рочдельская улица",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123376",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7565031",
+        "55.7569883",
+        "37.5614393",
+        "37.5638571"
+      ]
+    }
+  ],
+  "Москва, ул. Садовническая, 42с1": [
+    {
+      "place_id": 193540009,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 37771164,
+      "lat": "55.7448477",
+      "lon": "37.6366997",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "42 с1, Садовническая улица, район Замоскворечье, Москва, Центральный федеральный округ, 115035, Россия",
+      "address": {
+        "house_number": "42 с1",
+        "road": "Садовническая улица",
+        "suburb": "район Замоскворечье",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115035",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7446889",
+        "55.7450124",
+        "37.6364226",
+        "37.6369738"
+      ]
+    }
+  ],
+  "Москва, ул. Охотный Ряд, 2": [
+    {
+      "place_id": 193306832,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 225030,
+      "lat": "55.7573316",
+      "lon": "37.6174627",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 0.3583819294050449,
+      "addresstype": "tourism",
+      "name": "Four Seasons Hotel Moscow",
+      "display_name": "Four Seasons Hotel Moscow, 2, улица Охотный Ряд, 62, Тверской район, Москва, Центральный федеральный округ, 103265, Россия",
+      "address": {
+        "tourism": "Four Seasons Hotel Moscow",
+        "house_number": "2",
+        "road": "улица Охотный Ряд",
+        "quarter": "62",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "103265",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7564042",
+        "55.7582801",
+        "37.6158426",
+        "37.6186766"
+      ]
+    }
+  ],
+  "Москва, ул. Солянка, 1/2": [
+    {
+      "place_id": 195631439,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5730559774,
+      "lat": "55.7544760",
+      "lon": "37.6379274",
+      "category": "amenity",
+      "type": "pub",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "amenity",
+      "name": "The black swan",
+      "display_name": "The black swan, 1/2, улица Солянка, Басманный район, Москва, Центральный федеральный округ, 109074, Россия",
+      "address": {
+        "amenity": "The black swan",
+        "house_number": "1/2",
+        "road": "улица Солянка",
+        "suburb": "Басманный район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "109074",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7544260",
+        "55.7545260",
+        "37.6378774",
+        "37.6379774"
+      ]
+    }
+  ],
+  "Москва, ул. Киевская, 2": [
+    {
+      "place_id": 195221854,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 37543679,
+      "lat": "55.7396290",
+      "lon": "37.5597387",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "2 с2, Киевская улица, район Дорогомилово, Москва, Центральный федеральный округ, 121152, Россия",
+      "address": {
+        "house_number": "2 с2",
+        "road": "Киевская улица",
+        "suburb": "район Дорогомилово",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "121152",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7384112",
+        "55.7408467",
+        "37.5558063",
+        "37.5636710"
+      ]
+    }
+  ],
+  "Москва, Ильменсикй проезд, 14к3": [],
+  "Москва, Новинский бульвар, 7": [
+    {
+      "place_id": 193294866,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 47186479,
+      "lat": "55.7517398",
+      "lon": "37.5826377",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "7 с1, Новинский бульвар, район Арбат, Москва, Центральный федеральный округ, 121099, Россия",
+      "address": {
+        "house_number": "7 с1",
+        "road": "Новинский бульвар",
+        "suburb": "район Арбат",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "121099",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7513667",
+        "55.7521021",
+        "37.5823581",
+        "37.5827928"
+      ]
+    }
+  ],
+  "Москва, ул. Складочная, 1с38": [
+    {
+      "place_id": 195551135,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 183265883,
+      "lat": "55.8006599",
+      "lon": "37.5926645",
+      "category": "building",
+      "type": "commercial",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "1 с38, Складочная улица, Бутырский район, Москва, Центральный федеральный округ, 127015, Россия",
+      "address": {
+        "house_number": "1 с38",
+        "road": "Складочная улица",
+        "suburb": "Бутырский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127015",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8004062",
+        "55.8007870",
+        "37.5922658",
+        "37.5930576"
+      ]
+    }
+  ],
+  "Москва, ул. Авиаторов, 1": [
+    {
+      "place_id": 195692642,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6098592,
+      "lat": "55.6399388",
+      "lon": "37.4131821",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "13 с1, улица Авиаторов, район Солнцево, Москва, Центральный федеральный округ, 119619, Россия",
+      "address": {
+        "house_number": "13 с1",
+        "road": "улица Авиаторов",
+        "suburb": "район Солнцево",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119619",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6398331",
+        "55.6400444",
+        "37.4129123",
+        "37.4134519"
+      ]
+    }
+  ],
+  "Москва, Мичуринский проспект, 5": [
+    {
+      "place_id": 195584941,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 12980869,
+      "lat": "55.7030630",
+      "lon": "37.5132271",
+      "category": "building",
+      "type": "kindergarten",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "5 к2, Мичуринский проспект, район Раменки, Москва, Центральный федеральный округ, 119192, Россия",
+      "address": {
+        "house_number": "5 к2",
+        "road": "Мичуринский проспект",
+        "suburb": "район Раменки",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119192",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7028857",
+        "55.7032670",
+        "37.5130730",
+        "37.5133807"
+      ]
+    }
+  ],
+  "Москва, ул. Сретенка, 27с1": [
+    {
+      "place_id": 195591228,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13101145,
+      "lat": "55.7712523",
+      "lon": "37.6321475",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "27 с1, улица Сретенка, Мещанский, Мещанский район, Москва, Центральный федеральный округ, 107045, Россия",
+      "address": {
+        "house_number": "27 с1",
+        "road": "улица Сретенка",
+        "suburb": "Мещанский",
+        "city_district": "Мещанский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "107045",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7710458",
+        "55.7715667",
+        "37.6319213",
+        "37.6322849"
+      ]
+    }
+  ],
+  "Москва, ул. Шелепихинская наб., 40к1": [],
+  "Москва, ТЦ \"Авеню\", 1 этаж": [],
+  "Москва, ул. Мнёвники, 9": [
+    {
+      "place_id": 195954958,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1922670,
+      "lat": "55.7721194",
+      "lon": "37.4899493",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "9, улица Мнёвники, район Хорошёво-Мнёвники, Москва, Центральный федеральный округ, 123308, Россия",
+      "address": {
+        "house_number": "9",
+        "road": "улица Мнёвники",
+        "suburb": "район Хорошёво-Мнёвники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123308",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7719137",
+        "55.7723181",
+        "37.4888316",
+        "37.4905043"
+      ]
+    }
+  ],
+  "Москва, ул. Тагильская, 4А": [],
+  "Москва, ул. Верхняя Радищевская, 13с1": [],
+  "Москва, ул. 2-я Хуторская, 34": [],
+  "Москва, проспект Андропова, 10": [
+    {
+      "place_id": 195151937,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14602494,
+      "lat": "55.6941545",
+      "lon": "37.6656392",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "tourism",
+      "name": "YE’S Технопарк",
+      "display_name": "YE’S Технопарк, 10, проспект Андропова, Даниловский район, Москва, Центральный федеральный округ, 115280, Россия",
+      "address": {
+        "tourism": "YE’S Технопарк",
+        "house_number": "10",
+        "road": "проспект Андропова",
+        "suburb": "Даниловский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115280",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6937391",
+        "55.6945568",
+        "37.6650809",
+        "37.6659121"
+      ]
+    }
+  ],
+  "Москва, ул. Миклухо-Маклая, 43": [
+    {
+      "place_id": 198315126,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1456930691,
+      "lat": "55.6442059",
+      "lon": "37.5235577",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "43, улица Миклухо-Маклая, район Коньково, Москва, Центральный федеральный округ, 117437, Россия",
+      "address": {
+        "house_number": "43",
+        "road": "улица Миклухо-Маклая",
+        "suburb": "район Коньково",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "117437",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6438502",
+        "55.6445542",
+        "37.5228965",
+        "37.5247163"
+      ]
+    }
+  ],
+  "Москва, проезд Аэропорта, 8c9": [
+    {
+      "place_id": 195376898,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 27809688,
+      "lat": "55.7966758",
+      "lon": "37.5217563",
+      "category": "highway",
+      "type": "residential",
+      "place_rank": 26,
+      "importance": 0.2636224323479305,
+      "addresstype": "residential",
+      "name": "проезд Аэропорта",
+      "display_name": "проезд Аэропорта, Хорошёвский район, Москва, Центральный федеральный округ, 125167, Россия",
+      "address": {
+        "road": "проезд Аэропорта",
+        "suburb": "Хорошёвский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125167",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7965203",
+        "55.7970395",
+        "37.5185791",
+        "37.5246676"
+      ]
+    }
+  ],
+  "Москва, Анны Ахматовой 9": [
+    {
+      "place_id": 416610618,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 692428786,
+      "lat": "55.6350351",
+      "lon": "37.3320425",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "shop",
+      "name": "ТЦ «Галерея»",
+      "display_name": "ТЦ «Галерея», 9, улица Анны Ахматовой, ЖК «Переделкино Ближнее», район Внуково, Москва, Центральный федеральный округ, 108849, Россия",
+      "address": {
+        "shop": "ТЦ «Галерея»",
+        "house_number": "9",
+        "road": "улица Анны Ахматовой",
+        "neighbourhood": "ЖК «Переделкино Ближнее»",
+        "suburb": "район Внуково",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "108849",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.6347222",
+        "55.6354001",
+        "37.3313468",
+        "37.3326919"
+      ]
+    }
+  ],
+  "Москва, Ленинградский проспект, 36с38": [
+    {
+      "place_id": 195392592,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 280141519,
+      "lat": "55.7894318",
+      "lon": "37.5672132",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "36 с38, Ленинградский проспект (дублёр), район Аэропорт, Москва, Центральный федеральный округ, 125167, Россия",
+      "address": {
+        "house_number": "36 с38",
+        "road": "Ленинградский проспект (дублёр)",
+        "suburb": "район Аэропорт",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125167",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7890392",
+        "55.7897230",
+        "37.5670553",
+        "37.5678218"
+      ]
+    }
+  ],
+  "Москва, Холодильный переулок, 3": [
+    {
+      "place_id": 196248785,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 28200097,
+      "lat": "55.7083172",
+      "lon": "37.6254538",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "3, Холодильный переулок, Даниловский район, Москва, Центральный федеральный округ, 115191, Россия",
+      "address": {
+        "house_number": "3",
+        "road": "Холодильный переулок",
+        "suburb": "Даниловский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115191",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7080634",
+        "55.7087941",
+        "37.6245121",
+        "37.6263955"
+      ]
+    }
+  ],
+  "Москва, ул. Долгоруковская, 5": [
+    {
+      "place_id": 194890058,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 89983,
+      "lat": "55.7732467",
+      "lon": "37.6036497",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "5, Долгоруковская улица, Тверской район, Москва, Центральный федеральный округ, 127006, Россия",
+      "address": {
+        "house_number": "5",
+        "road": "Долгоруковская улица",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "127006",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7728170",
+        "55.7736665",
+        "37.6019864",
+        "37.6038513"
+      ]
+    }
+  ],
+  "Москва, ул. Русаковская, 22": [
+    {
+      "place_id": 196044923,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 11084398,
+      "lat": "55.7864506",
+      "lon": "37.6787438",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "22, Русаковская улица, район Сокольники, Москва, Центральный федеральный округ, 101113, Россия",
+      "address": {
+        "house_number": "22",
+        "road": "Русаковская улица",
+        "suburb": "район Сокольники",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "101113",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7854828",
+        "55.7874607",
+        "37.6775448",
+        "37.6800908"
+      ]
+    }
+  ],
+  "Москва, ул. Тверская, 4": [
+    {
+      "place_id": 194808531,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13140700608,
+      "lat": "55.7592279",
+      "lon": "37.6124808",
+      "category": "shop",
+      "type": "beauty",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "shop",
+      "name": "",
+      "display_name": "4, Тверская улица, 58, Тверской район, Москва, Центральный федеральный округ, 125009, Россия",
+      "address": {
+        "house_number": "4",
+        "road": "Тверская улица",
+        "quarter": "58",
+        "suburb": "Тверской район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125009",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7591779",
+        "55.7592779",
+        "37.6124308",
+        "37.6125308"
+      ]
+    }
+  ],
+  "Москва, ул. 2-я Останкинская, 3": [],
+  "Москва, Осенний бульвар, 10к": [
+    {
+      "place_id": 195411081,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 81236426,
+      "lat": "55.7570337",
+      "lon": "37.4115302",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "10 к2, Осенний бульвар, район Крылатское, Москва, Центральный федеральный округ, 121609, Россия",
+      "address": {
+        "house_number": "10 к2",
+        "road": "Осенний бульвар",
+        "suburb": "район Крылатское",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "121609",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7564799",
+        "55.7575819",
+        "37.4104213",
+        "37.4116873"
+      ]
+    }
+  ],
+  "Москва, ул. Новодмитроская, 1с12": [],
+  "Москва, ул. Большая Якиманка, 50": [
+    {
+      "place_id": 194370177,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 48012573,
+      "lat": "55.7321353",
+      "lon": "37.6108518",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "50, улица Большая Якиманка, район Якиманка, Москва, Центральный федеральный округ, 119049, Россия",
+      "address": {
+        "house_number": "50",
+        "road": "улица Большая Якиманка",
+        "suburb": "район Якиманка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "119049",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7319527",
+        "55.7323085",
+        "37.6106047",
+        "37.6117227"
+      ]
+    }
+  ],
+  "Москва, ул. Заводская, с16, пом.3": [],
+  "Москва, ул. Маршала Сергеева, 3": [
+    {
+      "place_id": 195602647,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14556857,
+      "lat": "55.7370012",
+      "lon": "37.4193184",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "3, улица Маршала Сергеева, район Кунцево, Москва, Центральный федеральный округ, 121351, Россия",
+      "address": {
+        "house_number": "3",
+        "road": "улица Маршала Сергеева",
+        "suburb": "район Кунцево",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "121351",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7364183",
+        "55.7370741",
+        "37.4175853",
+        "37.4199411"
+      ]
+    }
+  ],
+  "Москва, Ленинградское шоссе, 69к2": [
+    {
+      "place_id": 196233064,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14576640,
+      "lat": "55.8686171",
+      "lon": "37.4569505",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "69 к2, Ленинградское шоссе, район Левобережный, Москва, Центральный федеральный округ, 125445, Россия",
+      "address": {
+        "house_number": "69 к2",
+        "road": "Ленинградское шоссе",
+        "suburb": "район Левобережный",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "125445",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.8677017",
+        "55.8696178",
+        "37.4562220",
+        "37.4578181"
+      ]
+    }
+  ],
+  "Москва, 1-я ул. Бухвостова, 2к3": [
+    {
+      "place_id": 432231682,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1189574008,
+      "lat": "55.7985286",
+      "lon": "37.7104217",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "2 к3, 1-я улица Бухвостова, Черкизово, район Преображенское, Москва, Центральный федеральный округ, 107076, Россия",
+      "address": {
+        "house_number": "2 к3",
+        "road": "1-я улица Бухвостова",
+        "suburb": "Черкизово",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "107076",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7978528",
+        "55.7990767",
+        "37.7100979",
+        "37.7133581"
+      ]
+    }
+  ],
+  "Москва, пр-т Андропова 1": [],
+  "Москва, Большой Палашёвский переулок, 8": [
+    {
+      "place_id": 196040755,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 25058316,
+      "lat": "55.7638204",
+      "lon": "37.5977250",
+      "category": "highway",
+      "type": "residential",
+      "place_rank": 26,
+      "importance": 0.3809657170471295,
+      "addresstype": "residential",
+      "name": "Большой Палашёвский переулок",
+      "display_name": "Большой Палашёвский переулок, 48, Пресненский район, Москва, Центральный федеральный округ, 123104, Россия",
+      "address": {
+        "road": "Большой Палашёвский переулок",
+        "quarter": "48",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123104",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7632425",
+        "55.7642837",
+        "37.5965941",
+        "37.5989072"
+      ]
+    },
+    {
+      "place_id": 195792641,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 84068153,
+      "lat": "55.7646091",
+      "lon": "37.5997792",
+      "category": "highway",
+      "type": "unclassified",
+      "place_rank": 26,
+      "importance": 0.3809657170471295,
+      "addresstype": "unclassified",
+      "name": "Большой Палашёвский переулок",
+      "display_name": "Большой Палашёвский переулок, 49, Пресненский район, Москва, Центральный федеральный округ, 123104, Россия",
+      "address": {
+        "road": "Большой Палашёвский переулок",
+        "quarter": "49",
+        "suburb": "Пресненский район",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "123104",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7642837",
+        "55.7648738",
+        "37.5989072",
+        "37.6006616"
+      ]
+    }
+  ],
+  "Москва, Садовническая улица, 82с2": [
+    {
+      "place_id": 196113440,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 45112489,
+      "lat": "55.7353732",
+      "lon": "37.6424734",
+      "category": "building",
+      "type": "office",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "Бизнес-центр «Аврора»",
+      "display_name": "Бизнес-центр «Аврора», 82 с2, Садовническая улица, район Замоскворечье, Москва, Центральный федеральный округ, 115035, Россия",
+      "address": {
+        "building": "Бизнес-центр «Аврора»",
+        "house_number": "82 с2",
+        "road": "Садовническая улица",
+        "suburb": "район Замоскворечье",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115035",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7344596",
+        "55.7362256",
+        "37.6413870",
+        "37.6428717"
+      ]
+    },
+    {
+      "place_id": 195810430,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1568894170,
+      "lat": "55.7355599",
+      "lon": "37.6424276",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "amenity",
+      "name": "Correa's",
+      "display_name": "Correa's, 82 с2, Садовническая улица, район Замоскворечье, Москва, Центральный федеральный округ, 115035, Россия",
+      "address": {
+        "amenity": "Correa's",
+        "house_number": "82 с2",
+        "road": "Садовническая улица",
+        "suburb": "район Замоскворечье",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115035",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7355099",
+        "55.7356099",
+        "37.6423776",
+        "37.6424776"
+      ]
+    },
+    {
+      "place_id": 196245410,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11889177648,
+      "lat": "55.7349984",
+      "lon": "37.6425585",
+      "category": "amenity",
+      "type": "cafe",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "amenity",
+      "name": "Coffee Point",
+      "display_name": "Coffee Point, 82 с2, Садовническая улица, район Замоскворечье, Москва, Центральный федеральный округ, 115035, Россия",
+      "address": {
+        "amenity": "Coffee Point",
+        "house_number": "82 с2",
+        "road": "Садовническая улица",
+        "suburb": "район Замоскворечье",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "115035",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7349484",
+        "55.7350484",
+        "37.6425085",
+        "37.6426085"
+      ]
+    }
+  ],
+  "Москва, Переведеновский переулок, 18с15": [
+    {
+      "place_id": 195127639,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 606010942,
+      "lat": "55.7792900",
+      "lon": "37.6907578",
+      "category": "building",
+      "type": "industrial",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "18 с15, Переведеновский переулок, Бауманка, Басманный район, Москва, Центральный федеральный округ, 105082, Россия",
+      "address": {
+        "house_number": "18 с15",
+        "road": "Переведеновский переулок",
+        "suburb": "Бауманка",
+        "city": "Москва",
+        "state": "Москва",
+        "ISO3166-2-lvl4": "RU-MOW",
+        "region": "Центральный федеральный округ",
+        "postcode": "105082",
+        "country": "Россия",
+        "country_code": "ru"
+      },
+      "boundingbox": [
+        "55.7791775",
+        "55.7794025",
+        "37.6905443",
+        "37.6909712"
+      ]
+    }
+  ]
+}

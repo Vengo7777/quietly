@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Skuratov Coffee · Верхняя Радищевская",
+    "address": "Москва, Верхняя Радищевская, 19/3 ст2",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Кутузовский проспект",
+    "address": "Москва, Кутузовский проспект, 36 ст39",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Калашный переулок",
+    "address": "Москва, Калашный переулок, 5",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · проспект Мира",
+    "address": "Москва, проспект Мира, 26 ст1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · улица Александра Невского",
+    "address": "Москва, улица Александра Невского, 1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Благовещенский переулок",
+    "address": "Москва, Благовещенский переулок, 1Б",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Нижняя Красносельская",
+    "address": "Москва, Нижняя Красносельская, 35 стр 49",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Рочдельская",
+    "address": "Москва, Рочдельская, 15 стр1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Мясницкая",
+    "address": "Москва, Мясницкая, 13 стр2",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Комсомольский проспект",
+    "address": "Москва, Комсомольский проспект, 24/1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Новодмитровская",
+    "address": "Москва, Новодмитровская, 1с27",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · 1-я Ямского Поля",
+    "address": "Москва, 1-я Ямского Поля, 1к1",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Усиевича",
+    "address": "Москва, Усиевича, 12",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Большой Овчинниковский переулок",
+    "address": "Москва, Большой Овчинниковский переулок, 16",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Skuratov Coffee · Столешников переулок",
+    "address": "Москва, Столешников переулок, 11",
+    "source": "https://skuratovcoffee.ru/msk",
+    "category": "cafe"
+  },
+  {
+    "name": "Кооператив Чёрный · Лялин переулок",
+    "address": "Москва, Лялин переулок, 5с1",
+    "source": "https://chernyi.coffee/coffeeshop",
+    "category": "cafe",
+    "lat": 55.760145,
+    "lon": 37.651789
+  },
+  {
+    "name": "Кооператив Чёрный · Столешников переулок",
+    "address": "Москва, Столешников переулок, 9с3",
+    "source": "https://chernyi.coffee/coffeeshop",
+    "category": "cafe",
+    "lat": 55.763427,
+    "lon": 37.614788
+  },
+  {
+    "name": "Camera Obscura · Аврора",
+    "address": "Москва, Садовническая улица, 82с2",
+    "source": "https://camcoffee.ru/nashi-kofeyni",
+    "category": "cafe",
+    "summary": "Кофейня в музее Яндекса. По данным сети, здесь есть собственная посадка."
+  },
+  {
+    "name": "Submarine · Фабрика",
+    "address": "Москва, Переведеновский переулок, 18с15",
+    "source": "https://sbmrne.ru/contacts/",
+    "category": "cafe",
+    "summary": "Шоурум и производство обжарщика на территории ЦТИ «Фабрика». Это дневная остановка в будни; доступ стоит уточнить."
+  },
+  {
+    "name": "David B Café",
+    "address": "Москва, Большой Палашёвский переулок, 8",
+    "source": "https://www.afisha.ru/msk/restaurant/david-b-481278/",
+    "category": "cafe",
+    "summary": "Небольшая кофейня в Большом Палашёвском переулке. Подходит для паузы между прогулками; тишина не подтверждена."
+  },
+  {
+    "name": "Новая Третьяковка",
+    "address": "Москва, Крымский Вал, 10",
+    "source": "https://tretyakov.ru/for-visitors/museums/novaya-tretyakovka/",
+    "category": "gallery",
+    "summary": "Искусство XX века рядом с Музеоном. Вход на экспозиции по билетам."
+  }
+]

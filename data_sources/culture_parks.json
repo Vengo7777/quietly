@@ -1,0 +1,688 @@
+[
+  {
+    "url": "https://www.culture.ru/institutes/106120",
+    "id": 106120,
+    "name": "Выставка достижений народного хозяйства",
+    "address": "г. Москва, пр-кт. Мира, д. 119",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.63765,
+        55.826296
+      ]
+    },
+    "website": "https://vdnh.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/107111",
+    "id": 107111,
+    "name": "Бирюлевский дендропарк",
+    "address": "г. Москва, ул. Липецкая,  вл 5а/2",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.67926649892114,
+        55.593129137537396
+      ]
+    },
+    "website": "https://tsaritsyno-museum.ru/park/dendropark"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35295",
+    "id": 35295,
+    "name": "Московский городской сад «Эрмитаж»",
+    "address": "г. Москва, ул. Каретный Ряд, д. 3",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.60994553565979,
+        55.77056443411285
+      ]
+    },
+    "website": "http://www.mosgorsad.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35296",
+    "id": 35296,
+    "name": "ГАУК г. Москвы «Сад культуры и отдыха им. Н.Э. Баумана»",
+    "address": "г. Москва, ул. Старая Басманная, д. 15",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.66001701354981,
+        55.76649094083081
+      ]
+    },
+    "website": "http://sadbaumana.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35507",
+    "id": 35507,
+    "name": "Парк имени Юрия Лужкова",
+    "address": "г. Москва, пр-кт. Андропова, д. 58А",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.65602000000001,
+        55.663314
+      ]
+    },
+    "website": "https://park-kuzminki.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35508",
+    "id": 35508,
+    "name": "Парк «Петровский»",
+    "address": "г. Москва, Ленинградский пр-кт., д. 40",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.55630135536194,
+        55.79474256444299
+      ]
+    },
+    "website": ""
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35553",
+    "id": 35553,
+    "name": "Парк культуры и отдыха «Красная Пресня»",
+    "address": "г. Москва, ул. Мантулинская, д. 5",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.55018100000001,
+        55.755601
+      ]
+    },
+    "website": "https://p-kp.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35554",
+    "id": 35554,
+    "name": "Парк культуры и отдыха «Таганский»",
+    "address": "г. Москва, ул. Таганская, д. 40-42",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.667321,
+        55.738865
+      ]
+    },
+    "website": "http://www.parktaganskiy.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35555",
+    "id": 35555,
+    "name": "Парк культуры и отдыха «Бабушкинский»",
+    "address": "г. Москва, ул. Менжинского, д. 6",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.68254181614684,
+        55.86670438169335
+      ]
+    },
+    "website": "http://bapark.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35556",
+    "id": 35556,
+    "name": "Лианозовский парк",
+    "address": "г. Москва, ул. Угличская, д. 13",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.567204,
+        55.900325
+      ]
+    },
+    "website": "https://liapark.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35558",
+    "id": 35558,
+    "name": "Измайловский парк культуры и отдыха г. Москвы",
+    "address": "г. Москва, аллея. Большого Круга, д. 7",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.750855,
+        55.768815
+      ]
+    },
+    "website": "http://www.izmailovsky-park.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35559",
+    "id": 35559,
+    "name": "Перовский парк культуры и отдыха",
+    "address": "г. Москва, ул. Лазо, д. 7",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.77599,
+        55.738632
+      ]
+    },
+    "website": "http://perovskiy-park.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35560",
+    "id": 35560,
+    "name": "Парк культуры и отдыха «Кузьминки»",
+    "address": "г. Москва, Кузьминский парк., д. 1",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.84728100000001,
+        55.671773
+      ]
+    },
+    "website": "http://www.park-kuzminki.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35561",
+    "id": 35561,
+    "name": "Парк культуры и отдыха «Фили»",
+    "address": "г. Москва, ул. Большая Филёвская, д. 22",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.48725614952085,
+        55.74586834078533
+      ]
+    },
+    "website": "http://parkfili.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35562",
+    "id": 35562,
+    "name": "Музейно-парковый комплекс «Северное Тушино»",
+    "address": "г. Москва, ул. Свободы, д. 56",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.44991171163935,
+        55.86101445675304
+      ]
+    },
+    "website": "https://mosparks.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35563",
+    "id": 35563,
+    "name": "Парк «Дубки»",
+    "address": "г. Москва, ул. Дубки, д. 6",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.5643980158691,
+        55.81971680085592
+      ]
+    },
+    "website": "http://www.park-dubki.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35564",
+    "id": 35564,
+    "name": "Центральный парк культуры и отдыха им. М. Горького",
+    "address": "г. Москва, ул. Крымский Вал, д. 9",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.60337,
+        55.73143
+      ]
+    },
+    "website": "https://www.park-gorkogo.com"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/35565",
+    "id": 35565,
+    "name": "Парк культуры и отдыха 850-летия Москвы",
+    "address": "г. Москва, ул. Марьинский Парк, д. 10",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.792627,
+        55.664797
+      ]
+    },
+    "website": "http://parkivmaryino.ru/category/850_years"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/42737",
+    "id": 42737,
+    "name": "Парк «Зарядье»",
+    "address": "г. Москва, ул. Варварка",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.62779474255691,
+        55.75117618615205
+      ]
+    },
+    "website": "https://www.zaryadyepark.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/42747",
+    "id": 42747,
+    "name": "Сиреневый сад",
+    "address": "г. Москва,  Щелковское шоссе,  вл. 8-12",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.76701033115387,
+        55.80475644498196
+      ]
+    },
+    "website": "http://www.izmailovsky-park.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/48862",
+    "id": 48862,
+    "name": "Парк «У Джамгаровского пруда»",
+    "address": "г. Москва, ул. Стартовая",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.69655401772257,
+        55.88869950731855
+      ]
+    },
+    "website": "http://dzhamgar.bapark.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/52524",
+    "id": 52524,
+    "name": "Площадь летнего кинотеатра-лектория ВДНХ",
+    "address": "г. Москва, пр-кт. Мира, д. 119",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.62815478440855,
+        55.835582737105995
+      ]
+    },
+    "website": "https://vdnh.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/52527",
+    "id": 52527,
+    "name": "Центральная аллея (ВДНХ)",
+    "address": "г. Москва, пр-кт. Мира,  д 119",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.62916329499815,
+        55.83144058905881
+      ]
+    },
+    "website": "https://vdnh.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/53041",
+    "id": 53041,
+    "name": "Парк культуры и отдыха «Ходынское поле»",
+    "address": "г. Москва, Ходынский б-р.",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.53034257744684,
+        55.78671798718365
+      ]
+    },
+    "website": "https://parkhodynka.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/57041",
+    "id": 57041,
+    "name": "Гончаровский парк",
+    "address": "г. Москва, ул. Руставели,  вл 7",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.588521,
+        55.813531
+      ]
+    },
+    "website": "http://www.park-dubki.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/62208",
+    "id": 62208,
+    "name": "Присоединенные территории: парк у прудов «Радуга»",
+    "address": "г. Москва,  пересечение ул. Юности и аллеи Жемчуговой.",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.81194659667188,
+        55.73252259253602
+      ]
+    },
+    "website": "http://perovskiy-park.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/62209",
+    "id": 62209,
+    "name": "Присоединенная территория: зона отдыха «Терлецкая дубрава»",
+    "address": "г. Москва,  Зона отдыха «Терлецкая дубрава»",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.82179948042083,
+        55.765164444581345
+      ]
+    },
+    "website": "http://perovskiy-park.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/62220",
+    "id": 62220,
+    "name": "Ландшафтный парк «Митино»",
+    "address": "г. Москва, Новотушинский пр-д.",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.368531380441496,
+        55.83504668947791
+      ]
+    },
+    "website": "http://mitino.bapark.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/62226",
+    "id": 62226,
+    "name": "Сквер по Олонецкому проезду",
+    "address": "г. Москва, ул. Сухонская, д. 6",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.6548604216596,
+        55.87665742456347
+      ]
+    },
+    "website": "http://skver-olonets.bapark.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/64805",
+    "id": 64805,
+    "name": "Городская Ферма на ВДНХ",
+    "address": "г. Москва, пр-кт. Мира, д. 119",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.62626303995902,
+        55.83894076563251
+      ]
+    },
+    "website": "https://gorodskayaferma.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/72966",
+    "id": 72966,
+    "name": "Парк развлечений «Сказка»",
+    "address": "г. Москва, ул. Крылатская,  д 18",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.434775829315186,
+        55.77155230069221
+      ]
+    },
+    "website": "https://parkskazka.com"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/79811",
+    "id": 79811,
+    "name": "Парк Олимпийской деревни",
+    "address": "г. Москва, ул. Лобачевского",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.484496,
+        55.676407
+      ]
+    },
+    "website": "https://parkfili.ru/olimp"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/79872",
+    "id": 79872,
+    "name": "Парк 50-летия Октября",
+    "address": "г. Москва, ул. Удальцова,  д 22а",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.500441,
+        55.682016
+      ]
+    },
+    "website": "https://parkfili.ru/50let"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/79878",
+    "id": 79878,
+    "name": "Парк «Дружбы»",
+    "address": "г. Москва, ул. Фестивальная,  земельный участок 2/1",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.4861397977217,
+        55.853571160564734
+      ]
+    },
+    "website": "https://mosparks.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/79880",
+    "id": 79880,
+    "name": "Зона отдыха «Левобережье»",
+    "address": "г. Москва, ул. Левобережная,  Парк между каналом им. Москвы и Левобережной улицей",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.4655916050912,
+        55.87715735346355
+      ]
+    },
+    "website": "https://mosparks.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/79943",
+    "id": 79943,
+    "name": "Зона отдыха «Красногвардейские пруды»",
+    "address": "г. Москва, 1-й Красногвардейский проезд.",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.54450619273145,
+        55.7590663000277
+      ]
+    },
+    "website": "https://p-kp.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80050",
+    "id": 80050,
+    "name": "Зона отдыха «Химки-2»",
+    "address": "г. Москва,  Иваньковское шоссе",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.47200936237313,
+        55.83245941461244
+      ]
+    },
+    "website": "https://mosparks.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80299",
+    "id": 80299,
+    "name": "Природно-исторический парк «Кузьминки-Люблино»",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.77463268492302,
+        55.693341088012886
+      ]
+    },
+    "website": "https://park-kuzminki.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80304",
+    "id": 80304,
+    "name": "Парк культуры и отдыха «Парк по Борисовским прудам»",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.70509128554554,
+        55.62819882819969
+      ]
+    },
+    "website": "https://park-kuzminki.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80333",
+    "id": 80333,
+    "name": "Озелененная территория между Шипиловским проездом и Каширским шоссе",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.69800464692313,
+        55.63174837514986
+      ]
+    },
+    "website": "https://park-kuzminki.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80411",
+    "id": 80411,
+    "name": "Зона отдыха «Борисовские пруды»",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.70809740793454,
+        55.63220984904463
+      ]
+    },
+    "website": "https://park-kuzminki.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/80414",
+    "id": 80414,
+    "name": "Парк «Кузьминки»",
+    "address": "г. Москва",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.75884800040985,
+        55.687889144761996
+      ]
+    },
+    "website": "https://park-kuzminki.ru/"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/8799",
+    "id": 8799,
+    "name": "Усадьба Воронцово",
+    "address": "г. Москва, тер. Воронцовский Парк, д. 3",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.531963,
+        55.6673
+      ]
+    },
+    "website": "http://usadba-vorontsovo.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/90874",
+    "id": 90874,
+    "name": "Парк «Ангарские пруды»",
+    "address": "г. Москва, ул. Софьи Ковалевской, д. 1",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.52974760982497,
+        55.87918189343272
+      ]
+    },
+    "website": "https://liapark.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/90876",
+    "id": 90876,
+    "name": "Усадьба Алтуфьево",
+    "address": "г. Москва, Алтуфьевское ш., д. 149",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.581581610420216,
+        55.90775709629006
+      ]
+    },
+    "website": "https://liapark.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/90883",
+    "id": 90883,
+    "name": "Этнографическая деревня Бибирево",
+    "address": "г. Москва, ул. Белозерская",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.62116117551836,
+        55.89507249219805
+      ]
+    },
+    "website": "https://liapark.ru"
+  },
+  {
+    "url": "https://www.culture.ru/institutes/93429",
+    "id": 93429,
+    "name": "Парк «Яуза»",
+    "address": "г. Москва, Юрловский проезд., влд. 8",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.647175609078715,
+        55.86713432337056
+      ]
+    },
+    "website": ""
+  },
+  {
+    "url": "https://www.culture.ru/institutes/93525",
+    "id": 93525,
+    "name": "Парк «Певческое поле»",
+    "address": "г. Москва, ул. Заповедная, д. 28",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.650187729351266,
+        55.86956303105829
+      ]
+    },
+    "website": ""
+  },
+  {
+    "url": "https://www.culture.ru/institutes/95853",
+    "id": 95853,
+    "name": "Парк культуры и отдыха «Сокольники»",
+    "address": "г. Москва, ул. Сокольнический Вал, д. 1",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        37.67657377838863,
+        55.79237077945743
+      ]
+    },
+    "website": "https://parksokolniki.mos.ru"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "place_id": "msk-029",
+    "lat": 55.8198121,
+    "lon": 37.5640186,
+    "route_waypoints": [
+      [
+        55.820528,
+        37.5685269
+      ],
+      [
+        55.8198121,
+        37.5640186
+      ],
+      [
+        55.8232124,
+        37.5672879
+      ]
+    ],
+    "source": "https://www.openstreetmap.org/way/368323823",
+    "park_boundary_source": "https://www.openstreetmap.org/relation/8034635",
+    "osm_tags": {
+      "highway": "path",
+      "surface": "ground"
+    }
+  }
+]

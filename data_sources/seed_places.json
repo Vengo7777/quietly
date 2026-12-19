@@ -1,0 +1,1790 @@
+{
+  "meta": {
+    "title": "Московский тихий маршрут",
+    "updated_at": "2026-12-12",
+    "total_places": 65,
+    "review_evidence_places": 8,
+    "coordinate_notice": "Координаты примерные; это не подтверждённые точки входа.",
+    "methodology": "Ручная стартовая выборка из открытых карточек, редакционных подборок и доступных поисковых фрагментов отзывов. Это не сплошной анализ отзывов. Кандидаты не получают оценки тишины без свидетельств. Исторические факты в гид не добавлялись.",
+    "automatic_updates": false
+  },
+  "places": [
+    {
+      "id": "msk-001",
+      "name": "Морозовский сад",
+      "category": "garden",
+      "lat": 55.7556,
+      "lon": 37.6415,
+      "coordinate_status": "editorial_approximate",
+      "address": "Большой Трёхсвятительский переулок, 1",
+      "summary": "Небольшой сад; калитка может быть закрыта, особенно вечером.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://thecity.m24.ru/articles/17033",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Морозовский сад. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-002",
+      "name": "Милютинский сад",
+      "category": "garden",
+      "lat": 55.7558,
+      "lon": 37.6466,
+      "coordinate_status": "editorial_approximate",
+      "address": "Покровский бульвар, 10",
+      "summary": "Камерный сад; рядом детские площадки.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.hse.ru/buildinghse/pokrovka/out-garden",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Милютинский сад. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-003",
+      "name": "Сад Эрмитаж",
+      "category": "garden",
+      "lat": 55.7707,
+      "lon": 37.6093,
+      "coordinate_status": "editorial_approximate",
+      "address": "Каретный Ряд, 3",
+      "summary": "Зелёные аллеи; во время событий бывает людно.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://thecity.m24.ru/articles/17033",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Сад Эрмитаж. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-004",
+      "name": "Сад имени Баумана",
+      "category": "garden",
+      "lat": 55.7685,
+      "lon": 37.6613,
+      "coordinate_status": "editorial_approximate",
+      "address": "Старая Басманная, 15а",
+      "summary": "Аллеи и площадка для событий; проверьте афишу.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://thecity.m24.ru/articles/17033",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Сад имени Баумана. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-005",
+      "name": "Парк Горка",
+      "category": "park",
+      "lat": 55.7549,
+      "lon": 37.6375,
+      "coordinate_status": "editorial_approximate",
+      "address": "Большой Спасоглинищевский переулок, 3",
+      "summary": "Небольшой парк с перепадом высот и лестницами.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://thecity.m24.ru/articles/17033",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк Горка. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-006",
+      "name": "Сквер Девичьего поля",
+      "category": "park",
+      "lat": 55.7358,
+      "lon": 37.5716,
+      "coordinate_status": "editorial_approximate",
+      "address": "Проезд Девичьего поля",
+      "summary": "Сквер со скамейками; оценка шума не проверена.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://thecity.m24.ru/articles/17033",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Сквер Девичьего поля. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-007",
+      "name": "Сад Аквариум",
+      "category": "garden",
+      "lat": 55.7694,
+      "lon": 37.5943,
+      "coordinate_status": "editorial_approximate",
+      "address": "Большая Садовая, 16",
+      "summary": "Сад рядом с театрами; после спектаклей поток людей меняется.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://thecity.m24.ru/articles/17033",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Сад Аквариум. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-008",
+      "name": "Миусский сквер",
+      "category": "park",
+      "lat": 55.7822,
+      "lon": 37.5945,
+      "coordinate_status": "editorial_approximate",
+      "address": "Миусская площадь",
+      "summary": "Небольшая зелёная остановка в городском квартале.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://thecity.m24.ru/articles/13247",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Миусский сквер. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-009",
+      "name": "Парк Екатерининской больницы",
+      "category": "garden",
+      "lat": 55.7673,
+      "lon": 37.6108,
+      "coordinate_status": "editorial_approximate",
+      "address": "Страстной бульвар, 15/29",
+      "summary": "Доступ на территорию необходимо уточнить перед прогулкой.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%B0%D1%80%D0%BA%20%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8B%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJX72uPEBKtUYRDP37eK6fVVY",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк Екатерининской больницы. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-010",
+      "name": "Самотёчный сквер",
+      "category": "park",
+      "lat": 55.7788,
+      "lon": 37.6154,
+      "coordinate_status": "editorial_approximate",
+      "address": "Самотёчная улица",
+      "summary": "Сквер у городских дорог; тишина не гарантирована.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B0%D0%BC%D0%BE%D1%82%D1%91%D1%87%D0%BD%D1%8B%D0%B9%20%D1%81%D0%BA%D0%B2%D0%B5%D1%80%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJHR0OyWxKtUYRIMxtk54gC00",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Самотёчный сквер. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-011",
+      "name": "Парк Останкино",
+      "category": "park",
+      "lat": 55.8274,
+      "lon": 37.6143,
+      "coordinate_status": "editorial_approximate",
+      "address": "1-я Останкинская улица, 5",
+      "summary": "Большой парк; у популярных зон может быть многолюдно.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%B0%D1%80%D0%BA%20%D0%9E%D1%81%D1%82%D0%B0%D0%BD%D0%BA%D0%B8%D0%BD%D0%BE%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJw-5CvW02tUYRTXAdPuTCsmg",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк Останкино. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-012",
+      "name": "Нескучный сад",
+      "category": "garden",
+      "lat": 55.7194,
+      "lon": 37.5877,
+      "coordinate_status": "editorial_approximate",
+      "address": "Пушкинская набережная",
+      "summary": "Зелёный массив; выбирайте удалённые от набережной дорожки.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Neskuchny+Garden+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Нескучный сад. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-013",
+      "name": "Парк усадьбы Усачёвых — Найдёновых",
+      "category": "garden",
+      "lat": 55.7491,
+      "lon": 37.6577,
+      "coordinate_status": "editorial_approximate",
+      "address": "Земляной Вал, 57, стр. 6",
+      "summary": "Усадебный парк; режим прохода требует уточнения.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%B0%D1%80%D0%BA%20%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D1%8B%20%D0%A3%D1%81%D0%B0%D1%87%D1%91%D0%B2%D1%8B%D1%85%20%E2%80%94%20%D0%9D%D0%B0%D0%B9%D0%B4%D1%91%D0%BD%D0%BE%D0%B2%D1%8B%D1%85%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJc_USP-1KtUYR2zCA6uqr4xQ",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк усадьбы Усачёвых — Найдёновых. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-014",
+      "name": "Дендрологический сад имени Шредера",
+      "category": "garden",
+      "lat": 55.8311,
+      "lon": 37.5511,
+      "coordinate_status": "editorial_approximate",
+      "address": "Пасечная улица, 2",
+      "summary": "Дендрарий; открытые часы и доступ проверяйте у администрации.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%94%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%B0%D0%B4%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%A8%D1%80%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJIayPIis2tUYR6Fc7PCjz628",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Дендрологический сад имени Шредера. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-015",
+      "name": "Заказник Воробьёвы горы",
+      "category": "park",
+      "lat": 55.7115,
+      "lon": 37.5493,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Косыгина",
+      "summary": "На склонах есть лестницы; смотровая площадка бывает людной.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Vorobyovy+Gory+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Заказник Воробьёвы горы. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-016",
+      "name": "Царицынский парк",
+      "category": "park",
+      "lat": 55.6154,
+      "lon": 37.6814,
+      "coordinate_status": "editorial_approximate",
+      "address": "3-я Радиальная улица",
+      "summary": "Большая территория; центральные площадки могут быть шумными.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%A6%D0%B0%D1%80%D0%B8%D1%86%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%80%D0%BA%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJ_wV9Bi6ySkERybA7Y9dFGVc",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Царицынский парк. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-017",
+      "name": "Андреевские пруды",
+      "category": "water",
+      "lat": 55.7151,
+      "lon": 37.58,
+      "coordinate_status": "editorial_approximate",
+      "address": "Нескучный сад",
+      "summary": "Пауза у воды; координаты обозначают район прудов.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BF%D1%80%D1%83%D0%B4%D1%8B%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJRaPCsp9LtUYRt39YamPJ4q8",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Андреевские пруды. Побудьте у воды. Посмотрите, как меняется отражение, и проследите за маленьким движением на поверхности.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-018",
+      "name": "Усадьба Трубецких в Хамовниках",
+      "category": "garden",
+      "lat": 55.727,
+      "lon": 37.573,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Усачёва, 1",
+      "summary": "Зелёный парк; детские зоны могут быть оживлёнными.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Trubetskoy+Estate+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Усадьба Трубецких в Хамовниках. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-019",
+      "name": "Битцевский лес",
+      "category": "park",
+      "lat": 55.6174,
+      "lon": 37.5678,
+      "coordinate_status": "editorial_approximate",
+      "address": "Юго-запад Москвы",
+      "summary": "Лесной массив; освещение и состояние троп различаются.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BB%D0%B5%D1%81%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJF4quna2ySkERDQjisZvN5ao",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Битцевский лес. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-020",
+      "name": "Кузьминки-Люблино",
+      "category": "park",
+      "lat": 55.6891,
+      "lon": 37.7965,
+      "coordinate_status": "editorial_approximate",
+      "address": "Тополевая аллея, 3",
+      "summary": "Пруды и лесные аллеи; у воды встречаются велосипедисты.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9A%D1%83%D0%B7%D1%8C%D0%BC%D0%B8%D0%BD%D0%BA%D0%B8-%D0%9B%D1%8E%D0%B1%D0%BB%D0%B8%D0%BD%D0%BE%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJi_U1Wsi1SkERl6cCFvYQXKM",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Кузьминки-Люблино. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-021",
+      "name": "Покровское-Стрешнево",
+      "category": "park",
+      "lat": 55.8252,
+      "lon": 37.4708,
+      "coordinate_status": "editorial_approximate",
+      "address": "5-й Войковский проезд",
+      "summary": "Большой лесопарк; посещаемость зависит от участка.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5-%D0%A1%D1%82%D1%80%D0%B5%D1%88%D0%BD%D0%B5%D0%B2%D0%BE%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJNRCDCT9ItUYROySlHOrbkb4",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Покровское-Стрешнево. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-022",
+      "name": "Природно-исторический парк Измайлово",
+      "category": "park",
+      "lat": 55.7829,
+      "lon": 37.8,
+      "coordinate_status": "editorial_approximate",
+      "address": "Измайловский проезд, 56",
+      "summary": "Лесная часть парка; не путайте с зоной аттракционов.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%BE-%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%80%D0%BA%20%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%BE%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJSUqkB9Y0tUYR2NzwxL4A44Y",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Природно-исторический парк Измайлово. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-023",
+      "name": "Заказник Тёплый Стан",
+      "category": "park",
+      "lat": 55.6324,
+      "lon": 37.4855,
+      "coordinate_status": "editorial_approximate",
+      "address": "Профсоюзная улица, 132",
+      "summary": "Природная территория; тропы не везде доступны коляскам.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%D0%BD%D0%B8%D0%BA%20%D0%A2%D1%91%D0%BF%D0%BB%D1%8B%D0%B9%20%D0%A1%D1%82%D0%B0%D0%BD%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJa20jYVdNtUYRGhOelwzrRWI",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Заказник Тёплый Стан. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-024",
+      "name": "Главный ботанический сад РАН",
+      "category": "garden",
+      "lat": 55.8437,
+      "lon": 37.6,
+      "coordinate_status": "editorial_approximate",
+      "address": "Ботаническая улица, 4",
+      "summary": "У отдельных экспозиций свои билеты и режим работы.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Main+Botanical+Garden+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Главный ботанический сад РАН. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-025",
+      "name": "Парк Берёзовая роща",
+      "category": "park",
+      "lat": 55.7847,
+      "lon": 37.5187,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Куусинена, 8",
+      "summary": "Районный парк; оценка тишины требует проверки.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Park+Berezovaya+Roshcha+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк Берёзовая роща. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-026",
+      "name": "Воронцовский парк",
+      "category": "park",
+      "lat": 55.6655,
+      "lon": 37.5333,
+      "coordinate_status": "editorial_approximate",
+      "address": "Территория Воронцовский парк, 3",
+      "summary": "Пруды и аллеи; в выходные возможны большие потоки людей.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Vorontsovsky+Park+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Воронцовский парк. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-027",
+      "name": "Парк Дворца пионеров",
+      "category": "park",
+      "lat": 55.7045,
+      "lon": 37.5575,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Косыгина, 17",
+      "summary": "Открытая парковая территория; проверьте текущий доступ.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%B0%D1%80%D0%BA%20%D0%94%D0%B2%D0%BE%D1%80%D1%86%D0%B0%20%D0%BF%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D0%BE%D0%B2%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJ35rHE21NtUYRrqDPkMZsPVg",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк Дворца пионеров. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-028",
+      "name": "Сиреневый сад на Щёлковском шоссе",
+      "category": "garden",
+      "lat": 55.8031,
+      "lon": 37.7527,
+      "coordinate_status": "editorial_approximate",
+      "address": "Щёлковское шоссе, 8–12",
+      "summary": "Во время цветения сирени посетителей может быть много.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.tripadvisor.ru/Attraction_Review-g298484-d6522786-Reviews-Lilac_Garden-Moscow_Central_Russia.html",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Сиреневый сад на Щёлковском шоссе. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-029",
+      "name": "Парк Дубки",
+      "category": "park",
+      "lat": 55.8188,
+      "lon": 37.5608,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Дубки, 6",
+      "summary": "Небольшая дубрава с прудами и прогулочными дорожками.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%B0%D1%80%D0%BA%20%D0%94%D1%83%D0%B1%D0%BA%D0%B8%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJpVYHHCY2tUYRhnGaq2GvXDk",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк Дубки. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-030",
+      "name": "Сиреневый сад в Сокольниках",
+      "category": "garden",
+      "lat": 55.8058,
+      "lon": 37.668,
+      "coordinate_status": "editorial_approximate",
+      "address": "5-й Лучевой просек, 1",
+      "summary": "Отдельная локация внутри Сокольников; режим уточняйте.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D0%B5%D0%B2%D1%8B%D0%B9%20%D1%81%D0%B0%D0%B4%20%D0%B2%20%D0%A1%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B0%D1%85%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJXUOAg5c1tUYR2tAub553YV8",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Сиреневый сад в Сокольниках. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-031",
+      "name": "Семёновский парк",
+      "category": "park",
+      "lat": 55.7755,
+      "lon": 37.7146,
+      "coordinate_status": "editorial_approximate",
+      "address": "Семёновский Вал, 8",
+      "summary": "Компактный районный парк; рядом транспортные улицы.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%80%D0%BA%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJYfYAZGk1tUYRO3FL-sjf2ak",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Семёновский парк. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-032",
+      "name": "Сокольники",
+      "category": "park",
+      "lat": 55.7965,
+      "lon": 37.6765,
+      "coordinate_status": "editorial_approximate",
+      "address": "Сокольнический Вал, 1",
+      "summary": "Ищите спокойные участки вдали от главных площадей.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJkQOMeLc1tUYRCF1Jx2d1ux0",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Сокольники. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-033",
+      "name": "Лефортовский парк",
+      "category": "park",
+      "lat": 55.7631,
+      "lon": 37.6863,
+      "coordinate_status": "editorial_approximate",
+      "address": "Красноказарменная улица, 3",
+      "summary": "Парк с прудами; уровень шума зависит от близости дорог.",
+      "evidence_status": "review_signal",
+      "quiet_evidence": "В доступном фрагменте парк описывают как тихое место.",
+      "review_sample_count": 1,
+      "confidence": "limited",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.tripadvisor.ru/Attraction_Review-g298484-d15279170-Reviews-Lefortovo_Park-Moscow_Central_Russia.html",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Лефортовский парк. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-034",
+      "name": "Лесопарк Кусково",
+      "category": "park",
+      "lat": 55.7366,
+      "lon": 37.8083,
+      "coordinate_status": "editorial_approximate",
+      "address": "3-я Музейная улица",
+      "summary": "Лесопарк и музейная территория имеют разные условия входа.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9B%D0%B5%D1%81%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%20%D0%9A%D1%83%D1%81%D0%BA%D0%BE%D0%B2%D0%BE%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJccmMTIHKSkERYpZWbE9nRzU",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Лесопарк Кусково. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-035",
+      "name": "Серебряно-Виноградный пруд",
+      "category": "water",
+      "lat": 55.7914,
+      "lon": 37.761,
+      "coordinate_status": "editorial_approximate",
+      "address": "Измайловский проезд, 1",
+      "summary": "Прогулка у воды; часы прохода на остров проверяйте отдельно.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE-%D0%92%D0%B8%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D1%83%D0%B4%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJrbrJwJ01tUYRLkJbYMEHDCQ",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Серебряно-Виноградный пруд. Побудьте у воды. Посмотрите, как меняется отражение, и проследите за маленьким движением на поверхности.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-036",
+      "name": "Усадьба Измайлово",
+      "category": "garden",
+      "lat": 55.7918,
+      "lon": 37.7619,
+      "coordinate_status": "editorial_approximate",
+      "address": "Городок имени Баумана, 2",
+      "summary": "Усадебная территория; выставки и события меняют поток гостей.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Izmaylovo+Estate+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Усадьба Измайлово. Здесь можно сделать паузу. Найдите взглядом ближайшее дерево и рассмотрите рисунок его ветвей. Дайте городу немного отдалиться.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-037",
+      "name": "Оленьи пруды",
+      "category": "water",
+      "lat": 55.8062,
+      "lon": 37.686,
+      "coordinate_status": "editorial_approximate",
+      "address": "Парк Сокольники",
+      "summary": "Береговая остановка; проверяйте доступ к дорожкам.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D0%BB%D0%B5%D0%BD%D1%8C%D0%B8%20%D0%BF%D1%80%D1%83%D0%B4%D1%8B%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJ-cjYRuM1tUYR2rXPx-ToZi8",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Оленьи пруды. Побудьте у воды. Посмотрите, как меняется отражение, и проследите за маленьким движением на поверхности.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-038",
+      "name": "Ландшафтный парк Ветеран",
+      "category": "park",
+      "lat": 55.7806,
+      "lon": 37.4198,
+      "coordinate_status": "editorial_approximate",
+      "address": "Таманская улица",
+      "summary": "Парк у реки; сезонная посещаемость меняется.",
+      "evidence_status": "review_signal",
+      "quiet_evidence": "В доступном фрагменте отмечена спокойная атмосфера у реки.",
+      "review_sample_count": 1,
+      "confidence": "limited",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://yandex.com/maps/org/veteran_landscape_park/119372581405/reviews/",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Ландшафтный парк Ветеран. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-039",
+      "name": "Северное Тушино",
+      "category": "park",
+      "lat": 55.8625,
+      "lon": 37.4531,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Свободы, 56",
+      "summary": "Выбирайте удалённые от площадок и мероприятий аллеи.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Severnoye+Tushino+Park+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Северное Тушино. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-040",
+      "name": "Митинский лесопарк",
+      "category": "park",
+      "lat": 55.8478,
+      "lon": 37.3755,
+      "coordinate_status": "editorial_approximate",
+      "address": "Пятницкое шоссе, 28",
+      "summary": "Лесная территория; оценка тишины пока не подтверждена.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%B8%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BB%D0%B5%D1%81%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJF5pr8gtHtUYR9V3qz7XJcDU",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Митинский лесопарк. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-041",
+      "name": "Серебряный бор",
+      "category": "park",
+      "lat": 55.7838,
+      "lon": 37.4192,
+      "coordinate_status": "editorial_approximate",
+      "address": "Район Бездонного озера",
+      "summary": "Пляжи бывают многолюдны; лесные участки отличаются по шуму.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D1%8B%D0%B9%20%D0%B1%D0%BE%D1%80%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJvej0RMFItUYR_20e52_g1ys",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Серебряный бор. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-042",
+      "name": "Мыс Строгинской косы",
+      "category": "water",
+      "lat": 55.8004,
+      "lon": 37.428,
+      "coordinate_status": "editorial_approximate",
+      "address": "Строгинская пойма",
+      "summary": "Пауза у воды; доступ и состояние троп зависят от сезона.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D1%8B%D1%81%20%D0%A1%D1%82%D1%80%D0%BE%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BA%D0%BE%D1%81%D1%8B%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJzSXCXJFItUYRuBlq-c-b4G8",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Мыс Строгинской косы. Побудьте у воды. Посмотрите, как меняется отражение, и проследите за маленьким движением на поверхности.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-043",
+      "name": "Строгинский парк",
+      "category": "park",
+      "lat": 55.8098,
+      "lon": 37.4205,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Исаковского",
+      "summary": "Прибрежный парк; популярные площадки могут быть шумными.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D1%82%D1%80%D0%BE%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%80%D0%BA%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJRw5-xTJGtUYRiBZ-YKjwut0",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Строгинский парк. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-044",
+      "name": "Аллея Лемешева",
+      "category": "park",
+      "lat": 55.7823,
+      "lon": 37.4253,
+      "coordinate_status": "editorial_approximate",
+      "address": "Таманская улица, 105",
+      "summary": "Локальная остановка в Серебряном бору; тихий статус не проверен.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D0%BB%D0%B5%D1%8F%20%D0%9B%D0%B5%D0%BC%D0%B5%D1%88%D0%B5%D0%B2%D0%B0%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJUwPCu71ItUYRPnGUGg2y1PM",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Аллея Лемешева. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-045",
+      "name": "Парк Захарковский залив",
+      "category": "park",
+      "lat": 55.8506,
+      "lon": 37.455,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Свободы, 50–56",
+      "summary": "Зона у воды; данных об отзывах пока недостаточно.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%B0%D1%80%D0%BA%20%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJ5S4XyQ05tUYR6fNXVB__9Wg",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк Захарковский залив. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-046",
+      "name": "Покровский берег",
+      "category": "park",
+      "lat": 55.8312,
+      "lon": 37.4503,
+      "coordinate_status": "editorial_approximate",
+      "address": "Никольский тупик, 25",
+      "summary": "Прибрежная прогулочная территория; посещаемость переменна.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJRXxbgg9ItUYRLhIOzYpYQ-s",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Покровский берег. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-047",
+      "name": "Парк Архангельское-Тюриково",
+      "category": "park",
+      "lat": 55.9048,
+      "lon": 37.5553,
+      "coordinate_status": "editorial_approximate",
+      "address": "Челобитьевское шоссе",
+      "summary": "Усадебный парк на севере Москвы; доступ проверяйте.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%B0%D1%80%D0%BA%20%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B5-%D0%A2%D1%8E%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJd2WA-G05tUYRWPVcrQykG8o",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Парк Архангельское-Тюриково. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-048",
+      "name": "Долина реки Сетунь",
+      "category": "park",
+      "lat": 55.7195,
+      "lon": 37.501,
+      "coordinate_status": "editorial_approximate",
+      "address": "Улица Улофа Пальме",
+      "summary": "Природная долина; отмечена примерная зона, не вход.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%94%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0%20%D1%80%D0%B5%D0%BA%D0%B8%20%D0%A1%D0%B5%D1%82%D1%83%D0%BD%D1%8C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJPUm47w5MtUYRV_qtCUCVyoY",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Долина реки Сетунь. Остановитесь на минуту. Прислушайтесь к звукам вокруг и найдите среди них самый далёкий. Продолжайте прогулку в удобном для вас темпе.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-049",
+      "name": "Библиотека имени Достоевского",
+      "category": "library",
+      "lat": 55.7612,
+      "lon": 37.6447,
+      "coordinate_status": "editorial_approximate",
+      "address": "Чистопрудный бульвар, 23, стр. 1",
+      "summary": "Для части услуг нужен читательский билет; проверьте афишу.",
+      "evidence_status": "review_signal",
+      "quiet_evidence": "Посетитель отмечает тишину и возможность спокойно заниматься.",
+      "review_sample_count": 1,
+      "confidence": "limited",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://yandex.com/maps/org/biblioteka_19_im_f_m_dostoyevskogo/1694482761/reviews/",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Библиотека имени Достоевского. Если библиотека открыта и правила входа позволяют, можно заглянуть в читальный зал. Выберите книгу без спешки и оставьте несколько минут для себя.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-050",
+      "name": "Библиотека-читальня имени Тургенева",
+      "category": "library",
+      "lat": 55.7644,
+      "lon": 37.6378,
+      "coordinate_status": "editorial_approximate",
+      "address": "Бобров переулок, 6",
+      "summary": "Есть события и читальные залы; впечатления о тишине различаются.",
+      "evidence_status": "review_signal",
+      "quiet_evidence": "Есть положительные упоминания тишины и отдельная жалоба на шум.",
+      "review_sample_count": 1,
+      "confidence": "limited",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://yandex.com/maps/org/turgenev_library/1068217193/reviews/",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Библиотека-читальня имени Тургенева. Если библиотека открыта и правила входа позволяют, можно заглянуть в читальный зал. Выберите книгу без спешки и оставьте несколько минут для себя.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-051",
+      "name": "Библиотека имени Некрасова",
+      "category": "library",
+      "lat": 55.7685,
+      "lon": 37.6781,
+      "coordinate_status": "editorial_approximate",
+      "address": "Бауманская улица, 58/25, стр. 14",
+      "summary": "Выбирайте читальный зал; мероприятия проходят отдельно.",
+      "evidence_status": "review_signal",
+      "quiet_evidence": "В доступных фрагментах отмечают спокойные залы для чтения.",
+      "review_sample_count": 1,
+      "confidence": "limited",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://yandex.com/maps/org/nekrasov_central_library/1247167414/reviews/",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Библиотека имени Некрасова. Если библиотека открыта и правила входа позволяют, можно заглянуть в читальный зал. Выберите книгу без спешки и оставьте несколько минут для себя.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-052",
+      "name": "Светловка: молодёжный медиацентр",
+      "category": "library",
+      "lat": 55.7693,
+      "lon": 37.5882,
+      "coordinate_status": "editorial_approximate",
+      "address": "Большая Садовая улица, 1",
+      "summary": "Проверьте расписание лекций перед спокойным визитом.",
+      "evidence_status": "review_signal",
+      "quiet_evidence": "В доступном фрагменте посетитель отмечает мало людей и спокойствие.",
+      "review_sample_count": 1,
+      "confidence": "limited",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://yandex.com/maps/org/tsentralnaya_gorodskaya_molodyozhnaya_biblioteka_imeni_m_a_svetlova_molodezhny_mediatsentr/1386622662/reviews/",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Светловка: молодёжный медиацентр. Если библиотека открыта и правила входа позволяют, можно заглянуть в читальный зал. Выберите книгу без спешки и оставьте несколько минут для себя.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-053",
+      "name": "Библиотека иностранной литературы",
+      "category": "library",
+      "lat": 55.7472,
+      "lon": 37.6488,
+      "coordinate_status": "editorial_approximate",
+      "address": "Николоямская улица, 1",
+      "summary": "Условия входа и записи уточняйте на сайте библиотеки.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Library+of+Foreign+Literature+Moscow",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Библиотека иностранной литературы. Если библиотека открыта и правила входа позволяют, можно заглянуть в читальный зал. Выберите книгу без спешки и оставьте несколько минут для себя.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-054",
+      "name": "Библиотека имени Добролюбова",
+      "category": "library",
+      "lat": 55.7474,
+      "lon": 37.5827,
+      "coordinate_status": "editorial_approximate",
+      "address": "Смоленская площадь, 13/21",
+      "summary": "Кандидат для чтения; наличие свободных мест не проверено.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%94%D0%BE%D0%B1%D1%80%D0%BE%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D0%B0%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&query_place_id=ChIJ80WONrRLtUYRWmDfh2NDur4",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Библиотека имени Добролюбова. Если библиотека открыта и правила входа позволяют, можно заглянуть в читальный зал. Выберите книгу без спешки и оставьте несколько минут для себя.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-055",
+      "name": "Российская государственная библиотека",
+      "category": "library",
+      "lat": 55.7514,
+      "lon": 37.6083,
+      "coordinate_status": "editorial_approximate",
+      "address": "Воздвиженка, 3/5",
+      "summary": "У читальных залов свои правила регистрации и допуска.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://www.rsl.ru/",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Российская государственная библиотека. Если библиотека открыта и правила входа позволяют, можно заглянуть в читальный зал. Выберите книгу без спешки и оставьте несколько минут для себя.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-056",
+      "name": "Перезвон",
+      "category": "cafe",
+      "lat": 55.7453,
+      "lon": 37.627,
+      "coordinate_status": "editorial_approximate",
+      "address": "Пятницкая улица, 4/2, стр. 9",
+      "summary": "Небольшое кафе; дворик зависит от погоды и сезона.",
+      "evidence_status": "review_signal",
+      "quiet_evidence": "В доступном отзыве описан спокойный визит в будний день.",
+      "review_sample_count": 1,
+      "confidence": "limited",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://loocl.ru/maps/moskva/restorany/perezvon",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        },
+        {
+          "url": "https://yandex.md/maps/org/perezvon/53534013499/reviews/",
+          "type": "review_search_excerpt",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Перезвон. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-057",
+      "name": "Полдень",
+      "category": "cafe",
+      "lat": 55.7613,
+      "lon": 37.645,
+      "coordinate_status": "editorial_approximate",
+      "address": "Чистопрудный бульвар, 23, стр. 2",
+      "summary": "Кафе во дворе; свободные столики не гарантированы.",
+      "evidence_status": "candidate",
+      "quiet_evidence": "Кандидат из открытой карточки места. Тишина не подтверждена.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://polden.clients.site/",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Полдень. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-058",
+      "name": "Nobo",
+      "category": "cafe",
+      "lat": 55.7836,
+      "lon": 37.6001,
+      "coordinate_status": "editorial_approximate",
+      "address": "Новослободская улица, 24а, стр. 3",
+      "summary": "Кафе с двориком; в часы завтраков может быть людно.",
+      "evidence_status": "review_signal",
+      "quiet_evidence": "В отзывах дворик описывается как укрытие от уличного шума.",
+      "review_sample_count": 1,
+      "confidence": "limited",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://yandex.com/maps/org/nobo/128647939173/reviews/",
+          "type": "directory",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Nobo. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-059",
+      "name": "Ex:Libris",
+      "category": "cafe",
+      "lat": 55.7643,
+      "lon": 37.6379,
+      "coordinate_status": "editorial_approximate",
+      "address": "Бобров переулок, 6, стр. 1",
+      "summary": "Кафе при библиотеке; шум зависит от заполненности.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://t-j.ru/short/cafe-for-introverts/",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Ex:Libris. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-060",
+      "name": "Нитка в Центре Вознесенского",
+      "category": "cafe",
+      "lat": 55.7337,
+      "lon": 37.6246,
+      "coordinate_status": "editorial_approximate",
+      "address": "Большая Ордынка, 46",
+      "summary": "Чайная; проверьте события в культурном центре.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://t-j.ru/short/cafe-for-introverts/",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Нитка в Центре Вознесенского. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-061",
+      "name": "Гиперион",
+      "category": "cafe",
+      "lat": 55.7564,
+      "lon": 37.645,
+      "coordinate_status": "editorial_approximate",
+      "address": "Хохловский переулок, 7–9",
+      "summary": "Книжный с чайной; во время концертов тихо не будет.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://t-j.ru/short/cafe-for-introverts/",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Гиперион. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-062",
+      "name": "Сойка напела",
+      "category": "cafe",
+      "lat": 55.7617,
+      "lon": 37.5726,
+      "coordinate_status": "editorial_approximate",
+      "address": "Красная Пресня",
+      "summary": "Кандидат из редакционной подборки; адрес филиала уточняйте.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://t-j.ru/short/cafe-for-introverts/",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Сойка напела. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-063",
+      "name": "Эклер на Ивановской горке",
+      "category": "cafe",
+      "lat": 55.7557,
+      "lon": 37.6418,
+      "coordinate_status": "editorial_approximate",
+      "address": "Большой Трёхсвятительский переулок",
+      "summary": "Чайная в особняке; точный вход требует уточнения.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://t-j.ru/short/cafe-for-introverts/",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Эклер на Ивановской горке. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-064",
+      "name": "Москва Дели",
+      "category": "cafe",
+      "lat": 55.7615,
+      "lon": 37.5968,
+      "coordinate_status": "editorial_approximate",
+      "address": "Ермолаевский переулок, 7",
+      "summary": "Камерное пространство; бронирование и часы проверьте заранее.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://t-j.ru/short/cafe-for-introverts/",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Москва Дели. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    },
+    {
+      "id": "msk-065",
+      "name": "Niqa Patisserie & Cafe",
+      "category": "cafe",
+      "lat": 55.7604,
+      "lon": 37.5967,
+      "coordinate_status": "editorial_approximate",
+      "address": "Тверской бульвар, 14, стр. 5",
+      "summary": "Кондитерская; спокойная атмосфера упоминается в описании.",
+      "evidence_status": "editorial",
+      "quiet_evidence": "Отобрано по редакционной подборке; отзывы отдельно не анализировались.",
+      "review_sample_count": 0,
+      "confidence": "unverified",
+      "checked_at": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://loocl.ru/maps/moskva/restorany/niqa-patisserie-cafe",
+          "type": "editorial",
+          "retrieved_at": "2026-12-12"
+        }
+      ],
+      "guide_text": "Niqa Patisserie & Cafe. Если есть свободное место и вам комфортно внутри, сделайте остановку за чашкой чая. Заметьте тепло чашки и свет у окна.",
+      "guide_kind": "atmospheric_template",
+      "access_verified": false,
+      "opening_hours": null
+    }
+  ],
+  "review_evidence": [
+    {
+      "id": "ev-1",
+      "place_id": "msk-033",
+      "source_url": "https://www.tripadvisor.ru/Attraction_Review-g298484-d15279170-Reviews-Lefortovo_Park-Moscow_Central_Russia.html",
+      "excerpt": "Тихое место, приятно очутиться на природе.",
+      "retrieved_at": "2026-12-12",
+      "published_at": null,
+      "coverage": "search_excerpt_only",
+      "analysis": "В доступном фрагменте парк описывают как тихое место."
+    },
+    {
+      "id": "ev-2",
+      "place_id": "msk-038",
+      "source_url": "https://yandex.com/maps/org/veteran_landscape_park/119372581405/reviews/",
+      "excerpt": "Приятное тихое, опрятное место рядом с рекой.",
+      "retrieved_at": "2026-12-12",
+      "published_at": null,
+      "coverage": "search_excerpt_only",
+      "analysis": "В доступном фрагменте отмечена спокойная атмосфера у реки."
+    },
+    {
+      "id": "ev-3",
+      "place_id": "msk-049",
+      "source_url": "https://yandex.com/maps/org/biblioteka_19_im_f_m_dostoyevskogo/1694482761/reviews/",
+      "excerpt": "Полная тишина и можно расслабиться, спокойно заниматься своими делами.",
+      "retrieved_at": "2026-12-12",
+      "published_at": null,
+      "coverage": "search_excerpt_only",
+      "analysis": "Посетитель отмечает тишину и возможность спокойно заниматься."
+    },
+    {
+      "id": "ev-4",
+      "place_id": "msk-050",
+      "source_url": "https://yandex.com/maps/org/turgenev_library/1068217193/reviews/",
+      "excerpt": "В самой библиотеке очень уютно и тихо, и можно сконцентрироваться на своей работе.",
+      "retrieved_at": "2026-12-12",
+      "published_at": null,
+      "coverage": "search_excerpt_only",
+      "analysis": "Есть положительные упоминания тишины и отдельная жалоба на шум."
+    },
+    {
+      "id": "ev-5",
+      "place_id": "msk-051",
+      "source_url": "https://yandex.com/maps/org/nekrasov_central_library/1247167414/reviews/",
+      "excerpt": "Светлые залы, где можно поработать с ноутбуком, почитать, просто подумать в тишине.",
+      "retrieved_at": "2026-12-12",
+      "published_at": null,
+      "coverage": "search_excerpt_only",
+      "analysis": "В доступных фрагментах отмечают спокойные залы для чтения."
+    },
+    {
+      "id": "ev-6",
+      "place_id": "msk-052",
+      "source_url": "https://yandex.com/maps/org/tsentralnaya_gorodskaya_molodyozhnaya_biblioteka_imeni_m_a_svetlova_molodezhny_mediatsentr/1386622662/reviews/",
+      "excerpt": "Тихо, спокойно в библиотеке, посетителей мало.",
+      "retrieved_at": "2026-12-12",
+      "published_at": null,
+      "coverage": "search_excerpt_only",
+      "analysis": "В доступном фрагменте посетитель отмечает мало людей и спокойствие."
+    },
+    {
+      "id": "ev-7",
+      "place_id": "msk-056",
+      "source_url": "https://yandex.md/maps/org/perezvon/53534013499/reviews/",
+      "excerpt": "Я была здесь в будний день, зашла по дороге, во дворе, за колокольней было тихо и свободно.",
+      "retrieved_at": "2026-12-12",
+      "published_at": null,
+      "coverage": "search_excerpt_only",
+      "analysis": "В доступном отзыве описан спокойный визит в будний день."
+    },
+    {
+      "id": "ev-8",
+      "place_id": "msk-058",
+      "source_url": "https://yandex.com/maps/org/nobo/128647939173/reviews/",
+      "excerpt": "Летний оазис в тихом дворике.",
+      "retrieved_at": "2026-12-12",
+      "published_at": null,
+      "coverage": "search_excerpt_only",
+      "analysis": "В отзывах дворик описывается как укрытие от уличного шума."
+    }
+  ]
+}
