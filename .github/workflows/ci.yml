@@ -1,0 +1,123 @@
+name: Quietly checks and delivery
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      publish_release:
+        description: Publish a release from this checked commit
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: quietly-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      release_version: ${{ steps.version.outputs.tag }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
+        with:
+          flutter-version: '3.50.3'
+          channel: stable
+          cache: true
+      - name: Read and validate release version
+        id: version
+        env:
+          IS_TAG: ${{ startsWith(github.ref, 'refs/tags/') }}
+        run: |
+          python - <<'PYTHON'
+          import os,pathlib,re
+          version='v'+re.search(r'version: ([0-9.]+)',pathlib.Path('pubspec.yaml').read_text())[1]
+          if os.environ['IS_TAG']=='true' and version != os.environ['GITHUB_REF_NAME']:
+              raise SystemExit('Tag must match pubspec version')
+          with open(os.environ['GITHUB_OUTPUT'],'a') as out:out.write('tag='+version+'\n')
+          PYTHON
+      - run: pip install -r server/requirements.lock
+      - run: python tools/fetch_voice.py
+      - run: flutter pub get
+      - run: python tools/check.py --voice --build
+      - name: Audit Python dependencies
+        run: |
+          pip install pip-audit
+          pip-audit -r server/requirements.lock
+      - name: Validate container and orchestration
+        run: |
+          docker compose config --quiet
+          docker compose up --build --detach --wait
+          python tools/http_smoke.py --voice
+          cp qa/http-smoke.json qa/docker-http-smoke.json
+      - name: Validate Kubernetes on a disposable Kind cluster
+        run: |
+          mkdir -p .infra
+          curl -fsSLo .infra/kind-linux-amd64 https://kind.sigs.k8s.io/dl/v0.33.0/kind-linux-amd64
+          curl -fsSLo .infra/kind.sha256sum https://kind.sigs.k8s.io/dl/v0.33.0/kind-linux-amd64.sha256sum
+          (cd .infra && sha256sum --check kind.sha256sum)
+          chmod +x .infra/kind-linux-amd64
+          .infra/kind-linux-amd64 create cluster --name quietly-ci --wait 120s
+          .infra/kind-linux-amd64 load docker-image quietly:local --name quietly-ci
+          kubectl --context kind-quietly-ci apply -f ops/kubernetes.yaml
+          kubectl --context kind-quietly-ci -n quietly rollout status deployment/quietly --timeout=180s
+          kubectl --context kind-quietly-ci -n quietly port-forward service/quietly 18877:8877 > qa/kubernetes-port-forward.log 2>&1 &
+          curl --retry 20 --retry-connrefused --retry-delay 1 --max-time 3 -fsS http://127.0.0.1:18877/readyz
+          python tools/http_smoke.py --base http://127.0.0.1:18877 --voice
+          cp qa/http-smoke.json qa/kubernetes-http-smoke.json
+      - name: Collect Kubernetes failure diagnostics
+        if: failure()
+        run: |
+          kubectl --context kind-quietly-ci -n quietly get pods,pvc > qa/kubernetes-status.log 2>&1 || true
+          kubectl --context kind-quietly-ci -n quietly logs deployment/quietly > qa/kubernetes-server.log 2>&1 || true
+      - name: Stop disposable Kind cluster
+        if: always()
+        run: |
+          if [ -x .infra/kind-linux-amd64 ]; then .infra/kind-linux-amd64 delete cluster --name quietly-ci; fi
+      - name: Stop disposable CI containers
+        if: always()
+        run: docker compose down --volumes
+      - name: Prepare versioned delivery
+        run: |
+          python tools/release.py publish
+          python -c "import shutil;shutil.make_archive('quietly-delivery','zip','releases')"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: quietly-delivery
+          path: |
+            quietly-delivery.zip
+            qa/checks.json
+            qa/voice-smoke.json
+            qa/http-smoke.json
+            qa/docker-http-smoke.json
+            qa/kubernetes-http-smoke.json
+          if-no-files-found: error
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: failure()
+        with:
+          name: diagnostic-logs
+          path: qa/*.log
+  release:
+    if: startsWith(github.ref, 'refs/tags/v') || inputs.publish_release
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: quietly-delivery
+          path: delivery
+      - name: Publish checked repository release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ needs.verify.outputs.release_version }}
+        run: gh release create "$RELEASE_TAG" delivery/quietly-delivery.zip --target "$GITHUB_SHA" --title "Quietly $RELEASE_TAG" --notes "Validated Flutter web build, local free voice, integrity manifest and QA measurements."
